@@ -1,0 +1,15 @@
+state,state_fips,direction,scope,fy_effective,fy_statutory_start,event_year_618,citation
+New Jersey,34,-1,full,2009,2009,2008,SFRA L.2007 c.260; N.J.S.A. 18A:7F-55
+New York,36,1,full,2008,2008,2007,Foundation Aid; N.Y. Educ. Law 3602(1)(i)(4)
+Pennsylvania,42,1,new_money,2015,2015,2014,"Act 126 of 2014 (P.L.1053), Fiscal Code sec. 1722-J(10)-(11) for FY2015; Act 25 of 2016, Fiscal Code sec. 1722-L(12)-(13) for FY2016; 24 P.S. 25-2509.5(bbb), added by Act 86 of 2016, from FY2017"
+Vermont,50,-1,full,2023,2023,2022,Act 173 of 2018 as amended; 16 V.S.A. 2961
+Colorado,8,1,full,2007,2006,2006,HB06-1375; C.R.S. 22-20-114(1)(b)
+North Carolina,37,1,cap_intensity,2018,2018,2017,S.L.2017-57 Section 7.1(a)
+North Carolina,37,1,cap_intensity,2022,2022,2021,S.L.2021-180 Section 7.1
+Washington,53,1,cap_intensity,2018,2018,2017,"2017 3rd sp.s. c 13 Sec.406 (then-subsection (3)(d), printed pp.53-54); RCW 28A.150.390(2)(b)(ii)"
+Washington,53,1,multiplier_intensity,2019,2019,2018,"2018 c 266 Sec.102(2), printed p.10 / PDF p.11"
+Washington,53,1,multiplier_intensity,2020,2020,2019,2019 c 387 Sec.4(2)
+Washington,53,1,multiplier_intensity,2021,2021,2020,"2019 c 387 Sec.4(2) (tier introduction, SY2020-21)"
+Washington,53,1,cap_intensity,2024,2024,2023,"2023 c 417 (ESHB 1436) Sec.3, printed pp.6-7 / PDF pp.7-8; RCW 28A.150.390(2)(b)(ii)"
+Washington,53,1,cap_intensity,2025,2025,2024,"2024 c 229 (SHB 2180) Sec.1, printed p.2 / PDF p.3; RCW 28A.150.390(2)(b)(ii)"
+Washington,53,1,cap_removed,2026,2026,2025,"2025 c 368 (E2SSB 5263) Sec.1, 2, 5, 8, 9; RCW 28A.150.390(2)(b)"

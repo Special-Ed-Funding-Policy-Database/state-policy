@@ -1,0 +1,188 @@
+{
+ "attachments": [
+  "release_assets/annual_applicability.parquet",
+  "release_assets/bls_oes_sped_teachers_state_year.parquet",
+  "release_assets/bls_qcew_k12_state_year.parquet",
+  "release_assets/cell_verification.parquet",
+  "release_assets/funded_channels.parquet",
+  "release_assets/npefs_state_finance_panel.parquet",
+  "release_assets/reforms_statutory.parquet",
+  "release_assets/schedule_entries.parquet",
+  "release_assets/sped_district_with_policy.parquet",
+  "release_assets/sped_formula_parameters_panel.parquet",
+  "release_assets/sped_formula_parameters_provenance.parquet",
+  "release_assets/sped_master_clean.parquet",
+  "release_assets/sped_master_gold.parquet",
+  "release_assets/sped_master_panel.parquet",
+  "release_assets/sped_policy_panels_long.parquet",
+  "release_assets/sped_reforms_long.parquet",
+  "release_assets/sped_state_finance_reconciled.parquet",
+  "release_assets/statute_quotes_panel.parquet",
+  "release_assets/treatment_statutory.parquet"
+ ],
+ "resources": [
+  {
+   "name": "annual_applicability",
+   "path": "data/annual_applicability.csv",
+   "primaryKey": [
+    "state",
+    "fiscal_year",
+    "column"
+   ]
+  },
+  {
+   "name": "bls_oes_sped_teachers_state_year",
+   "path": "data/bls_oes_sped_teachers_state_year.csv",
+   "primaryKey": [
+    "state",
+    "year"
+   ]
+  },
+  {
+   "name": "bls_qcew_k12_state_year",
+   "path": "data/bls_qcew_k12_state_year.csv",
+   "primaryKey": [
+    "state_fips",
+    "year"
+   ]
+  },
+  {
+   "name": "cell_verification",
+   "path": "data/cell_verification.csv",
+   "primaryKey": [
+    "state",
+    "fiscal_year",
+    "column"
+   ]
+  },
+  {
+   "name": "funded_channels",
+   "path": "data/funded_channels.csv",
+   "primaryKey": [
+    "state",
+    "fy_start",
+    "fy_end",
+    "channel_id",
+    "component"
+   ]
+  },
+  {
+   "name": "npefs_state_finance_panel",
+   "path": "data/npefs_state_finance_panel.csv",
+   "primaryKey": [
+    "state",
+    "year"
+   ]
+  },
+  {
+   "name": "reforms_statutory",
+   "path": "data/reforms_statutory.csv",
+   "primaryKey": [
+    "state",
+    "fy_effective"
+   ]
+  },
+  {
+   "name": "schedule_entries",
+   "path": "data/schedule_entries.csv",
+   "primaryKey": [
+    "state",
+    "schedule_id",
+    "entry_id",
+    "fy_start"
+   ]
+  },
+  {
+   "name": "sped_district_with_policy",
+   "path": "data/sped_district_with_policy.csv.gz",
+   "primaryKey": [
+    "district_row_id"
+   ]
+  },
+  {
+   "name": "sped_formula_parameters_panel",
+   "path": "data/sped_formula_parameters_panel.csv",
+   "primaryKey": [
+    "state",
+    "fiscal_year"
+   ]
+  },
+  {
+   "name": "sped_formula_parameters_provenance",
+   "path": "data/sped_formula_parameters_provenance.csv",
+   "primaryKey": [
+    "state",
+    "fiscal_year"
+   ]
+  },
+  {
+   "name": "sped_master_clean",
+   "path": "data/sped_master_clean.csv",
+   "primaryKey": [
+    "state",
+    "year"
+   ]
+  },
+  {
+   "name": "sped_master_gold",
+   "path": "data/sped_master_gold.csv",
+   "primaryKey": [
+    "state",
+    "year"
+   ]
+  },
+  {
+   "name": "sped_master_panel",
+   "path": "data/sped_master_panel.csv",
+   "primaryKey": [
+    "state",
+    "year"
+   ]
+  },
+  {
+   "name": "sped_policy_panels_long",
+   "path": "data/sped_policy_panels_long.csv",
+   "primaryKey": [
+    "state",
+    "year"
+   ]
+  },
+  {
+   "name": "sped_reforms_long",
+   "path": "data/sped_reforms_long.csv",
+   "primaryKey": [
+    "reform_id"
+   ]
+  },
+  {
+   "name": "sped_state_finance_reconciled",
+   "path": "data/sped_state_finance_reconciled.csv",
+   "primaryKey": [
+    "state",
+    "year"
+   ]
+  },
+  {
+   "name": "statute_quotes_panel",
+   "path": "data/statute_quotes_panel.csv",
+   "primaryKey": [
+    "quote_row_id"
+   ]
+  },
+  {
+   "name": "treatment_statutory",
+   "path": "data/treatment_statutory.csv",
+   "primaryKey": [
+    "state",
+    "fy_start"
+   ]
+  },
+  {
+   "name": "sources",
+   "path": "sources/SOURCES.csv",
+   "primaryKey": [
+    "source_id"
+   ]
+  }
+ ]
+}

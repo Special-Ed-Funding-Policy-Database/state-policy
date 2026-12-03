@@ -1,0 +1,26 @@
+name: guard-data
+# Runs from the base branch (pull_request_target), so a pull request cannot change the check that judges it.
+# It reads only the login of the pull request's author and never runs code from the pull request.
+# Only the two maintainers change this repository. A pull request from anyone else fails this check.
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, edited]
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  guard-data:
+    name: guard-data
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check the author of this pull request
+        env:
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+        run: |
+          MAINTAINERS="alanseals jafarkhaksar"   # the two maintainers, lower case
+          author=$(printf '%s' "$AUTHOR" | tr '[:upper:]' '[:lower:]')
+          for m in $MAINTAINERS; do
+            if [ "$author" = "$m" ]; then echo "Maintainer pull request."; exit 0; fi
+          done
+          echo "Only the maintainers change this repository. To report a wrong value or a missing source, please open an issue."
+          exit 1

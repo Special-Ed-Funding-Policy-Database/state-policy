@@ -1,0 +1,12 @@
+name: Report a file, loader or documentation problem
+description: A file does not load, a hash check fails, a codebook entry is wrong, or a link is broken.
+labels: ["infrastructure"]
+body:
+  - type: input
+    id: release
+    attributes: {label: Release}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes: {label: What happened, description: Commands you ran and the full error text., render: text}
+    validations: {required: true}

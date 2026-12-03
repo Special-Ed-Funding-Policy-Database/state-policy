@@ -1,0 +1,1582 @@
+state,state_fips,fiscal_year,formula_type__provenance,allocation_mechanism__provenance,primary_weight_value__provenance,min_weight_value__provenance,max_weight_value__provenance,n_weight_categories__provenance,base_perpupil_amount__provenance,sped_perpupil_amount__provenance,reimbursement_rate_pct__provenance,census_pct__provenance,enrollment_cap_pct__provenance,high_cost_threshold__provenance,high_cost_rate_pct__provenance
+Alabama,1,1995,anchor_value,na,na,na,na,na,na,na,na,na,na,na,na
+Alabama,1,1996,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_none,na,na,na
+Alabama,1,1997,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Alabama,1,1998,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Alabama,1,1999,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Alabama,1,2000,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Alabama,1,2001,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Alabama,1,2002,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Alabama,1,2003,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Alabama,1,2004,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Alabama,1,2005,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Alabama,1,2006,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Alabama,1,2007,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Alabama,1,2008,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Alabama,1,2009,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Alabama,1,2010,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Alabama,1,2011,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Alabama,1,2012,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Alabama,1,2013,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Alabama,1,2014,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_value,na,na,na
+Alabama,1,2015,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_value,na,na,na
+Alabama,1,2016,anchor_changed,anchor_changed,na,na,na,na,na,na,na,anchor_value,na,na,na
+Alabama,1,2017,anchor_changed,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Alabama,1,2018,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_value,na,na,na
+Alabama,1,2019,anchor_changed,anchor_changed,na,na,na,na,na,na,na,anchor_value,na,na,na
+Alabama,1,2020,anchor_changed,anchor_changed,na,na,na,na,na,na,na,anchor_value,na,na,na
+Alabama,1,2021,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_value,na,na,na
+Alabama,1,2022,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,anchor_one_side,na,na,anchor_value
+Alabama,1,2023,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,anchor_one_side,na,na,anchor_value
+Alabama,1,2024,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,anchor_one_side,na,na,anchor_value
+Alabama,1,2025,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_value,na,anchor_none,na
+Alaska,2,1995,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Alaska,2,1996,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Alaska,2,1997,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Alaska,2,1998,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Alaska,2,1999,anchor_value,anchor_one_side,anchor_value,anchor_value,anchor_one_side,anchor_value,anchor_one_side,na,na,na,na,na,na
+Alaska,2,2000,anchor_value,anchor_one_side,anchor_value,anchor_value,anchor_one_side,anchor_value,anchor_one_side,na,na,na,na,na,na
+Alaska,2,2001,anchor_value,anchor_one_side,anchor_value,anchor_value,anchor_one_side,anchor_value,anchor_one_side,na,na,na,na,na,na
+Alaska,2,2002,anchor_value,anchor_one_side,anchor_value,anchor_value,anchor_one_side,anchor_value,anchor_one_side,na,na,na,na,na,na
+Alaska,2,2003,anchor_value,anchor_one_side,anchor_value,anchor_value,anchor_one_side,anchor_value,anchor_one_side,na,na,na,na,na,na
+Alaska,2,2004,anchor_value,anchor_one_side,anchor_value,anchor_value,anchor_one_side,anchor_value,anchor_one_side,na,na,na,na,na,na
+Alaska,2,2005,anchor_value,anchor_one_side,anchor_value,anchor_value,anchor_one_side,anchor_value,anchor_one_side,na,na,na,na,na,na
+Alaska,2,2006,anchor_value,anchor_one_side,anchor_value,anchor_value,anchor_one_side,anchor_value,anchor_one_side,na,na,na,na,na,na
+Alaska,2,2007,anchor_value,anchor_one_side,anchor_value,anchor_value,anchor_one_side,anchor_value,anchor_one_side,na,na,na,na,na,na
+Alaska,2,2008,anchor_value,anchor_one_side,anchor_value,anchor_value,anchor_one_side,anchor_value,anchor_one_side,na,na,na,na,na,na
+Alaska,2,2009,anchor_value,anchor_one_side,anchor_value,anchor_value,anchor_one_side,anchor_value,anchor_one_side,na,na,na,na,na,na
+Alaska,2,2010,anchor_value,anchor_one_side,anchor_value,anchor_value,anchor_one_side,anchor_value,anchor_one_side,na,na,na,na,na,na
+Alaska,2,2011,anchor_value,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Alaska,2,2012,anchor_value,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Alaska,2,2013,anchor_value,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Alaska,2,2014,anchor_value,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Alaska,2,2015,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Alaska,2,2016,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_changed,anchor_changed,na,na,na,na,na,na
+Alaska,2,2017,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_changed,anchor_changed,na,na,na,na,na,na
+Alaska,2,2018,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,anchor_value,na,na,anchor_value,na,na,na
+Alaska,2,2019,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,na,anchor_stable,na,na,anchor_changed,na,na,na
+Alaska,2,2020,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,na,anchor_stable,na,na,anchor_changed,na,na,na
+Alaska,2,2021,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Alaska,2,2022,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_one_side,na,na,na,na,na,na
+Alaska,2,2023,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_one_side,na,na,na,na,na,na
+Alaska,2,2024,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_one_side,na,na,na,na,na,na
+Alaska,2,2025,anchor_value,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Arizona,4,1995,anchor_value,na,na,na,na,na,na,na,na,na,na,na,na
+Arizona,4,1996,anchor_value,na,na,na,na,na,na,na,na,na,na,na,na
+Arizona,4,1997,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Arizona,4,1998,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Arizona,4,1999,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_one_side,anchor_value,na,na,na,na,na,na
+Arizona,4,2000,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Arizona,4,2001,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Arizona,4,2002,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Arizona,4,2003,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_one_side,anchor_value,na,na,na,na,na,na
+Arizona,4,2004,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_one_side,anchor_value,na,na,na,na,na,na
+Arizona,4,2005,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Arizona,4,2006,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Arizona,4,2007,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Arizona,4,2008,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Arizona,4,2009,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Arizona,4,2010,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Arizona,4,2011,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na
+Arizona,4,2012,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na
+Arizona,4,2013,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na
+Arizona,4,2014,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na
+Arizona,4,2015,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na
+Arizona,4,2016,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_value,na,na,na,na,na,na
+Arizona,4,2017,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_value,na,na,na,na,na,na
+Arizona,4,2018,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Arizona,4,2019,anchor_changed,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_value,na,na,na,na,na,na
+Arizona,4,2020,anchor_changed,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_value,na,na,na,na,na,na
+Arizona,4,2021,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Arizona,4,2022,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Arizona,4,2023,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Arizona,4,2024,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Arizona,4,2025,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na
+Arkansas,5,1995,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Arkansas,5,1996,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Arkansas,5,1997,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,1998,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,1999,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2000,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2001,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2002,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2003,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2004,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2005,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2006,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2007,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2008,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2009,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2010,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2011,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2012,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2013,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2014,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2015,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2016,anchor_stable,anchor_stable,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2017,anchor_stable,anchor_stable,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2018,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2019,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2020,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2021,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2022,anchor_one_side,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2023,anchor_one_side,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2024,anchor_one_side,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Arkansas,5,2025,anchor_value,anchor_one_side,na,na,na,na,anchor_value,na,na,na,na,anchor_value,na
+California,6,1995,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+California,6,1996,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+California,6,1997,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+California,6,1998,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+California,6,1999,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+California,6,2000,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+California,6,2001,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+California,6,2002,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+California,6,2003,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+California,6,2004,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+California,6,2005,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+California,6,2006,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+California,6,2007,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+California,6,2008,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+California,6,2009,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+California,6,2010,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+California,6,2011,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+California,6,2012,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+California,6,2013,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+California,6,2014,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+California,6,2015,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+California,6,2016,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+California,6,2017,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+California,6,2018,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+California,6,2019,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+California,6,2020,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+California,6,2021,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+California,6,2022,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+California,6,2023,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+California,6,2024,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+California,6,2025,anchor_value,anchor_value,na,na,na,na,anchor_value,na,na,na,na,anchor_value,na
+Colorado,8,1995,anchor_value,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Colorado,8,1996,anchor_value,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Colorado,8,1997,anchor_value,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Colorado,8,1998,anchor_value,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Colorado,8,1999,anchor_value,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Colorado,8,2000,anchor_value,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Colorado,8,2001,anchor_value,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Colorado,8,2002,anchor_value,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Colorado,8,2003,anchor_value,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Colorado,8,2004,anchor_value,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Colorado,8,2005,anchor_value,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Colorado,8,2006,anchor_value,anchor_value,na,na,na,na,na,anchor_one_side,na,na,na,na,na
+Colorado,8,2007,anchor_one_side,anchor_value,na,na,na,na,na,anchor_one_side,na,na,na,na,na
+Colorado,8,2008,anchor_one_side,anchor_value,na,na,na,na,na,anchor_one_side,na,na,na,na,na
+Colorado,8,2009,anchor_one_side,anchor_value,na,na,na,na,na,anchor_one_side,na,na,na,na,na
+Colorado,8,2010,anchor_one_side,anchor_value,na,na,na,na,na,anchor_one_side,na,na,na,na,na
+Colorado,8,2011,anchor_one_side,anchor_value,na,na,na,na,na,anchor_one_side,na,na,na,na,na
+Colorado,8,2012,anchor_one_side,anchor_value,na,na,na,na,na,anchor_one_side,na,na,na,na,na
+Colorado,8,2013,anchor_one_side,anchor_value,na,na,na,na,na,anchor_one_side,na,na,na,na,na
+Colorado,8,2014,anchor_one_side,anchor_value,na,na,na,na,na,anchor_one_side,na,na,na,na,na
+Colorado,8,2015,anchor_value,anchor_value,na,na,na,na,na,anchor_value,na,na,na,na,na
+Colorado,8,2016,anchor_stable,anchor_changed,na,na,na,na,na,anchor_stable,na,na,na,na,na
+Colorado,8,2017,anchor_stable,anchor_changed,na,na,na,na,na,anchor_stable,na,na,na,na,na
+Colorado,8,2018,anchor_value,anchor_value,na,na,na,na,na,anchor_value,na,na,na,na,na
+Colorado,8,2019,anchor_stable,anchor_changed,na,na,na,na,na,anchor_stable,na,na,na,na,na
+Colorado,8,2020,anchor_stable,anchor_changed,na,na,na,na,na,anchor_stable,na,na,na,na,na
+Colorado,8,2021,anchor_value,anchor_value,na,na,na,na,na,anchor_value,na,na,na,anchor_value,na
+Colorado,8,2022,anchor_one_side,anchor_changed,na,na,na,na,na,anchor_one_side,na,na,na,anchor_stable,na
+Colorado,8,2023,anchor_one_side,anchor_changed,na,na,na,na,na,anchor_changed,na,na,na,anchor_stable,na
+Colorado,8,2024,anchor_one_side,anchor_changed,na,na,na,na,na,anchor_changed,na,na,na,anchor_stable,na
+Colorado,8,2025,anchor_one_side,anchor_value,na,na,na,na,na,anchor_value,na,na,na,anchor_value,na
+Connecticut,9,1995,anchor_value,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Connecticut,9,1996,anchor_one_side,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Connecticut,9,1997,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Connecticut,9,1998,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Connecticut,9,1999,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Connecticut,9,2000,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Connecticut,9,2001,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Connecticut,9,2002,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Connecticut,9,2003,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Connecticut,9,2004,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Connecticut,9,2005,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Connecticut,9,2006,anchor_one_side,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Connecticut,9,2007,anchor_one_side,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Connecticut,9,2008,anchor_value,anchor_one_side,na,na,na,na,na,na,anchor_value,na,na,na,na
+Connecticut,9,2009,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_value,na,na,na,na
+Connecticut,9,2010,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Connecticut,9,2011,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Connecticut,9,2012,anchor_value,anchor_one_side,na,na,na,na,na,na,anchor_value,na,na,na,na
+Connecticut,9,2013,anchor_value,anchor_one_side,na,na,na,na,na,na,anchor_value,na,na,na,na
+Connecticut,9,2014,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Connecticut,9,2015,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Connecticut,9,2016,anchor_stable,anchor_changed,na,na,na,na,na,na,anchor_stable,na,na,na,na
+Connecticut,9,2017,anchor_stable,anchor_changed,na,na,na,na,na,na,anchor_stable,na,na,na,na
+Connecticut,9,2018,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,anchor_value
+Connecticut,9,2019,anchor_stable,anchor_changed,na,na,na,na,na,na,anchor_stable,na,na,na,anchor_changed
+Connecticut,9,2020,anchor_stable,anchor_changed,na,na,na,na,na,na,anchor_stable,na,na,na,anchor_changed
+Connecticut,9,2021,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Connecticut,9,2022,anchor_stable,anchor_changed,na,na,na,na,na,na,anchor_stable,na,na,na,na
+Connecticut,9,2023,anchor_stable,anchor_changed,na,na,na,na,na,na,anchor_stable,na,na,na,na
+Connecticut,9,2024,anchor_stable,anchor_changed,na,na,na,na,na,na,anchor_stable,na,na,na,na
+Connecticut,9,2025,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,anchor_value
+Delaware,10,1995,anchor_value,na,na,na,na,na,na,na,na,na,na,na,na
+Delaware,10,1996,anchor_value,na,na,na,na,na,na,na,na,na,na,na,na
+Delaware,10,1997,anchor_value,na,na,na,na,na,na,na,na,na,na,na,na
+Delaware,10,1998,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Delaware,10,1999,anchor_value,na,na,na,na,na,na,na,na,na,na,na,na
+Delaware,10,2000,anchor_value,na,na,na,na,na,na,na,na,na,na,na,na
+Delaware,10,2001,anchor_value,na,na,na,na,na,na,na,na,na,na,na,na
+Delaware,10,2002,anchor_value,na,na,na,na,na,na,na,na,na,na,na,na
+Delaware,10,2003,anchor_value,na,na,na,na,na,na,na,na,na,na,na,na
+Delaware,10,2004,anchor_value,anchor_one_side,na,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na
+Delaware,10,2005,anchor_value,anchor_one_side,na,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na
+Delaware,10,2006,anchor_value,anchor_one_side,na,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na
+Delaware,10,2007,anchor_value,anchor_one_side,na,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na
+Delaware,10,2008,anchor_value,anchor_one_side,na,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na
+Delaware,10,2009,anchor_value,anchor_one_side,na,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na
+Delaware,10,2010,anchor_value,anchor_one_side,na,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na
+Delaware,10,2011,anchor_value,anchor_one_side,na,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na
+Delaware,10,2012,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Delaware,10,2013,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Delaware,10,2014,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Delaware,10,2015,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Delaware,10,2016,anchor_value,anchor_value,anchor_stable,anchor_value,anchor_stable,anchor_stable,na,na,na,na,na,na,na
+Delaware,10,2017,anchor_value,anchor_value,anchor_stable,anchor_value,anchor_stable,anchor_stable,na,na,na,na,na,na,na
+Delaware,10,2018,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Delaware,10,2019,anchor_value,anchor_value,anchor_stable,anchor_value,anchor_stable,anchor_stable,na,na,na,na,na,na,na
+Delaware,10,2020,anchor_value,anchor_value,anchor_stable,anchor_value,anchor_stable,anchor_stable,na,na,na,na,na,na,na
+Delaware,10,2021,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Delaware,10,2022,anchor_value,anchor_value,anchor_one_side,anchor_value,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na
+Delaware,10,2023,anchor_value,anchor_value,anchor_one_side,anchor_value,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na
+Delaware,10,2024,anchor_value,anchor_value,anchor_one_side,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na,na
+Delaware,10,2025,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na,na
+District of Columbia,11,1995,anchor_none,anchor_none,na,na,na,na,na,na,na,na,na,na,na
+District of Columbia,11,1996,anchor_none,anchor_none,na,na,na,na,na,na,na,na,na,na,na
+District of Columbia,11,1997,anchor_none,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+District of Columbia,11,1998,anchor_value,na,na,na,na,na,na,na,na,na,na,na,na
+District of Columbia,11,1999,anchor_none,anchor_value,anchor_value,anchor_value,anchor_none,anchor_value,anchor_value,na,na,na,na,na,na
+District of Columbia,11,2000,anchor_none,anchor_value,anchor_value,anchor_value,anchor_none,anchor_value,na,na,na,na,na,na,na
+District of Columbia,11,2001,anchor_none,anchor_value,anchor_value,anchor_value,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+District of Columbia,11,2002,anchor_none,anchor_value,anchor_value,anchor_value,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+District of Columbia,11,2003,anchor_none,anchor_value,anchor_value,anchor_value,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+District of Columbia,11,2004,anchor_none,anchor_value,anchor_value,anchor_value,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+District of Columbia,11,2005,anchor_none,anchor_value,anchor_value,anchor_value,anchor_none,anchor_value,anchor_none,anchor_value,na,na,na,na,na
+District of Columbia,11,2006,anchor_none,anchor_value,anchor_value,anchor_value,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+District of Columbia,11,2007,anchor_none,anchor_value,anchor_value,anchor_value,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+District of Columbia,11,2008,anchor_none,anchor_value,anchor_value,anchor_value,anchor_none,anchor_value,anchor_value,na,na,na,na,na,na
+District of Columbia,11,2009,anchor_none,anchor_value,anchor_value,anchor_value,anchor_none,anchor_value,anchor_value,na,na,na,na,na,na
+District of Columbia,11,2010,anchor_none,anchor_value,anchor_value,anchor_value,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+District of Columbia,11,2011,anchor_none,anchor_value,anchor_value,anchor_value,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+District of Columbia,11,2012,anchor_none,anchor_value,anchor_value,anchor_value,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+District of Columbia,11,2013,anchor_none,anchor_value,anchor_value,anchor_value,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+District of Columbia,11,2014,anchor_none,anchor_value,anchor_value,anchor_value,anchor_none,anchor_value,anchor_value,na,na,na,na,na,na
+District of Columbia,11,2015,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+District of Columbia,11,2016,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+District of Columbia,11,2017,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_none,na,na,na,na,na,na
+District of Columbia,11,2018,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+District of Columbia,11,2019,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+District of Columbia,11,2020,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_none,na,na,na,na,na,na
+District of Columbia,11,2021,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_none,anchor_none,na,na,na,na,na,na
+District of Columbia,11,2022,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_none,anchor_none,na,na,na,na,na,na
+District of Columbia,11,2023,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_none,anchor_none,na,na,na,na,na,na
+District of Columbia,11,2024,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_none,anchor_none,na,na,na,na,na,na
+District of Columbia,11,2025,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na
+Florida,12,1995,anchor_one_side,anchor_value,anchor_value,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na
+Florida,12,1996,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,anchor_one_side,na,na,na,na,na,na
+Florida,12,1997,anchor_one_side,anchor_one_side,na,na,na,na,anchor_one_side,na,na,na,na,na,na
+Florida,12,1998,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Florida,12,1999,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Florida,12,2000,anchor_one_side,anchor_value,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Florida,12,2001,anchor_value,anchor_value,anchor_one_side,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na,na
+Florida,12,2002,anchor_one_side,anchor_value,anchor_one_side,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na,na
+Florida,12,2003,anchor_one_side,anchor_value,anchor_one_side,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na,na
+Florida,12,2004,anchor_one_side,anchor_value,anchor_one_side,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na,na
+Florida,12,2005,anchor_one_side,anchor_value,anchor_one_side,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na,na
+Florida,12,2006,anchor_one_side,anchor_value,anchor_one_side,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na,na
+Florida,12,2007,anchor_one_side,anchor_value,anchor_one_side,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na,na
+Florida,12,2008,anchor_one_side,anchor_value,anchor_one_side,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na,na
+Florida,12,2009,anchor_one_side,anchor_value,anchor_one_side,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na,na
+Florida,12,2010,anchor_one_side,anchor_value,anchor_one_side,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na,na
+Florida,12,2011,anchor_one_side,anchor_value,anchor_one_side,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na,na
+Florida,12,2012,anchor_one_side,anchor_value,anchor_one_side,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na,na
+Florida,12,2013,anchor_one_side,anchor_value,anchor_one_side,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na,na
+Florida,12,2014,anchor_one_side,anchor_value,anchor_one_side,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Florida,12,2015,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Florida,12,2016,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_changed,anchor_stable,anchor_changed,na,na,na,na,na,na
+Florida,12,2017,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_changed,anchor_stable,anchor_changed,na,na,na,na,na,na
+Florida,12,2018,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Florida,12,2019,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Florida,12,2020,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Florida,12,2021,anchor_value,anchor_value,anchor_one_side,anchor_value,anchor_one_side,anchor_value,anchor_value,na,na,na,na,na,na
+Florida,12,2022,anchor_value,anchor_value,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Florida,12,2023,anchor_value,anchor_value,anchor_one_side,anchor_one_side,anchor_one_side,anchor_value,anchor_value,na,na,na,na,na,na
+Florida,12,2024,anchor_value,anchor_value,anchor_one_side,anchor_one_side,anchor_one_side,anchor_value,anchor_value,anchor_value,na,na,na,na,na
+Florida,12,2025,anchor_value,anchor_value,anchor_one_side,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na
+Georgia,13,1995,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,na,na
+Georgia,13,1996,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,na,na
+Georgia,13,1997,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+Georgia,13,1998,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+Georgia,13,1999,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+Georgia,13,2000,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+Georgia,13,2001,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+Georgia,13,2002,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+Georgia,13,2003,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_value,na,na,na,na,na,na
+Georgia,13,2004,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_value,na,na,na,na,na,na
+Georgia,13,2005,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_value,na,na,na,na,na,na
+Georgia,13,2006,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_value_medium,na,na,na,na,na,na
+Georgia,13,2007,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_value,na,na,na,na,na,na
+Georgia,13,2008,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_value,na,na,na,na,na,na
+Georgia,13,2009,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_value_medium,na,na,na,na,na,na
+Georgia,13,2010,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+Georgia,13,2011,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+Georgia,13,2012,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+Georgia,13,2013,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+Georgia,13,2014,anchor_value,anchor_value,anchor_none,anchor_value,anchor_value,anchor_value,anchor_none,na,na,na,na,na,na
+Georgia,13,2015,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_value,na,na,na,na,na,na
+Georgia,13,2016,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+Georgia,13,2017,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+Georgia,13,2018,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+Georgia,13,2019,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_value,na,na,na,na,na,na
+Georgia,13,2020,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+Georgia,13,2021,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+Georgia,13,2022,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_value,na,na,na,na,na,na
+Georgia,13,2023,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_none,na,na,na,na,na,na
+Georgia,13,2024,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,anchor_value,na,na,na,na,na,na
+Georgia,13,2025,anchor_value,anchor_value,anchor_none,anchor_none,anchor_value,anchor_none,anchor_value,na,na,na,na,na,na
+Hawaii,15,1995,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,1996,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,1997,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,1998,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,1999,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2000,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2001,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2002,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2003,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2004,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2005,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2006,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2007,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2008,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2009,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2010,na,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2011,anchor_value_medium,anchor_value_medium,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2012,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2013,na,na,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2014,na,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2015,na,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2016,anchor_value_medium,anchor_value_medium,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2017,anchor_value_medium,anchor_value_medium,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2018,anchor_value_medium,anchor_value_medium,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2019,anchor_value_medium,anchor_value_medium,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2020,na,na,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2021,anchor_value_medium,anchor_value_medium,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2022,anchor_value_medium,anchor_value_medium,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2023,anchor_value_medium,anchor_value_medium,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2024,anchor_value_medium,anchor_value_medium,na,na,na,na,na,na,na,na,na,na,na
+Hawaii,15,2025,anchor_value_medium,anchor_value_medium,na,na,na,na,na,na,na,na,na,na,na
+Idaho,16,1995,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,1996,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,1997,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,1998,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,1999,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2000,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2001,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2002,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2003,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2004,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2005,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2006,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2007,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2008,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2009,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2010,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2011,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2012,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2013,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2014,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2015,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2016,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2017,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2018,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2019,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2020,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2021,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2022,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2023,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2024,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Idaho,16,2025,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Illinois,17,1995,anchor_value,anchor_value,na,na,na,na,na,anchor_value,anchor_value,na,na,na,na
+Illinois,17,1996,anchor_value,anchor_value,na,na,na,na,na,anchor_value,anchor_value,na,na,na,na
+Illinois,17,1997,anchor_value,anchor_value,na,na,na,na,na,anchor_value,anchor_value,na,na,na,na
+Illinois,17,1998,anchor_value,anchor_value,na,na,na,na,na,anchor_value,anchor_value,na,na,na,na
+Illinois,17,1999,anchor_value,anchor_value,na,na,na,na,na,anchor_value,anchor_value,na,na,na,na
+Illinois,17,2000,anchor_value,anchor_value,na,na,na,na,na,anchor_value,anchor_value,na,na,na,na
+Illinois,17,2001,anchor_value,anchor_value,na,na,na,na,na,anchor_value,anchor_value,na,na,na,na
+Illinois,17,2002,anchor_value,anchor_value,na,na,na,na,na,anchor_value,anchor_value,na,na,na,na
+Illinois,17,2003,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Illinois,17,2004,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Illinois,17,2005,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Illinois,17,2006,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Illinois,17,2007,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Illinois,17,2008,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Illinois,17,2009,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Illinois,17,2010,anchor_value,anchor_value,na,na,na,na,na,anchor_value,anchor_value,na,na,na,na
+Illinois,17,2011,anchor_value,anchor_value,na,na,na,na,na,anchor_value,anchor_value,na,na,na,na
+Illinois,17,2012,anchor_value,anchor_value,na,na,na,na,na,anchor_value,anchor_value,na,na,na,na
+Illinois,17,2013,anchor_value,anchor_value,na,na,na,na,na,anchor_value,anchor_value,na,na,na,na
+Illinois,17,2014,anchor_value,anchor_value,na,na,na,na,na,anchor_value,anchor_value,na,na,na,na
+Illinois,17,2015,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Illinois,17,2016,anchor_changed,anchor_changed,na,na,na,na,na,na,anchor_changed,na,na,na,na
+Illinois,17,2017,anchor_changed,anchor_changed,na,na,na,na,na,na,anchor_changed,na,na,na,na
+Illinois,17,2018,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Illinois,17,2019,anchor_changed,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Illinois,17,2020,anchor_changed,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Illinois,17,2021,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Illinois,17,2022,anchor_changed,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Illinois,17,2023,anchor_changed,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Illinois,17,2024,anchor_changed,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Illinois,17,2025,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Indiana,18,1995,na,na,na,na,na,na,na,na,na,na,na,na,na
+Indiana,18,1996,na,na,na,na,na,na,na,na,na,na,na,na,na
+Indiana,18,1997,na,na,na,na,na,na,na,na,na,na,na,na,na
+Indiana,18,1998,na,na,na,na,na,na,na,na,na,na,na,na,na
+Indiana,18,1999,na,na,na,na,na,na,na,na,na,na,na,na,na
+Indiana,18,2000,anchor_one_side,anchor_one_side,na,na,na,anchor_one_side,na,na,na,na,na,na,na
+Indiana,18,2001,anchor_one_side,anchor_one_side,na,na,na,anchor_one_side,na,na,na,na,na,na,na
+Indiana,18,2002,anchor_one_side,anchor_one_side,na,na,na,anchor_one_side,na,na,na,na,na,na,na
+Indiana,18,2003,anchor_one_side,anchor_one_side,na,na,na,anchor_one_side,na,na,na,na,na,na,na
+Indiana,18,2004,anchor_value,anchor_value,na,anchor_one_side,anchor_one_side,anchor_value,anchor_one_side,anchor_one_side,na,na,na,na,na
+Indiana,18,2005,anchor_value,anchor_value,na,anchor_one_side,anchor_one_side,anchor_value,anchor_one_side,anchor_one_side,na,na,na,na,na
+Indiana,18,2006,anchor_value,anchor_value,na,anchor_one_side,anchor_one_side,anchor_value,anchor_one_side,anchor_one_side,na,na,na,na,na
+Indiana,18,2007,anchor_value,anchor_value,na,anchor_one_side,anchor_one_side,anchor_value,anchor_one_side,anchor_one_side,na,na,na,na,na
+Indiana,18,2008,anchor_one_side,anchor_one_side,na,anchor_value,na,anchor_one_side,na,na,na,na,na,na,na
+Indiana,18,2009,anchor_one_side,anchor_one_side,na,na,na,anchor_one_side,na,na,na,na,na,na,na
+Indiana,18,2010,anchor_value,anchor_value,na,anchor_one_side,anchor_one_side,anchor_value,na,anchor_one_side,na,na,na,na,na
+Indiana,18,2011,anchor_value,anchor_value,na,anchor_one_side,anchor_one_side,anchor_value,na,anchor_one_side,na,na,na,na,na
+Indiana,18,2012,anchor_value,anchor_value,na,anchor_one_side,anchor_one_side,anchor_value,na,anchor_one_side,na,na,na,na,na
+Indiana,18,2013,anchor_value,anchor_value,na,anchor_one_side,anchor_one_side,anchor_value,na,anchor_one_side,na,na,na,na,na
+Indiana,18,2014,anchor_value,anchor_value,na,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na
+Indiana,18,2015,anchor_value,anchor_value,na,anchor_value_medium,anchor_value_medium,anchor_value,anchor_value_medium,anchor_value_medium,na,na,na,na,na
+Indiana,18,2016,anchor_value,anchor_value,na,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na
+Indiana,18,2017,anchor_value,anchor_value,na,anchor_value_medium,anchor_value_medium,anchor_value,anchor_value_medium,anchor_value_medium,na,na,na,na,na
+Indiana,18,2018,anchor_value,anchor_value,na,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na
+Indiana,18,2019,anchor_value,anchor_value,na,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na
+Indiana,18,2020,anchor_value,anchor_value,na,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na
+Indiana,18,2021,anchor_value,anchor_value,na,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na
+Indiana,18,2022,anchor_value,anchor_value,na,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na
+Indiana,18,2023,anchor_value,anchor_value,na,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na
+Indiana,18,2024,anchor_value,anchor_value,na,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na
+Indiana,18,2025,anchor_value,anchor_value_medium,na,na,na,anchor_value,na,anchor_value,na,na,na,na,na
+Iowa,19,1995,anchor_value,anchor_value,na,na,na,anchor_value,anchor_value,na,na,na,na,na,na
+Iowa,19,1996,anchor_value,anchor_value,na,na,na,anchor_value,anchor_value,na,na,na,na,na,na
+Iowa,19,1997,anchor_value,anchor_value,na,na,na,anchor_value,anchor_value,na,na,na,na,na,na
+Iowa,19,1998,anchor_one_side,anchor_value,na,na,na,anchor_value,anchor_one_side,na,na,na,na,na,na
+Iowa,19,1999,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Iowa,19,2000,anchor_one_side,anchor_value,na,na,na,anchor_value,anchor_one_side,na,na,na,na,na,na
+Iowa,19,2001,anchor_one_side,anchor_value,na,na,na,anchor_value,anchor_one_side,na,na,na,na,na,na
+Iowa,19,2002,anchor_value,anchor_value,na,na,na,anchor_value,anchor_one_side,na,na,na,na,na,na
+Iowa,19,2003,anchor_one_side,anchor_value,anchor_one_side,anchor_one_side,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Iowa,19,2004,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Iowa,19,2005,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Iowa,19,2006,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Iowa,19,2007,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Iowa,19,2008,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Iowa,19,2009,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Iowa,19,2010,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Iowa,19,2011,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Iowa,19,2012,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Iowa,19,2013,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Iowa,19,2014,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Iowa,19,2015,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Iowa,19,2016,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_changed,na,na,na,na,na,na
+Iowa,19,2017,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_changed,na,na,na,na,na,na
+Iowa,19,2018,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Iowa,19,2019,anchor_one_side,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_one_side,na,na,na,na,na,na
+Iowa,19,2020,anchor_changed,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_one_side,na,na,na,na,na,na
+Iowa,19,2021,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Iowa,19,2022,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_one_side,na,na,na,na,na,na
+Iowa,19,2023,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_one_side,na,na,na,na,na,na
+Iowa,19,2024,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_one_side,na,na,na,na,na,na
+Iowa,19,2025,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Kansas,20,1995,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,1996,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,1997,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,1998,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,1999,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,2000,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,2001,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,2002,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,2003,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,2004,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,2005,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,2006,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,2007,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,2008,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,2009,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,2010,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,2011,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,2012,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,2013,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,2014,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,2015,anchor_value,anchor_value,na,na,na,anchor_value,na,na,na,na,na,na,na
+Kansas,20,2016,anchor_changed,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,2017,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,2018,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,2019,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,2020,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,2021,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,2022,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,2023,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,2024,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Kansas,20,2025,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Kentucky,21,1995,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Kentucky,21,1996,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Kentucky,21,1997,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Kentucky,21,1998,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Kentucky,21,1999,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Kentucky,21,2000,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Kentucky,21,2001,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Kentucky,21,2002,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Kentucky,21,2003,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Kentucky,21,2004,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Kentucky,21,2005,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Kentucky,21,2006,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Kentucky,21,2007,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Kentucky,21,2008,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Kentucky,21,2009,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Kentucky,21,2010,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Kentucky,21,2011,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Kentucky,21,2012,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Kentucky,21,2013,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Kentucky,21,2014,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+Kentucky,21,2015,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Kentucky,21,2016,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_changed,na,na,na,na,na,na
+Kentucky,21,2017,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_changed,na,na,na,na,na,na
+Kentucky,21,2018,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Kentucky,21,2019,anchor_stable,anchor_changed,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_changed,na,na,na,na,na,na
+Kentucky,21,2020,anchor_stable,anchor_changed,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_changed,na,na,na,na,na,na
+Kentucky,21,2021,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Kentucky,21,2022,anchor_one_side,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_one_side,na,na,na,na,na,na
+Kentucky,21,2023,anchor_one_side,anchor_stable,anchor_one_side,anchor_stable,anchor_stable,anchor_stable,anchor_one_side,na,na,na,na,na,na
+Kentucky,21,2024,anchor_one_side,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_one_side,na,na,na,na,na,na
+Kentucky,21,2025,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Louisiana,22,1995,anchor_value,na,na,na,na,na,na,na,na,na,na,na,na
+Louisiana,22,1996,anchor_value,na,na,na,na,na,na,na,na,na,na,na,na
+Louisiana,22,1997,anchor_value,anchor_value,anchor_value,na,anchor_value,na,anchor_none,na,na,na,na,na,na
+Louisiana,22,1998,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_none,na,na,na,na,na,na
+Louisiana,22,1999,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Louisiana,22,2000,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Louisiana,22,2001,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Louisiana,22,2002,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Louisiana,22,2003,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Louisiana,22,2004,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Louisiana,22,2005,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_none,na,na,na,na,na,na
+Louisiana,22,2006,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_none,na,na,na,na,na,na
+Louisiana,22,2007,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_none,na,na,na,na,na,na
+Louisiana,22,2008,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Louisiana,22,2009,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Louisiana,22,2010,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Louisiana,22,2011,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Louisiana,22,2012,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Louisiana,22,2013,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Louisiana,22,2014,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Louisiana,22,2015,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Louisiana,22,2016,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Louisiana,22,2017,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Louisiana,22,2018,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Louisiana,22,2019,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Louisiana,22,2020,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Louisiana,22,2021,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Louisiana,22,2022,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Louisiana,22,2023,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Louisiana,22,2024,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Louisiana,22,2025,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_none,anchor_value,na,na,na,na,na,na
+Maine,23,1995,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Maine,23,1996,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Maine,23,1997,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Maine,23,1998,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Maine,23,1999,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Maine,23,2000,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Maine,23,2001,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Maine,23,2002,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Maine,23,2003,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Maine,23,2004,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Maine,23,2005,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Maine,23,2006,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,na,na,anchor_none,na,anchor_value,na,na
+Maine,23,2007,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,na,na,anchor_none,na,anchor_value,na,na
+Maine,23,2008,anchor_value,anchor_value,anchor_value,anchor_none,anchor_none,anchor_value,na,na,anchor_none,na,anchor_value,na,na
+Maine,23,2009,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,na,na,anchor_none,na,anchor_value,na,na
+Maine,23,2010,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,na,na,anchor_none,na,anchor_value,na,na
+Maine,23,2011,anchor_value,anchor_value,anchor_value,anchor_none,anchor_none,anchor_value,na,na,anchor_none,na,anchor_value,na,na
+Maine,23,2012,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,na,na,anchor_none,na,anchor_value,na,na
+Maine,23,2013,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,na,na,anchor_none,na,anchor_value,na,na
+Maine,23,2014,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,na,na,anchor_none,na,anchor_value,na,na
+Maine,23,2015,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,na,na,anchor_none,na,anchor_value,na,na
+Maine,23,2016,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,na,na,anchor_none,na,anchor_value,na,na
+Maine,23,2017,anchor_value,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,na,na,anchor_none,na,anchor_value,na,na
+Maine,23,2018,anchor_none,anchor_value,anchor_none,anchor_none,anchor_none,anchor_value,na,na,anchor_value,na,anchor_value,na,na
+Maine,23,2019,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,anchor_value,na,anchor_value,na,na
+Maine,23,2020,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,anchor_none,na,anchor_value,na,anchor_none
+Maine,23,2021,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,anchor_value,na,anchor_value,na,anchor_none
+Maine,23,2022,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,anchor_value,na,anchor_value,na,anchor_none
+Maine,23,2023,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,anchor_value,na,anchor_value,na,anchor_none
+Maine,23,2024,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,anchor_value,na,anchor_value,na,anchor_none
+Maine,23,2025,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,anchor_value,na,anchor_value,anchor_value,anchor_none
+Maryland,24,1995,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Maryland,24,1996,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Maryland,24,1997,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Maryland,24,1998,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Maryland,24,1999,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Maryland,24,2000,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Maryland,24,2001,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Maryland,24,2002,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Maryland,24,2003,anchor_one_side,anchor_one_side,na,na,na,na,anchor_one_side,na,na,na,na,na,na
+Maryland,24,2004,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Maryland,24,2005,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Maryland,24,2006,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Maryland,24,2007,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Maryland,24,2008,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Maryland,24,2009,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Maryland,24,2010,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Maryland,24,2011,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Maryland,24,2012,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Maryland,24,2013,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Maryland,24,2014,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Maryland,24,2015,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Maryland,24,2016,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_changed,na,na,na,na,na,na
+Maryland,24,2017,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_changed,na,na,na,na,na,na
+Maryland,24,2018,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Maryland,24,2019,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_changed,na,na,na,na,na,na
+Maryland,24,2020,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_changed,na,na,na,na,na,na
+Maryland,24,2021,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Maryland,24,2022,anchor_stable,anchor_changed,anchor_changed,anchor_changed,anchor_changed,anchor_stable,anchor_one_side,na,na,na,na,na,na
+Maryland,24,2023,anchor_stable,anchor_changed,anchor_one_side,anchor_one_side,anchor_one_side,anchor_stable,anchor_one_side,na,na,na,na,na,na
+Maryland,24,2024,anchor_stable,anchor_changed,anchor_one_side,anchor_one_side,anchor_one_side,anchor_stable,anchor_one_side,na,na,na,na,na,na
+Maryland,24,2025,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na
+Massachusetts,25,1995,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_none,na,na,na
+Massachusetts,25,1996,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_none,na,na,na
+Massachusetts,25,1997,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_none,na,na,na
+Massachusetts,25,1998,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_none,na,na,na
+Massachusetts,25,1999,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_none,na,na,na
+Massachusetts,25,2000,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_none,na,na,na
+Massachusetts,25,2001,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_none,na,na,na
+Massachusetts,25,2002,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_value,na,na,na
+Massachusetts,25,2003,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_none,na,na,na
+Massachusetts,25,2004,anchor_none,anchor_value,na,na,na,na,anchor_value,na,na,na,na,anchor_value,anchor_none
+Massachusetts,25,2005,anchor_none,anchor_value,na,na,na,na,anchor_value,na,na,na,na,anchor_value,anchor_value
+Massachusetts,25,2006,anchor_none,anchor_value,na,na,na,na,anchor_value,na,na,na,na,anchor_value,anchor_value
+Massachusetts,25,2007,anchor_none,anchor_value,na,na,na,na,anchor_value,na,na,na,na,anchor_value,anchor_value
+Massachusetts,25,2008,anchor_none,anchor_value,na,na,na,na,anchor_value,na,na,na,na,anchor_value,anchor_none
+Massachusetts,25,2009,anchor_none,anchor_value,na,na,na,na,anchor_value,na,na,na,na,anchor_value,anchor_none
+Massachusetts,25,2010,anchor_none,anchor_value,na,na,na,na,anchor_value,na,na,na,na,anchor_value,anchor_none
+Massachusetts,25,2011,anchor_none,anchor_value,na,na,na,na,anchor_value,na,na,na,na,anchor_value,anchor_none
+Massachusetts,25,2012,anchor_none,anchor_value,na,na,na,na,anchor_value,na,na,na,na,anchor_value,anchor_none
+Massachusetts,25,2013,anchor_none,anchor_value,na,na,na,na,anchor_value,na,na,na,na,anchor_value,anchor_value
+Massachusetts,25,2014,anchor_none,anchor_value,na,na,na,na,anchor_value,na,na,na,na,anchor_value,anchor_none
+Massachusetts,25,2015,anchor_none,anchor_value,na,na,na,na,anchor_value,na,na,na,na,anchor_value,anchor_value
+Massachusetts,25,2016,anchor_none,anchor_value,na,na,na,na,anchor_value,na,na,na,na,anchor_value,anchor_none
+Massachusetts,25,2017,anchor_none,anchor_value,na,na,na,na,anchor_value,na,na,na,na,anchor_value,anchor_none
+Massachusetts,25,2018,anchor_none,anchor_value,na,na,na,na,anchor_value,na,na,na,na,anchor_value,anchor_none
+Massachusetts,25,2019,anchor_none,anchor_value,na,na,na,na,anchor_value,na,na,na,na,anchor_value,anchor_value
+Massachusetts,25,2020,anchor_none,anchor_value,na,na,na,na,anchor_value,na,na,na,na,anchor_value,anchor_value
+Massachusetts,25,2021,anchor_none,anchor_value,na,na,na,na,anchor_value,na,na,na,na,anchor_value,anchor_value
+Massachusetts,25,2022,anchor_none,anchor_value,na,na,na,na,anchor_value,na,na,na,na,anchor_value,anchor_value
+Massachusetts,25,2023,anchor_none,anchor_value,na,na,na,na,anchor_value,na,na,na,na,anchor_value,anchor_value
+Massachusetts,25,2024,anchor_none,anchor_value,na,na,na,na,anchor_value,na,na,na,na,anchor_value,anchor_value
+Massachusetts,25,2025,anchor_none,anchor_value,na,na,na,na,anchor_value,na,na,na,na,anchor_value,anchor_value
+Michigan,26,1995,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Michigan,26,1996,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Michigan,26,1997,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Michigan,26,1998,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Michigan,26,1999,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Michigan,26,2000,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Michigan,26,2001,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Michigan,26,2002,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Michigan,26,2003,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Michigan,26,2004,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Michigan,26,2005,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Michigan,26,2006,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Michigan,26,2007,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Michigan,26,2008,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Michigan,26,2009,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Michigan,26,2010,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Michigan,26,2011,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Michigan,26,2012,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Michigan,26,2013,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Michigan,26,2014,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Michigan,26,2015,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Michigan,26,2016,anchor_stable,anchor_changed,na,na,na,na,na,na,anchor_stable,na,na,na,na
+Michigan,26,2017,anchor_stable,anchor_changed,na,na,na,na,na,na,anchor_stable,na,na,na,na
+Michigan,26,2018,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Michigan,26,2019,anchor_stable,anchor_changed,na,na,na,na,na,na,anchor_stable,na,na,na,na
+Michigan,26,2020,anchor_stable,anchor_changed,na,na,na,na,na,na,anchor_stable,na,na,na,na
+Michigan,26,2021,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Michigan,26,2022,anchor_stable,anchor_changed,na,na,na,na,na,na,anchor_stable,na,na,na,na
+Michigan,26,2023,anchor_stable,anchor_changed,na,na,na,na,na,na,anchor_stable,na,na,na,na
+Michigan,26,2024,anchor_stable,anchor_changed,na,na,na,na,na,na,anchor_stable,na,na,na,na
+Michigan,26,2025,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Minnesota,27,1995,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Minnesota,27,1996,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Minnesota,27,1997,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Minnesota,27,1998,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Minnesota,27,1999,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Minnesota,27,2000,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Minnesota,27,2001,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Minnesota,27,2002,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Minnesota,27,2003,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Minnesota,27,2004,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Minnesota,27,2005,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Minnesota,27,2006,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Minnesota,27,2007,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Minnesota,27,2008,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Minnesota,27,2009,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Minnesota,27,2010,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Minnesota,27,2011,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Minnesota,27,2012,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Minnesota,27,2013,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Minnesota,27,2014,anchor_one_side,anchor_one_side,na,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na
+Minnesota,27,2015,anchor_value,anchor_value,na,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Minnesota,27,2016,anchor_changed,anchor_changed,na,na,na,anchor_stable,na,na,na,na,na,na,na
+Minnesota,27,2017,anchor_changed,anchor_changed,na,na,na,anchor_stable,na,na,na,na,na,na,na
+Minnesota,27,2018,anchor_value,anchor_value,na,na,na,anchor_value,na,na,na,na,na,na,na
+Minnesota,27,2019,anchor_stable,anchor_changed,na,na,na,anchor_stable,na,na,na,na,na,na,na
+Minnesota,27,2020,anchor_stable,anchor_changed,na,na,na,anchor_stable,na,na,na,na,na,na,na
+Minnesota,27,2021,anchor_value,anchor_value,na,anchor_value,anchor_value,anchor_value,na,na,anchor_value,na,na,na,na
+Minnesota,27,2022,anchor_stable,anchor_changed,na,anchor_one_side,anchor_one_side,anchor_one_side,na,na,anchor_stable,na,na,na,na
+Minnesota,27,2023,anchor_stable,anchor_changed,na,anchor_one_side,anchor_one_side,anchor_one_side,na,na,anchor_stable,na,na,na,na
+Minnesota,27,2024,anchor_stable,anchor_changed,na,anchor_one_side,anchor_one_side,anchor_one_side,na,na,anchor_stable,na,na,na,na
+Minnesota,27,2025,anchor_value,anchor_value,na,anchor_one_side,anchor_one_side,anchor_one_side,na,na,anchor_value,na,na,na,na
+Mississippi,28,1995,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Mississippi,28,1996,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Mississippi,28,1997,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Mississippi,28,1998,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Mississippi,28,1999,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Mississippi,28,2000,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Mississippi,28,2001,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Mississippi,28,2002,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Mississippi,28,2003,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Mississippi,28,2004,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Mississippi,28,2005,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Mississippi,28,2006,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na,na
+Mississippi,28,2007,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Mississippi,28,2008,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Mississippi,28,2009,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Mississippi,28,2010,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Mississippi,28,2011,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Mississippi,28,2012,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na
+Mississippi,28,2013,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na
+Mississippi,28,2014,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na
+Mississippi,28,2015,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Mississippi,28,2016,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,na,na,na,na,na,na,na,na
+Mississippi,28,2017,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,na,na,na,na,na,na,na,na
+Mississippi,28,2018,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Mississippi,28,2019,anchor_changed,anchor_changed,anchor_stable,anchor_stable,anchor_stable,na,na,na,na,na,na,na,na
+Mississippi,28,2020,anchor_changed,anchor_changed,anchor_stable,anchor_stable,anchor_stable,na,na,na,na,na,na,na,na
+Mississippi,28,2021,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Mississippi,28,2022,anchor_one_side,anchor_changed,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na
+Mississippi,28,2023,anchor_one_side,anchor_changed,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na
+Mississippi,28,2024,anchor_one_side,anchor_changed,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na
+Mississippi,28,2025,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na
+Missouri,29,1995,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Missouri,29,1996,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Missouri,29,1997,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Missouri,29,1998,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Missouri,29,1999,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Missouri,29,2000,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Missouri,29,2001,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Missouri,29,2002,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Missouri,29,2003,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Missouri,29,2004,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Missouri,29,2005,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Missouri,29,2006,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Missouri,29,2007,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Missouri,29,2008,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Missouri,29,2009,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Missouri,29,2010,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Missouri,29,2011,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Missouri,29,2012,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Missouri,29,2013,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_none,na,na,na,na,na,na
+Missouri,29,2014,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Missouri,29,2015,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value_medium,na,na,na,na,na,na
+Missouri,29,2016,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value_medium,na,na,na,na,na,na
+Missouri,29,2017,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Missouri,29,2018,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Missouri,29,2019,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Missouri,29,2020,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Missouri,29,2021,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Missouri,29,2022,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Missouri,29,2023,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Missouri,29,2024,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Missouri,29,2025,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+Montana,30,1995,anchor_value,anchor_value,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Montana,30,1996,anchor_value,anchor_value,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Montana,30,1997,anchor_value,anchor_value,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Montana,30,1998,anchor_value,anchor_value,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Montana,30,1999,anchor_value,anchor_value,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Montana,30,2000,anchor_value,anchor_value,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Montana,30,2001,anchor_value,anchor_value,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Montana,30,2002,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Montana,30,2003,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Montana,30,2004,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Montana,30,2005,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Montana,30,2006,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Montana,30,2007,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Montana,30,2008,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Montana,30,2009,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Montana,30,2010,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Montana,30,2011,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Montana,30,2012,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Montana,30,2013,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Montana,30,2014,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Montana,30,2015,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Montana,30,2016,anchor_stable,anchor_changed,na,na,na,na,na,na,anchor_stable,na,na,na,na
+Montana,30,2017,anchor_stable,anchor_changed,na,na,na,na,na,na,anchor_stable,na,na,na,na
+Montana,30,2018,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Montana,30,2019,anchor_stable,anchor_changed,na,na,na,na,na,na,anchor_stable,na,na,na,na
+Montana,30,2020,anchor_stable,anchor_changed,na,na,na,na,na,na,anchor_stable,na,na,na,na
+Montana,30,2021,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Montana,30,2022,anchor_stable,anchor_changed,na,na,na,na,na,na,anchor_stable,na,na,na,na
+Montana,30,2023,anchor_stable,anchor_changed,na,na,na,na,na,na,anchor_stable,na,na,na,na
+Montana,30,2024,anchor_stable,anchor_changed,na,na,na,na,na,na,anchor_stable,na,na,na,na
+Montana,30,2025,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Nebraska,31,1995,anchor_value,anchor_value,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Nebraska,31,1996,anchor_value,anchor_value,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Nebraska,31,1997,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,1998,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,1999,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,2000,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,2001,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,2002,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,2003,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,2004,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,2005,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,2006,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,2007,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,2008,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,2009,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,2010,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,2011,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,2012,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,2013,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,2014,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,2015,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,2016,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,2017,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,2018,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,2019,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,2020,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,2021,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,2022,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,2023,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nebraska,31,2024,anchor_value,anchor_value,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Nebraska,31,2025,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Nevada,32,1995,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nevada,32,1996,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nevada,32,1997,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nevada,32,1998,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nevada,32,1999,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nevada,32,2000,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nevada,32,2001,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nevada,32,2002,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nevada,32,2003,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nevada,32,2004,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nevada,32,2005,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nevada,32,2006,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nevada,32,2007,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nevada,32,2008,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nevada,32,2009,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nevada,32,2010,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nevada,32,2011,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nevada,32,2012,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nevada,32,2013,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nevada,32,2014,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nevada,32,2015,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nevada,32,2016,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Nevada,32,2017,anchor_value,anchor_changed,na,na,na,na,anchor_changed,na,na,na,anchor_changed,na,na
+Nevada,32,2018,anchor_value,anchor_value,na,na,na,na,anchor_value,na,na,na,anchor_value,na,na
+Nevada,32,2019,anchor_value,anchor_value,na,na,na,na,anchor_changed,na,na,na,anchor_stable,na,na
+Nevada,32,2020,anchor_value,anchor_value,na,na,na,na,anchor_changed,na,na,na,anchor_stable,na,na
+Nevada,32,2021,anchor_value,anchor_value,na,na,na,anchor_value,na,na,na,na,anchor_value,na,na
+Nevada,32,2022,anchor_value,anchor_one_side,na,na,na,anchor_value,na,na,na,na,anchor_value,na,na
+Nevada,32,2023,anchor_value,anchor_one_side,na,na,na,anchor_value,na,na,na,na,anchor_value,na,na
+Nevada,32,2024,anchor_value,anchor_one_side,na,na,na,anchor_value,na,na,na,na,anchor_value,na,na
+Nevada,32,2025,anchor_value,anchor_value,na,na,na,anchor_value,anchor_value,na,na,na,na,na,na
+New Hampshire,33,1995,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,na,na,anchor_none
+New Hampshire,33,1996,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,na,na,anchor_none
+New Hampshire,33,1997,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,na,na,anchor_none
+New Hampshire,33,1998,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,na,na,anchor_none
+New Hampshire,33,1999,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,na,na,anchor_none
+New Hampshire,33,2000,anchor_value,anchor_value,na,na,na,na,na,anchor_value,na,na,na,na,anchor_value
+New Hampshire,33,2001,anchor_value,anchor_value,na,na,na,na,na,anchor_value,na,na,na,na,anchor_value
+New Hampshire,33,2002,anchor_value,anchor_value,na,na,na,na,na,anchor_value,na,na,na,na,anchor_value
+New Hampshire,33,2003,anchor_value,anchor_value,na,na,na,na,na,anchor_value,na,na,na,na,anchor_value
+New Hampshire,33,2004,anchor_value,anchor_value,na,na,na,na,na,anchor_value,na,na,na,na,anchor_value
+New Hampshire,33,2005,anchor_value,anchor_value,na,na,na,na,na,anchor_value,na,na,na,na,anchor_value
+New Hampshire,33,2006,anchor_none,na,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,na,na,anchor_none
+New Hampshire,33,2007,anchor_none,anchor_one_side,na,na,na,na,na,na,na,na,na,anchor_value,anchor_none
+New Hampshire,33,2008,anchor_none,na,na,na,na,na,na,anchor_none,na,na,na,na,anchor_none
+New Hampshire,33,2009,anchor_none,anchor_none,na,na,na,na,na,na,na,na,na,na,anchor_none
+New Hampshire,33,2010,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na,anchor_value
+New Hampshire,33,2011,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na,anchor_value
+New Hampshire,33,2012,anchor_value,anchor_value,na,na,na,na,na,anchor_value,na,na,na,na,anchor_value
+New Hampshire,33,2013,anchor_value,anchor_value,na,na,na,na,na,anchor_value,na,na,na,na,anchor_value
+New Hampshire,33,2014,anchor_value,anchor_value,na,na,na,na,na,anchor_none,na,na,na,na,anchor_value
+New Hampshire,33,2015,anchor_none,anchor_value,na,na,na,na,na,anchor_none,na,na,na,na,anchor_value
+New Hampshire,33,2016,anchor_none,anchor_value,na,na,na,na,na,anchor_value,na,na,na,na,anchor_value
+New Hampshire,33,2017,anchor_none,anchor_value,na,na,na,na,na,anchor_value,na,na,na,na,anchor_value
+New Hampshire,33,2018,anchor_value,anchor_value,na,na,na,na,na,anchor_value,na,na,na,na,anchor_value
+New Hampshire,33,2019,anchor_value,anchor_value,na,na,na,na,na,anchor_value,na,na,na,na,anchor_value
+New Hampshire,33,2020,anchor_value,anchor_value,na,na,na,na,na,anchor_value,na,na,na,na,anchor_value
+New Hampshire,33,2021,anchor_value,anchor_value,na,na,na,na,na,anchor_value,na,na,na,na,anchor_value
+New Hampshire,33,2022,anchor_value,anchor_value,na,na,na,na,na,anchor_value,na,na,na,na,anchor_value
+New Hampshire,33,2023,anchor_value,anchor_value,na,na,na,na,na,anchor_value,na,na,na,na,anchor_value
+New Hampshire,33,2024,anchor_value,anchor_value,na,na,na,na,na,anchor_value,na,na,na,na,anchor_value
+New Hampshire,33,2025,anchor_none,anchor_value,na,na,na,anchor_value,anchor_value,anchor_value,na,na,na,anchor_value,anchor_value
+New Jersey,34,1995,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+New Jersey,34,1996,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+New Jersey,34,1997,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+New Jersey,34,1998,anchor_value,anchor_value,na,anchor_none,anchor_value,na,anchor_value,anchor_value,na,na,na,na,na
+New Jersey,34,1999,anchor_one_side,anchor_one_side,na,anchor_none,anchor_value,na,na,anchor_value,na,na,na,na,na
+New Jersey,34,2000,anchor_value,anchor_value,na,anchor_none,anchor_value,na,anchor_value_medium,anchor_value,na,na,na,na,na
+New Jersey,34,2001,anchor_value,anchor_value,na,anchor_value,anchor_value,na,anchor_value_medium,anchor_value,na,na,na,na,na
+New Jersey,34,2002,anchor_value,anchor_value,na,anchor_value,anchor_value,na,anchor_value_medium,anchor_value,na,na,na,na,na
+New Jersey,34,2003,anchor_value_medium,anchor_value_medium,na,na,na,na,na,na,na,na,na,anchor_value,anchor_value
+New Jersey,34,2004,anchor_value_medium,anchor_value_medium,na,na,na,na,na,na,na,na,na,anchor_value,anchor_value
+New Jersey,34,2005,anchor_value_medium,anchor_value_medium,na,na,na,na,na,na,na,na,na,anchor_value,anchor_value
+New Jersey,34,2006,anchor_value_medium,anchor_value_medium,na,na,na,na,na,na,na,na,na,anchor_value,anchor_value
+New Jersey,34,2007,anchor_value_medium,anchor_value_medium,na,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,anchor_value
+New Jersey,34,2008,anchor_value_medium,anchor_value_medium,na,na,na,na,na,na,na,na,na,anchor_value,anchor_value
+New Jersey,34,2009,anchor_value,anchor_value,na,na,na,na,anchor_value,na,na,anchor_value,na,anchor_none,anchor_none
+New Jersey,34,2010,anchor_none,anchor_value,na,na,na,na,anchor_value_medium,na,na,anchor_value,na,anchor_none,anchor_none
+New Jersey,34,2011,anchor_none,anchor_value,na,na,na,na,anchor_value_medium,na,na,anchor_value,na,anchor_none,anchor_none
+New Jersey,34,2012,anchor_none,anchor_value,na,na,na,na,anchor_value_medium,na,na,anchor_value,na,anchor_none,anchor_none
+New Jersey,34,2013,anchor_none,anchor_value,na,na,na,na,anchor_value_medium,na,na,anchor_none,na,anchor_none,anchor_none
+New Jersey,34,2014,anchor_none,anchor_value,na,na,na,na,na,na,na,anchor_none,na,anchor_none,anchor_none
+New Jersey,34,2015,anchor_none,anchor_changed,na,na,na,na,na,na,na,na,na,anchor_none,anchor_none
+New Jersey,34,2016,anchor_none,anchor_changed,na,na,na,na,na,na,na,na,na,anchor_none,anchor_none
+New Jersey,34,2017,anchor_none,anchor_value,na,na,na,na,anchor_value_medium,na,na,na,na,anchor_none,anchor_none
+New Jersey,34,2018,anchor_none,anchor_changed,na,na,na,na,na,na,na,na,na,anchor_changed,anchor_changed
+New Jersey,34,2019,anchor_none,anchor_value,na,na,na,na,anchor_value_medium,na,na,na,na,anchor_value,anchor_value
+New Jersey,34,2020,anchor_none,anchor_value,na,na,na,na,na,na,na,anchor_value,na,anchor_value,anchor_value
+New Jersey,34,2021,anchor_none,anchor_changed,na,na,na,na,na,na,na,na,na,anchor_stable,anchor_stable
+New Jersey,34,2022,anchor_none,anchor_value,na,na,na,na,anchor_value_medium,na,na,na,na,anchor_value,anchor_value
+New Jersey,34,2023,anchor_none,anchor_value,na,na,na,na,na,na,na,na,na,anchor_value,anchor_value
+New Jersey,34,2024,anchor_none,anchor_changed,na,na,na,na,na,na,na,na,na,anchor_stable,anchor_changed
+New Jersey,34,2025,anchor_none,anchor_value,na,na,na,na,na,na,na,anchor_value,na,anchor_value,anchor_none
+New Mexico,35,1995,anchor_value,anchor_value,na,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,1996,anchor_value,anchor_value,na,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,1997,anchor_value,anchor_value,na,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,1998,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,1999,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2000,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2001,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2002,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2003,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2004,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2005,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2006,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2007,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2008,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2009,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2010,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2011,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2012,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2013,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2014,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2015,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2016,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2017,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2018,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2019,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2020,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2021,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2022,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2023,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2024,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New Mexico,35,2025,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New York,36,1995,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,anchor_value,na
+New York,36,1996,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,anchor_value,na
+New York,36,1997,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,anchor_value,na
+New York,36,1998,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+New York,36,1999,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+New York,36,2000,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+New York,36,2001,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+New York,36,2002,anchor_one_side,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+New York,36,2003,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+New York,36,2004,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+New York,36,2005,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+New York,36,2006,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+New York,36,2007,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+New York,36,2008,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New York,36,2009,anchor_one_side,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_one_side,na,na,na,na,na,na
+New York,36,2010,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+New York,36,2011,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+New York,36,2012,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+New York,36,2013,anchor_one_side,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_one_side,na,na,na,na,na,na
+New York,36,2014,anchor_one_side,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_one_side,na,na,na,na,na,na
+New York,36,2015,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+New York,36,2016,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_changed,na,na,na,na,na,na
+New York,36,2017,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_changed,na,na,na,na,na,na
+New York,36,2018,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,anchor_value,anchor_value
+New York,36,2019,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_changed,na,na,na,na,anchor_stable,anchor_changed
+New York,36,2020,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_changed,na,na,na,na,anchor_stable,anchor_changed
+New York,36,2021,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,anchor_value,na
+New York,36,2022,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_one_side,na,na,na,na,anchor_changed,na
+New York,36,2023,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_one_side,na,na,na,na,anchor_changed,na
+New York,36,2024,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_one_side,na,na,na,na,anchor_changed,na
+New York,36,2025,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+North Carolina,37,1995,anchor_value,anchor_value,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,1996,anchor_value,anchor_value,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,1997,anchor_value,anchor_value,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,1998,anchor_value,anchor_value,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,1999,anchor_value,anchor_value,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,2000,anchor_value,anchor_value,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,2001,anchor_value,anchor_value,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,2002,anchor_value,anchor_value,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,2003,anchor_value,anchor_value,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,2004,anchor_value,anchor_value,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,2005,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,2006,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,2007,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,2008,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,2009,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,2010,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,2011,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,2012,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,2013,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,2014,anchor_one_side,anchor_value,na,na,na,na,anchor_value,na,na,na,anchor_value,na,na
+North Carolina,37,2015,anchor_value,anchor_value,na,na,na,na,na,anchor_value,na,na,anchor_value,na,na
+North Carolina,37,2016,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,2017,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,2018,anchor_value,anchor_value,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,2019,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,2020,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,2021,anchor_value,anchor_value,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,2022,anchor_one_side,anchor_changed,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,2023,anchor_one_side,anchor_changed,na,na,na,na,na,na,na,na,anchor_value,na,na
+North Carolina,37,2024,anchor_one_side,anchor_changed,na,na,na,na,anchor_value,na,na,na,anchor_value,na,na
+North Carolina,37,2025,anchor_one_side,anchor_value,na,na,na,na,na,anchor_one_side,na,na,anchor_value,na,na
+North Dakota,38,1995,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,anchor_value
+North Dakota,38,1996,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,anchor_one_side
+North Dakota,38,1997,anchor_value,anchor_one_side,na,na,na,na,na,na,na,na,na,na,anchor_value
+North Dakota,38,1998,anchor_value,anchor_one_side,na,na,na,na,na,na,na,na,na,na,anchor_value
+North Dakota,38,1999,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,anchor_one_side
+North Dakota,38,2000,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,anchor_one_side
+North Dakota,38,2001,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,anchor_one_side
+North Dakota,38,2002,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,anchor_one_side
+North Dakota,38,2003,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,anchor_one_side
+North Dakota,38,2004,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,anchor_one_side
+North Dakota,38,2005,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,anchor_one_side
+North Dakota,38,2006,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,anchor_one_side
+North Dakota,38,2007,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,anchor_one_side
+North Dakota,38,2008,anchor_one_side,anchor_one_side,na,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side
+North Dakota,38,2009,anchor_one_side,anchor_one_side,na,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side
+North Dakota,38,2010,anchor_one_side,anchor_one_side,na,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side
+North Dakota,38,2011,anchor_one_side,anchor_one_side,na,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side
+North Dakota,38,2012,anchor_one_side,anchor_one_side,na,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side
+North Dakota,38,2013,anchor_one_side,anchor_one_side,na,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side
+North Dakota,38,2014,anchor_one_side,anchor_one_side,na,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side
+North Dakota,38,2015,anchor_value,anchor_value,na,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value
+North Dakota,38,2016,anchor_stable,anchor_changed,na,anchor_stable,anchor_stable,anchor_stable,na,na,na,na,na,na,anchor_stable
+North Dakota,38,2017,anchor_stable,anchor_changed,na,anchor_stable,anchor_stable,anchor_stable,na,na,na,na,na,na,anchor_stable
+North Dakota,38,2018,anchor_value,anchor_value,na,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value
+North Dakota,38,2019,anchor_stable,anchor_changed,na,anchor_stable,anchor_stable,anchor_stable,na,na,na,na,na,na,anchor_changed
+North Dakota,38,2020,anchor_stable,anchor_changed,na,anchor_stable,anchor_stable,anchor_stable,na,na,na,na,na,na,anchor_changed
+North Dakota,38,2021,anchor_value,anchor_value,na,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value
+North Dakota,38,2022,anchor_one_side,anchor_changed,na,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side
+North Dakota,38,2023,anchor_one_side,anchor_changed,na,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side
+North Dakota,38,2024,anchor_one_side,anchor_changed,na,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_one_side
+North Dakota,38,2025,anchor_one_side,anchor_value,na,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,anchor_one_side
+Ohio,39,1995,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Ohio,39,1996,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Ohio,39,1997,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Ohio,39,1998,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Ohio,39,1999,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Ohio,39,2000,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Ohio,39,2001,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Ohio,39,2002,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Ohio,39,2003,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Ohio,39,2004,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Ohio,39,2005,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Ohio,39,2006,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Ohio,39,2007,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Ohio,39,2008,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Ohio,39,2009,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Ohio,39,2010,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na
+Ohio,39,2011,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na
+Ohio,39,2012,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Ohio,39,2013,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Ohio,39,2014,anchor_one_side,anchor_one_side,na,anchor_one_side,anchor_one_side,anchor_one_side,na,anchor_one_side,na,na,na,na,na
+Ohio,39,2015,anchor_value,anchor_value,na,anchor_value,anchor_value,anchor_value,na,anchor_value,na,na,na,na,na
+Ohio,39,2016,anchor_stable,anchor_changed,na,anchor_changed,anchor_changed,anchor_stable,na,anchor_changed,na,na,na,na,na
+Ohio,39,2017,anchor_stable,anchor_changed,na,anchor_changed,anchor_changed,anchor_stable,na,anchor_changed,na,na,na,na,na
+Ohio,39,2018,anchor_value,anchor_value,na,anchor_value,anchor_value,anchor_value,na,anchor_value,na,na,na,na,na
+Ohio,39,2019,anchor_changed,anchor_changed,na,anchor_changed,anchor_changed,anchor_changed,na,anchor_changed,na,na,na,na,na
+Ohio,39,2020,anchor_changed,anchor_changed,na,na,na,anchor_stable,na,na,na,na,na,na,na
+Ohio,39,2021,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Ohio,39,2022,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Ohio,39,2023,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Ohio,39,2024,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+Ohio,39,2025,anchor_value,anchor_value,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,anchor_value,na
+Oklahoma,40,1995,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,1996,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,1997,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,1998,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,1999,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2000,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2001,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2002,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2003,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2004,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2005,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2006,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2007,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2008,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2009,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2010,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2011,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2012,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2013,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2014,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2015,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2016,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2017,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2018,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2019,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2020,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2021,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2022,anchor_none,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2023,anchor_none,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2024,anchor_none,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na,na
+Oklahoma,40,2025,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Oregon,41,1995,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,anchor_one_side,na,na
+Oregon,41,1996,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,anchor_one_side,na,na
+Oregon,41,1997,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,anchor_one_side,na,na
+Oregon,41,1998,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,anchor_one_side,na,na
+Oregon,41,1999,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,anchor_one_side,na,na
+Oregon,41,2000,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,anchor_one_side,na,na
+Oregon,41,2001,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,anchor_one_side,na,na
+Oregon,41,2002,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,anchor_one_side,na,na
+Oregon,41,2003,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,anchor_one_side,na,na
+Oregon,41,2004,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,anchor_one_side,anchor_one_side,na
+Oregon,41,2005,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,anchor_one_side,anchor_one_side,na
+Oregon,41,2006,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,anchor_one_side,anchor_one_side,na
+Oregon,41,2007,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,anchor_one_side,anchor_one_side,na
+Oregon,41,2008,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,anchor_one_side,anchor_one_side,na
+Oregon,41,2009,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,anchor_one_side,anchor_one_side,na
+Oregon,41,2010,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,anchor_one_side,anchor_one_side,na
+Oregon,41,2011,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,anchor_one_side,anchor_one_side,na
+Oregon,41,2012,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,anchor_one_side,anchor_one_side,na
+Oregon,41,2013,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,anchor_one_side,anchor_one_side,na
+Oregon,41,2014,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,anchor_one_side,anchor_one_side,na
+Oregon,41,2015,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,anchor_value,na,na
+Oregon,41,2016,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,na,na,na,na,anchor_stable,na,na
+Oregon,41,2017,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,na,na,na,na,anchor_stable,na,na
+Oregon,41,2018,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,anchor_value,anchor_value,na
+Oregon,41,2019,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,na,na,na,na,anchor_stable,anchor_changed,na
+Oregon,41,2020,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,na,na,na,na,anchor_stable,anchor_changed,na
+Oregon,41,2021,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,anchor_value,anchor_value,anchor_value
+Oregon,41,2022,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,na,na,na,na,anchor_stable,anchor_one_side,anchor_one_side
+Oregon,41,2023,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,na,na,na,na,anchor_stable,anchor_one_side,anchor_one_side
+Oregon,41,2024,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,na,na,na,na,anchor_stable,anchor_one_side,anchor_one_side
+Oregon,41,2025,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,anchor_value,anchor_one_side,anchor_one_side
+Pennsylvania,42,1995,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_value,na,na,na
+Pennsylvania,42,1996,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_value,na,na,na
+Pennsylvania,42,1997,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_value,na,na,na
+Pennsylvania,42,1998,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_value,na,na,na
+Pennsylvania,42,1999,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_value,na,na,na
+Pennsylvania,42,2000,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_value,na,na,na
+Pennsylvania,42,2001,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_value,na,na,na
+Pennsylvania,42,2002,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_value,na,na,na
+Pennsylvania,42,2003,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_value,na,na,na
+Pennsylvania,42,2004,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_value,na,na,na
+Pennsylvania,42,2005,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_value,na,na,na
+Pennsylvania,42,2006,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_value,na,na,na
+Pennsylvania,42,2007,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_value,na,na,na
+Pennsylvania,42,2008,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_value,na,na,na
+Pennsylvania,42,2009,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_value,na,na,na
+Pennsylvania,42,2010,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_value,na,na,na
+Pennsylvania,42,2011,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_value,na,na,na
+Pennsylvania,42,2012,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_value,na,na,na
+Pennsylvania,42,2013,anchor_value,anchor_value,na,na,na,na,na,na,na,anchor_value,na,na,na
+Pennsylvania,42,2014,anchor_none,anchor_none,na,na,na,na,na,na,na,na,na,na,na
+Pennsylvania,42,2015,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Pennsylvania,42,2016,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Pennsylvania,42,2017,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Pennsylvania,42,2018,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Pennsylvania,42,2019,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Pennsylvania,42,2020,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Pennsylvania,42,2021,anchor_none,anchor_none,na,na,na,na,na,na,na,na,na,na,na
+Pennsylvania,42,2022,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Pennsylvania,42,2023,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Pennsylvania,42,2024,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Pennsylvania,42,2025,anchor_none,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,anchor_value,na,na,na
+Rhode Island,44,1995,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,1996,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,1997,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,1998,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,1999,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,2000,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,2001,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,2002,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,2003,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,2004,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,2005,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,2006,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,2007,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,2008,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,2009,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,2010,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,2011,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,2012,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,2013,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,2014,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,2015,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,2016,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,2017,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,2018,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,anchor_value,na
+Rhode Island,44,2019,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,anchor_one_side,na
+Rhode Island,44,2020,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,anchor_changed,na
+Rhode Island,44,2021,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,2022,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,2023,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,2024,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Rhode Island,44,2025,anchor_value,anchor_value,na,na,na,na,anchor_value,na,na,na,na,na,na
+South Carolina,45,1995,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+South Carolina,45,1996,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,anchor_one_side,na,na,na,na,na,na
+South Carolina,45,1997,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+South Carolina,45,1998,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+South Carolina,45,1999,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+South Carolina,45,2000,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+South Carolina,45,2001,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+South Carolina,45,2002,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+South Carolina,45,2003,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+South Carolina,45,2004,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+South Carolina,45,2005,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+South Carolina,45,2006,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+South Carolina,45,2007,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+South Carolina,45,2008,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+South Carolina,45,2009,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+South Carolina,45,2010,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+South Carolina,45,2011,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+South Carolina,45,2012,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+South Carolina,45,2013,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+South Carolina,45,2014,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na
+South Carolina,45,2015,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+South Carolina,45,2016,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_changed,na,na,na,na,na,na
+South Carolina,45,2017,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_changed,na,na,na,na,na,na
+South Carolina,45,2018,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+South Carolina,45,2019,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,anchor_changed,na,na,na,na,na,na
+South Carolina,45,2020,anchor_value_medium,anchor_value_medium,anchor_value,anchor_value,anchor_value,anchor_value,anchor_stable,na,na,na,na,na,na
+South Carolina,45,2021,anchor_value_medium,anchor_value_medium,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na
+South Carolina,45,2022,anchor_value_medium,anchor_value_medium,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,na,na,na,na,na,na
+South Carolina,45,2023,anchor_value_medium,anchor_value_medium,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+South Carolina,45,2024,anchor_value_medium,anchor_value_medium,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+South Carolina,45,2025,anchor_value_medium,anchor_value_medium,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+South Dakota,46,1995,na,na,na,na,na,na,na,na,anchor_value,na,na,na,na
+South Dakota,46,1996,na,na,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+South Dakota,46,1997,na,na,na,na,na,na,na,na,na,na,na,na,na
+South Dakota,46,1998,anchor_one_side,anchor_one_side,na,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na
+South Dakota,46,1999,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+South Dakota,46,2000,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+South Dakota,46,2001,anchor_one_side,anchor_one_side,na,na,na,anchor_one_side,na,na,na,na,na,na,na
+South Dakota,46,2002,anchor_one_side,anchor_one_side,na,na,na,anchor_one_side,na,na,na,na,na,na,na
+South Dakota,46,2003,anchor_one_side,anchor_one_side,na,na,na,anchor_one_side,na,na,na,na,na,na,na
+South Dakota,46,2004,anchor_one_side,anchor_one_side,na,na,na,anchor_one_side,na,na,na,na,na,na,na
+South Dakota,46,2005,anchor_one_side,anchor_one_side,na,na,na,anchor_one_side,na,na,na,na,na,na,na
+South Dakota,46,2006,anchor_one_side,anchor_one_side,na,na,na,anchor_one_side,na,na,na,na,na,na,na
+South Dakota,46,2007,anchor_one_side,anchor_one_side,na,na,na,anchor_one_side,na,na,na,na,na,na,na
+South Dakota,46,2008,anchor_one_side,anchor_one_side,na,na,na,anchor_one_side,na,na,na,na,na,na,na
+South Dakota,46,2009,anchor_one_side,anchor_one_side,na,na,na,anchor_one_side,na,na,na,na,na,na,na
+South Dakota,46,2010,anchor_one_side,anchor_one_side,na,na,na,anchor_one_side,na,na,na,na,na,na,na
+South Dakota,46,2011,anchor_one_side,anchor_one_side,na,na,na,anchor_one_side,na,na,na,na,na,na,na
+South Dakota,46,2012,anchor_one_side,anchor_one_side,na,na,na,anchor_one_side,na,na,na,na,na,na,na
+South Dakota,46,2013,anchor_one_side,anchor_one_side,na,na,na,anchor_one_side,na,na,na,na,na,na,na
+South Dakota,46,2014,anchor_one_side,anchor_one_side,na,na,na,anchor_one_side,na,na,na,na,na,na,na
+South Dakota,46,2015,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+South Dakota,46,2016,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+South Dakota,46,2017,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+South Dakota,46,2018,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+South Dakota,46,2019,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+South Dakota,46,2020,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+South Dakota,46,2021,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+South Dakota,46,2022,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+South Dakota,46,2023,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+South Dakota,46,2024,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+South Dakota,46,2025,anchor_value,anchor_one_side,na,na,na,na,na,na,na,anchor_value,na,na,na
+Tennessee,47,1995,anchor_value,na,na,na,na,na,na,na,na,na,na,na,na
+Tennessee,47,1996,anchor_value,na,na,na,na,na,na,na,na,na,na,na,na
+Tennessee,47,1997,anchor_value,na,na,na,na,na,na,na,na,na,na,na,na
+Tennessee,47,1998,anchor_value,na,na,na,na,na,na,na,na,na,na,na,na
+Tennessee,47,1999,anchor_value,na,na,na,na,na,na,na,na,na,na,na,na
+Tennessee,47,2000,anchor_value,na,na,na,na,na,na,na,na,na,na,na,na
+Tennessee,47,2001,anchor_value,na,na,na,na,na,na,na,na,na,na,na,na
+Tennessee,47,2002,anchor_value,na,na,na,na,na,na,na,na,na,na,na,na
+Tennessee,47,2003,anchor_value,na,na,na,na,na,na,na,na,na,na,na,na
+Tennessee,47,2004,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Tennessee,47,2005,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na,na
+Tennessee,47,2006,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Tennessee,47,2007,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Tennessee,47,2008,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Tennessee,47,2009,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Tennessee,47,2010,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Tennessee,47,2011,anchor_value,anchor_value,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na
+Tennessee,47,2012,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Tennessee,47,2013,anchor_value,anchor_value,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na
+Tennessee,47,2014,anchor_value,anchor_value,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na
+Tennessee,47,2015,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Tennessee,47,2016,anchor_stable,anchor_changed,anchor_stable,anchor_changed,anchor_stable,anchor_stable,na,na,na,na,na,na,na
+Tennessee,47,2017,anchor_stable,anchor_changed,anchor_stable,anchor_value,anchor_stable,anchor_stable,na,na,na,na,na,na,na
+Tennessee,47,2018,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Tennessee,47,2019,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,na,na,na,na,na,na,na
+Tennessee,47,2020,anchor_stable,anchor_changed,anchor_stable,anchor_stable,anchor_stable,anchor_stable,na,na,na,na,na,na,na
+Tennessee,47,2021,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,na,na,na
+Tennessee,47,2022,anchor_changed,anchor_changed,anchor_one_side,anchor_changed,anchor_one_side,anchor_changed,na,na,na,na,na,na,na
+Tennessee,47,2023,anchor_changed,anchor_changed,anchor_one_side,anchor_changed,anchor_one_side,anchor_changed,na,na,na,na,na,na,na
+Tennessee,47,2024,anchor_one_side,anchor_value,anchor_one_side,anchor_value,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na
+Tennessee,47,2025,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value,anchor_value,na,na,na,na,na
+Texas,48,1995,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_bound,na,na,na,na,na,na
+Texas,48,1996,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na
+Texas,48,1997,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na
+Texas,48,1998,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value_medium,na,na,na,na,na,na
+Texas,48,1999,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value_medium,na,na,na,na,na,na
+Texas,48,2000,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na
+Texas,48,2001,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value_medium,na,na,na,na,na,na
+Texas,48,2002,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value_medium,na,na,na,na,na,na
+Texas,48,2003,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value_medium,na,na,na,na,na,na
+Texas,48,2004,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value_medium,na,na,na,na,na,na
+Texas,48,2005,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value_medium,na,na,na,na,na,na
+Texas,48,2006,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value_medium,na,na,na,na,na,na
+Texas,48,2007,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value_medium,na,na,na,na,na,na
+Texas,48,2008,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value_medium,na,na,na,na,na,na
+Texas,48,2009,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value_medium,na,na,na,na,na,na
+Texas,48,2010,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value_medium,na,na,na,na,na,na
+Texas,48,2011,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value_medium,na,na,na,na,na,na
+Texas,48,2012,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value_medium,na,na,na,na,na,na
+Texas,48,2013,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value_medium,na,na,na,na,na,na
+Texas,48,2014,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na
+Texas,48,2015,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na
+Texas,48,2016,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na
+Texas,48,2017,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na
+Texas,48,2018,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na
+Texas,48,2019,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_value,na,na,na,na,na,na
+Texas,48,2020,anchor_one_side,anchor_value,anchor_one_side,anchor_one_side,anchor_value,anchor_one_side,anchor_value_medium,na,na,na,na,na,na
+Texas,48,2021,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value_medium,na,na,na,na,na,na
+Texas,48,2022,anchor_one_side,anchor_value,anchor_one_side,anchor_one_side,anchor_value,anchor_one_side,anchor_value_medium,na,na,na,na,na,na
+Texas,48,2023,anchor_one_side,anchor_value,anchor_one_side,anchor_one_side,anchor_value,anchor_one_side,anchor_value_medium,na,na,na,na,na,na
+Texas,48,2024,anchor_one_side,anchor_value,anchor_one_side,anchor_one_side,anchor_value,anchor_one_side,anchor_value_medium,na,na,na,na,na,na
+Texas,48,2025,anchor_one_side,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value_medium,na,na,na,na,na,na
+Utah,49,1995,anchor_value,anchor_value,na,na,na,na,anchor_value,na,na,na,na,na,na
+Utah,49,1996,anchor_value,na,na,na,na,na,anchor_value,na,na,na,na,na,na
+Utah,49,1997,anchor_value,na,na,na,na,na,anchor_value,na,na,na,na,na,na
+Utah,49,1998,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,anchor_value,na,na,na,anchor_value,na,na
+Utah,49,1999,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,anchor_value,na,na,na,anchor_value,na,na
+Utah,49,2000,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,anchor_value,na,na,na,anchor_value,na,na
+Utah,49,2001,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,anchor_value,na,na,na,anchor_value,na,na
+Utah,49,2002,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,anchor_value,na,na,na,anchor_value,na,na
+Utah,49,2003,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,anchor_value,na,na,na,anchor_value,na,na
+Utah,49,2004,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,anchor_value,na,na,na,anchor_value,na,na
+Utah,49,2005,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,anchor_value,na,na,na,anchor_value,na,na
+Utah,49,2006,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,anchor_value,na,na,na,anchor_value,na,na
+Utah,49,2007,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,anchor_one_side,na,na,na,anchor_value,na,na
+Utah,49,2008,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,anchor_one_side,na,na,na,anchor_value,na,na
+Utah,49,2009,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,anchor_value,na,na,na,anchor_value,na,na
+Utah,49,2010,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,anchor_value,na,na,na,anchor_value,na,na
+Utah,49,2011,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,anchor_value,na,na,na,anchor_value,na,na
+Utah,49,2012,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,anchor_value,na,na,na,anchor_value,na,na
+Utah,49,2013,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,anchor_value,na,na,na,anchor_value,na,na
+Utah,49,2014,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,anchor_value,na,na,na,anchor_value,na,na
+Utah,49,2015,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,anchor_value,na,na,na,anchor_value,na,na
+Utah,49,2016,anchor_value,anchor_changed,anchor_stable,anchor_stable,anchor_stable,na,anchor_changed,na,na,na,anchor_value,na,na
+Utah,49,2017,anchor_value,anchor_changed,anchor_stable,anchor_stable,anchor_stable,na,anchor_changed,na,na,na,anchor_value,na,na
+Utah,49,2018,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,anchor_value,na,na,na,anchor_value,na,na
+Utah,49,2019,anchor_value,anchor_value,anchor_stable,anchor_stable,anchor_stable,na,anchor_changed,na,na,na,anchor_value,na,na
+Utah,49,2020,anchor_value,anchor_value,anchor_stable,anchor_stable,anchor_stable,na,anchor_changed,na,na,na,anchor_value,na,na
+Utah,49,2021,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,anchor_value,na,na
+Utah,49,2022,anchor_value,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_value,anchor_one_side,na,na,na,anchor_value,na,na
+Utah,49,2023,anchor_value,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_value,anchor_one_side,na,na,na,na,na,na
+Utah,49,2024,anchor_value,anchor_one_side,anchor_one_side,anchor_one_side,anchor_one_side,anchor_value,anchor_one_side,na,na,na,na,na,na
+Utah,49,2025,anchor_value,anchor_value,anchor_one_side,anchor_one_side,anchor_one_side,anchor_value,anchor_value,na,na,na,na,na,na
+Vermont,50,1995,anchor_one_side,anchor_value,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Vermont,50,1996,anchor_one_side,anchor_value,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Vermont,50,1997,anchor_one_side,anchor_value,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Vermont,50,1998,anchor_one_side,anchor_value,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Vermont,50,1999,anchor_one_side,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Vermont,50,2000,anchor_one_side,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Vermont,50,2001,anchor_one_side,na,na,na,na,na,na,na,anchor_value,na,na,na,na
+Vermont,50,2002,anchor_one_side,na,na,na,na,na,na,na,anchor_value,na,na,na,na
+Vermont,50,2003,anchor_one_side,na,na,na,na,na,na,na,anchor_value,na,na,na,na
+Vermont,50,2004,anchor_one_side,na,na,na,na,na,na,na,anchor_value,na,na,na,na
+Vermont,50,2005,anchor_one_side,na,na,na,na,na,na,na,anchor_value,na,na,na,na
+Vermont,50,2006,anchor_one_side,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Vermont,50,2007,anchor_one_side,na,na,na,na,na,na,na,anchor_value,na,na,na,na
+Vermont,50,2008,anchor_one_side,na,na,na,na,na,na,na,anchor_value,na,na,na,na
+Vermont,50,2009,anchor_one_side,na,na,na,na,na,na,na,anchor_value,na,na,na,na
+Vermont,50,2010,anchor_one_side,na,na,na,na,na,na,na,anchor_value,na,na,na,na
+Vermont,50,2011,anchor_one_side,na,na,na,na,na,na,na,anchor_value,na,na,na,na
+Vermont,50,2012,anchor_one_side,na,na,na,na,na,na,na,anchor_value,na,na,na,na
+Vermont,50,2013,anchor_one_side,na,na,na,na,na,na,na,anchor_value,na,na,na,na
+Vermont,50,2014,anchor_one_side,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Vermont,50,2015,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Vermont,50,2016,anchor_stable,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Vermont,50,2017,anchor_stable,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Vermont,50,2018,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Vermont,50,2019,anchor_stable,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Vermont,50,2020,anchor_stable,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Vermont,50,2021,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Vermont,50,2022,anchor_one_side,anchor_one_side,na,na,na,na,na,na,anchor_value,na,na,na,na
+Vermont,50,2023,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Vermont,50,2024,anchor_one_side,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Vermont,50,2025,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,1995,anchor_value,na,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,1996,anchor_value,na,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,1997,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,1998,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,1999,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2000,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2001,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2002,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2003,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2004,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2005,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2006,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2007,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2008,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2009,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2010,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2011,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2012,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2013,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2014,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2015,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2016,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2017,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2018,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2019,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2020,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2021,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2022,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2023,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2024,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Virginia,51,2025,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Washington,53,1995,anchor_none,anchor_none,na,na,na,anchor_none,na,na,na,na,na,na,na
+Washington,53,1996,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,anchor_value_medium,na,na
+Washington,53,1997,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,anchor_value_medium,na,na
+Washington,53,1998,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,anchor_value_medium,na,na
+Washington,53,1999,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,anchor_value,na,na
+Washington,53,2000,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,anchor_value,na,na
+Washington,53,2001,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,anchor_value,na,na
+Washington,53,2002,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,anchor_value,na,na
+Washington,53,2003,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,anchor_value,na,na
+Washington,53,2004,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,anchor_value,na,na
+Washington,53,2005,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,anchor_value,na,na
+Washington,53,2006,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,anchor_value,na,na
+Washington,53,2007,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,anchor_value,na,na
+Washington,53,2008,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,anchor_value,na,na
+Washington,53,2009,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,anchor_value,na,na
+Washington,53,2010,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,anchor_value,na,na
+Washington,53,2011,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,anchor_value,na,na
+Washington,53,2012,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,anchor_value,na,na
+Washington,53,2013,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,anchor_none,na,na,na,na,anchor_one_side,na,na
+Washington,53,2014,anchor_none,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_none,na,na,na,na,anchor_one_side,na,na
+Washington,53,2015,anchor_none,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_none,na,na,na,na,anchor_one_side,na,na
+Washington,53,2016,anchor_none,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_none,na,na,na,na,anchor_one_side,na,na
+Washington,53,2017,anchor_none,anchor_value,anchor_value,anchor_value,anchor_one_side,anchor_none,na,na,na,na,anchor_one_side,na,na
+Washington,53,2018,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_none,na,na,na,na,anchor_value,na,na
+Washington,53,2019,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_none,na,na,na,na,anchor_value,na,na
+Washington,53,2020,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_none,na,na,na,na,anchor_value,na,na
+Washington,53,2021,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_none,na,na,na,na,anchor_value,na,na
+Washington,53,2022,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_none,na,na,na,na,anchor_value,na,na
+Washington,53,2023,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_none,na,na,na,na,anchor_value,na,na
+Washington,53,2024,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_none,na,na,na,na,anchor_value,na,na
+Washington,53,2025,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,anchor_value,na,na,na,na,anchor_value,na,na
+West Virginia,54,1995,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,1996,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,1997,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,1998,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,1999,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2000,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2001,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2002,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2003,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2004,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2005,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2006,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2007,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2008,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2009,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2010,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2011,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2012,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2013,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2014,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2015,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2016,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2017,anchor_changed,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2018,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2019,anchor_changed,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2020,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2021,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2022,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2023,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2024,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+West Virginia,54,2025,anchor_value,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,1995,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,1996,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,1997,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,1998,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,1999,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2000,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2001,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2002,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2003,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2004,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2005,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2006,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2007,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2008,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2009,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2010,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2011,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2012,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2013,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2014,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2015,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2016,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2017,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2018,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2019,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2020,anchor_stable,anchor_changed,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2021,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2022,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2023,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2024,anchor_one_side,anchor_one_side,na,na,na,na,na,na,na,na,na,na,na
+Wisconsin,55,2025,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,anchor_value,anchor_value
+Wyoming,56,1995,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Wyoming,56,1996,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value_medium,na,na,na,na
+Wyoming,56,1997,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value_medium,na,na,na,na
+Wyoming,56,1998,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Wyoming,56,1999,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wyoming,56,2000,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Wyoming,56,2001,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Wyoming,56,2002,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Wyoming,56,2003,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Wyoming,56,2004,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wyoming,56,2005,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wyoming,56,2006,anchor_value,anchor_value,na,na,na,na,na,na,na,na,na,na,na
+Wyoming,56,2007,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Wyoming,56,2008,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Wyoming,56,2009,anchor_value,anchor_value,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Wyoming,56,2010,anchor_value,anchor_value,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Wyoming,56,2011,anchor_value,anchor_value,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Wyoming,56,2012,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Wyoming,56,2013,anchor_value,anchor_value,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Wyoming,56,2014,anchor_value,anchor_value,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Wyoming,56,2015,anchor_value,anchor_value,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Wyoming,56,2016,anchor_value,anchor_value,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Wyoming,56,2017,anchor_value,anchor_value,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Wyoming,56,2018,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na
+Wyoming,56,2019,anchor_value,anchor_value,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Wyoming,56,2020,anchor_value,anchor_changed,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Wyoming,56,2021,anchor_value,anchor_value_medium,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Wyoming,56,2022,anchor_value,anchor_one_side,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Wyoming,56,2023,anchor_value,anchor_one_side,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Wyoming,56,2024,anchor_value,anchor_one_side,na,na,na,na,na,na,anchor_one_side,na,na,na,na
+Wyoming,56,2025,anchor_value,anchor_value,na,na,na,na,na,na,anchor_value,na,na,na,na

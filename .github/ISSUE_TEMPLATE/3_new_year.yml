@@ -1,0 +1,21 @@
+name: Report a law for a new fiscal year
+description: Report an act, budget or rule that changes special-education aid in a year the database does not yet cover.
+title: "[New year] STATE FY"
+labels: ["new-year"]
+body:
+  - type: input
+    id: state
+    attributes: {label: State}
+    validations: {required: true}
+  - type: input
+    id: fiscal_year
+    attributes: {label: First fiscal year the change applies}
+    validations: {required: true}
+  - type: textarea
+    id: change
+    attributes: {label: What changed, description: The formula element and its old and new values.}
+    validations: {required: true}
+  - type: textarea
+    id: source
+    attributes: {label: Source and exact quotation}
+    validations: {required: true}

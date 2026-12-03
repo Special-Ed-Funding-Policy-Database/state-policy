@@ -1,0 +1,2843 @@
+{
+ "name": "state-policy",
+ "title": "State special-education funding policy database",
+ "version": "1.0.0",
+ "profile": "tabular-data-package",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "CC BY 4.0 for the project's original contributions to these data only. Third-party material is excluded and retains its applicable terms. See LICENSE_DATA.md."
+  }
+ ],
+ "resources": [
+  {
+   "name": "annual_applicability",
+   "path": "data/annual_applicability.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "fiscal_year",
+      "type": "integer"
+     },
+     {
+      "name": "column",
+      "type": "string"
+     },
+     {
+      "name": "applies",
+      "type": "integer"
+     },
+     {
+      "name": "source_ids",
+      "type": "string"
+     },
+     {
+      "name": "source_locations",
+      "type": "string"
+     },
+     {
+      "name": "blank_reason",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "state",
+     "fiscal_year",
+     "column"
+    ]
+   }
+  },
+  {
+   "name": "bls_oes_sped_teachers_state_year",
+   "path": "data/bls_oes_sped_teachers_state_year.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "year",
+      "type": "integer"
+     },
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "state_fips",
+      "type": "string"
+     },
+     {
+      "name": "emp_sped_teachers",
+      "type": "number"
+     },
+     {
+      "name": "annual_mean_wage_sped",
+      "type": "number"
+     }
+    ],
+    "primaryKey": [
+     "state",
+     "year"
+    ]
+   }
+  },
+  {
+   "name": "bls_qcew_k12_state_year",
+   "path": "data/bls_qcew_k12_state_year.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "year",
+      "type": "integer"
+     },
+     {
+      "name": "state_fips",
+      "type": "string"
+     },
+     {
+      "name": "qcew_k12_estabs",
+      "type": "integer"
+     },
+     {
+      "name": "qcew_k12_employment",
+      "type": "integer"
+     },
+     {
+      "name": "qcew_k12_total_wages",
+      "type": "integer"
+     },
+     {
+      "name": "qcew_k12_avg_weekly_wage",
+      "type": "integer"
+     },
+     {
+      "name": "qcew_k12_avg_annual_pay",
+      "type": "integer"
+     },
+     {
+      "name": "disclosure_code",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "state_fips",
+     "year"
+    ]
+   }
+  },
+  {
+   "name": "cell_verification",
+   "path": "data/cell_verification.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "fiscal_year",
+      "type": "integer"
+     },
+     {
+      "name": "column",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "evidence_class",
+      "type": "string"
+     },
+     {
+      "name": "source_ids",
+      "type": "string"
+     },
+     {
+      "name": "source_locations",
+      "type": "string"
+     },
+     {
+      "name": "note",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "state",
+     "fiscal_year",
+     "column"
+    ]
+   }
+  },
+  {
+   "name": "funded_channels",
+   "path": "data/funded_channels.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "fy_start",
+      "type": "integer"
+     },
+     {
+      "name": "fy_end",
+      "type": "integer"
+     },
+     {
+      "name": "channel_id",
+      "type": "string"
+     },
+     {
+      "name": "channel_name",
+      "type": "string"
+     },
+     {
+      "name": "component",
+      "type": "string"
+     },
+     {
+      "name": "funded",
+      "type": "string"
+     },
+     {
+      "name": "driver",
+      "type": "string"
+     },
+     {
+      "name": "distribution",
+      "type": "string"
+     },
+     {
+      "name": "main_or_overlay",
+      "type": "string"
+     },
+     {
+      "name": "source_id",
+      "type": "string"
+     },
+     {
+      "name": "line_start",
+      "type": "integer"
+     },
+     {
+      "name": "line_end",
+      "type": "integer"
+     },
+     {
+      "name": "quote",
+      "type": "string"
+     },
+     {
+      "name": "year_words",
+      "type": "string"
+     },
+     {
+      "name": "year_basis",
+      "type": "string"
+     },
+     {
+      "name": "row_fy_start",
+      "type": "integer"
+     },
+     {
+      "name": "note",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "state",
+     "fy_start",
+     "fy_end",
+     "channel_id",
+     "component"
+    ]
+   }
+  },
+  {
+   "name": "npefs_state_finance_panel",
+   "path": "data/npefs_state_finance_panel.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "year",
+      "type": "integer"
+     },
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "state_abbr",
+      "type": "string"
+     },
+     {
+      "name": "state_fips",
+      "type": "string"
+     },
+     {
+      "name": "total_revenue",
+      "type": "number"
+     },
+     {
+      "name": "total_fed_revenue",
+      "type": "number"
+     },
+     {
+      "name": "total_state_revenue",
+      "type": "number"
+     },
+     {
+      "name": "total_local_revenue",
+      "type": "number"
+     },
+     {
+      "name": "total_expenditure",
+      "type": "number"
+     }
+    ],
+    "primaryKey": [
+     "state",
+     "year"
+    ]
+   }
+  },
+  {
+   "name": "reforms_statutory",
+   "path": "data/reforms_statutory.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "state_fips",
+      "type": "string"
+     },
+     {
+      "name": "direction",
+      "type": "integer"
+     },
+     {
+      "name": "scope",
+      "type": "string"
+     },
+     {
+      "name": "fy_effective",
+      "type": "integer"
+     },
+     {
+      "name": "fy_statutory_start",
+      "type": "integer"
+     },
+     {
+      "name": "event_year_618",
+      "type": "integer"
+     },
+     {
+      "name": "citation",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "state",
+     "fy_effective"
+    ]
+   }
+  },
+  {
+   "name": "schedule_entries",
+   "path": "data/schedule_entries.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "fy_start",
+      "type": "integer"
+     },
+     {
+      "name": "fy_end",
+      "type": "integer"
+     },
+     {
+      "name": "schedule_id",
+      "type": "string"
+     },
+     {
+      "name": "entry_id",
+      "type": "string"
+     },
+     {
+      "name": "entry_label",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "string"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "printed_form",
+      "type": "string"
+     },
+     {
+      "name": "sped_trigger",
+      "type": "string"
+     },
+     {
+      "name": "school_age",
+      "type": "string"
+     },
+     {
+      "name": "placement_level",
+      "type": "string"
+     },
+     {
+      "name": "categories",
+      "type": "string"
+     },
+     {
+      "name": "source_id",
+      "type": "string"
+     },
+     {
+      "name": "line_start",
+      "type": "integer"
+     },
+     {
+      "name": "line_end",
+      "type": "integer"
+     },
+     {
+      "name": "quote",
+      "type": "string"
+     },
+     {
+      "name": "year_words",
+      "type": "string"
+     },
+     {
+      "name": "year_basis",
+      "type": "string"
+     },
+     {
+      "name": "row_fy_start",
+      "type": "integer"
+     },
+     {
+      "name": "schedule_role",
+      "type": "string"
+     },
+     {
+      "name": "reference_entry",
+      "type": "string"
+     },
+     {
+      "name": "reference_basis",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "state",
+     "schedule_id",
+     "entry_id",
+     "fy_start"
+    ]
+   }
+  },
+  {
+   "name": "sped_district_with_policy",
+   "path": "data/sped_district_with_policy.csv.gz",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "fiscal_year",
+      "type": "integer"
+     },
+     {
+      "name": "leaid",
+      "type": "string"
+     },
+     {
+      "name": "state_fips",
+      "type": "string"
+     },
+     {
+      "name": "county_fips",
+      "type": "string"
+     },
+     {
+      "name": "state_abbr",
+      "type": "string"
+     },
+     {
+      "name": "district_name",
+      "type": "string"
+     },
+     {
+      "name": "school_level",
+      "type": "string"
+     },
+     {
+      "name": "enrollment_ccd",
+      "type": "number"
+     },
+     {
+      "name": "enrollment_membersch",
+      "type": "number"
+     },
+     {
+      "name": "total_revenue",
+      "type": "number"
+     },
+     {
+      "name": "total_fed_revenue",
+      "type": "number"
+     },
+     {
+      "name": "total_state_revenue",
+      "type": "number"
+     },
+     {
+      "name": "total_local_revenue",
+      "type": "number"
+     },
+     {
+      "name": "fed_title1_revenue",
+      "type": "number"
+     },
+     {
+      "name": "fed_idea_revenue",
+      "type": "number"
+     },
+     {
+      "name": "state_formula_assistance",
+      "type": "number"
+     },
+     {
+      "name": "state_staff_improvement_revenue",
+      "type": "number"
+     },
+     {
+      "name": "state_sped_revenue",
+      "type": "number"
+     },
+     {
+      "name": "state_compensatory_basic_skills_revenue",
+      "type": "number"
+     },
+     {
+      "name": "total_expenditure",
+      "type": "number"
+     },
+     {
+      "name": "current_expenditure",
+      "type": "number"
+     },
+     {
+      "name": "current_instruction_expenditure",
+      "type": "number"
+     },
+     {
+      "name": "current_support_services",
+      "type": "number"
+     },
+     {
+      "name": "capital_outlay",
+      "type": "number"
+     },
+     {
+      "name": "sped_teacher_salaries",
+      "type": "number"
+     },
+     {
+      "name": "textbook_expenditure",
+      "type": "number"
+     },
+     {
+      "name": "payments_to_private_schools",
+      "type": "number"
+     },
+     {
+      "name": "payments_to_charter_schools",
+      "type": "number"
+     },
+     {
+      "name": "total_salaries_all_functions",
+      "type": "number"
+     },
+     {
+      "name": "instruction_salaries_wages",
+      "type": "number"
+     },
+     {
+      "name": "student_support_current_expenditure",
+      "type": "number"
+     },
+     {
+      "name": "student_support_salaries",
+      "type": "number"
+     },
+     {
+      "name": "business_central_other_support_expenditure",
+      "type": "number"
+     },
+     {
+      "name": "utilities_energy_services",
+      "type": "number"
+     },
+     {
+      "name": "interest_on_debt",
+      "type": "number"
+     },
+     {
+      "name": "long_term_debt_begin",
+      "type": "number"
+     },
+     {
+      "name": "long_term_debt_issued",
+      "type": "number"
+     },
+     {
+      "name": "long_term_debt_retired",
+      "type": "number"
+     },
+     {
+      "name": "long_term_debt_end",
+      "type": "number"
+     },
+     {
+      "name": "short_term_debt_begin",
+      "type": "number"
+     },
+     {
+      "name": "short_term_debt_end",
+      "type": "number"
+     },
+     {
+      "name": "assets_sinking_fund",
+      "type": "number"
+     },
+     {
+      "name": "assets_bond_fund",
+      "type": "number"
+     },
+     {
+      "name": "assets_other_funds",
+      "type": "number"
+     },
+     {
+      "name": "student_support_current_expenditure_flag",
+      "type": "string"
+     },
+     {
+      "name": "student_support_salaries_flag",
+      "type": "string"
+     },
+     {
+      "name": "business_central_other_support_expenditure_flag",
+      "type": "string"
+     },
+     {
+      "name": "sped_teacher_salaries_flag",
+      "type": "string"
+     },
+     {
+      "name": "textbook_expenditure_flag",
+      "type": "string"
+     },
+     {
+      "name": "interest_on_debt_flag",
+      "type": "string"
+     },
+     {
+      "name": "long_term_debt_begin_flag",
+      "type": "string"
+     },
+     {
+      "name": "long_term_debt_issued_flag",
+      "type": "string"
+     },
+     {
+      "name": "long_term_debt_retired_flag",
+      "type": "string"
+     },
+     {
+      "name": "long_term_debt_end_flag",
+      "type": "string"
+     },
+     {
+      "name": "short_term_debt_begin_flag",
+      "type": "string"
+     },
+     {
+      "name": "short_term_debt_end_flag",
+      "type": "string"
+     },
+     {
+      "name": "assets_sinking_fund_flag",
+      "type": "string"
+     },
+     {
+      "name": "assets_bond_fund_flag",
+      "type": "string"
+     },
+     {
+      "name": "assets_other_funds_flag",
+      "type": "string"
+     },
+     {
+      "name": "weight",
+      "type": "integer"
+     },
+     {
+      "name": "state_policy_formula_type",
+      "type": "string"
+     },
+     {
+      "name": "state_policy_allocation_mechanism",
+      "type": "string"
+     },
+     {
+      "name": "state_policy_primary_weight_value",
+      "type": "number"
+     },
+     {
+      "name": "state_policy_min_weight_value",
+      "type": "number"
+     },
+     {
+      "name": "state_policy_max_weight_value",
+      "type": "number"
+     },
+     {
+      "name": "state_policy_n_weight_categories",
+      "type": "number"
+     },
+     {
+      "name": "state_policy_base_perpupil_amount",
+      "type": "number"
+     },
+     {
+      "name": "state_policy_sped_perpupil_amount",
+      "type": "number"
+     },
+     {
+      "name": "state_policy_reimbursement_rate_pct",
+      "type": "number"
+     },
+     {
+      "name": "state_policy_census_pct",
+      "type": "number"
+     },
+     {
+      "name": "state_policy_enrollment_cap_pct",
+      "type": "number"
+     },
+     {
+      "name": "state_policy_high_cost_threshold",
+      "type": "number"
+     },
+     {
+      "name": "state_policy_high_cost_rate_pct",
+      "type": "number"
+     },
+     {
+      "name": "state_policy_reform_event",
+      "type": "integer"
+     },
+     {
+      "name": "state_policy_reform_id",
+      "type": "string"
+     },
+     {
+      "name": "state_policy_weight_unit",
+      "type": "string"
+     },
+     {
+      "name": "state_policy_support_unit_divisor",
+      "type": "number"
+     },
+     {
+      "name": "state_policy_cost_threshold_multiplier",
+      "type": "number"
+     },
+     {
+      "name": "state_policy_secondary_rate_pct",
+      "type": "number"
+     },
+     {
+      "name": "state_policy_param_source_type",
+      "type": "string"
+     },
+     {
+      "name": "state_policy_param_confidence",
+      "type": "string"
+     },
+     {
+      "name": "state_policy_sped_count_3_21",
+      "type": "number"
+     },
+     {
+      "name": "state_policy_sped_count_6_21",
+      "type": "number"
+     },
+     {
+      "name": "state_policy_sec611_allocation",
+      "type": "number"
+     },
+     {
+      "name": "state_policy_sped_rate",
+      "type": "number"
+     },
+     {
+      "name": "state_policy_osep_determination",
+      "type": "string"
+     },
+     {
+      "name": "leaid_valid_nces",
+      "type": "string"
+     },
+     {
+      "name": "ccd_total_enrollment",
+      "type": "number"
+     },
+     {
+      "name": "ccd_enroll_am",
+      "type": "number"
+     },
+     {
+      "name": "ccd_enroll_as",
+      "type": "number"
+     },
+     {
+      "name": "ccd_enroll_hi",
+      "type": "number"
+     },
+     {
+      "name": "ccd_enroll_bl",
+      "type": "number"
+     },
+     {
+      "name": "ccd_enroll_wh",
+      "type": "number"
+     },
+     {
+      "name": "ccd_enroll_hp",
+      "type": "number"
+     },
+     {
+      "name": "ccd_enroll_tr",
+      "type": "number"
+     },
+     {
+      "name": "lea_sped_count_6_21",
+      "type": "integer"
+     },
+     {
+      "name": "lea_sped_count_6_21_status",
+      "type": "string"
+     },
+     {
+      "name": "lea_sped_count_6_21_source_file",
+      "type": "string"
+     },
+     {
+      "name": "district_row_id",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "district_row_id"
+    ]
+   },
+   "compression": "gz"
+  },
+  {
+   "name": "sped_formula_parameters_panel",
+   "path": "data/sped_formula_parameters_panel.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "state_fips",
+      "type": "string"
+     },
+     {
+      "name": "fiscal_year",
+      "type": "integer"
+     },
+     {
+      "name": "formula_type",
+      "type": "string"
+     },
+     {
+      "name": "allocation_mechanism",
+      "type": "string"
+     },
+     {
+      "name": "primary_weight_value",
+      "type": "number"
+     },
+     {
+      "name": "min_weight_value",
+      "type": "number"
+     },
+     {
+      "name": "max_weight_value",
+      "type": "number"
+     },
+     {
+      "name": "n_weight_categories",
+      "type": "number"
+     },
+     {
+      "name": "base_perpupil_amount",
+      "type": "number"
+     },
+     {
+      "name": "sped_perpupil_amount",
+      "type": "number"
+     },
+     {
+      "name": "base_perpupil_na_reason",
+      "type": "string"
+     },
+     {
+      "name": "reimbursement_rate_pct",
+      "type": "number"
+     },
+     {
+      "name": "census_pct",
+      "type": "number"
+     },
+     {
+      "name": "enrollment_cap_pct",
+      "type": "number"
+     },
+     {
+      "name": "high_cost_threshold",
+      "type": "number"
+     },
+     {
+      "name": "high_cost_rate_pct",
+      "type": "number"
+     },
+     {
+      "name": "reform_event",
+      "type": "integer"
+     },
+     {
+      "name": "reform_id",
+      "type": "string"
+     },
+     {
+      "name": "weight_unit",
+      "type": "string"
+     },
+     {
+      "name": "support_unit_divisor",
+      "type": "number"
+     },
+     {
+      "name": "param_source_type",
+      "type": "string"
+     },
+     {
+      "name": "param_source_year",
+      "type": "integer"
+     },
+     {
+      "name": "param_confidence",
+      "type": "string"
+     },
+     {
+      "name": "param_interpolation_evidence",
+      "type": "string"
+     },
+     {
+      "name": "cost_threshold_multiplier",
+      "type": "number"
+     },
+     {
+      "name": "secondary_rate_pct",
+      "type": "number"
+     },
+     {
+      "name": "answer_status",
+      "type": "string"
+     },
+     {
+      "name": "realized_rate_pct",
+      "type": "number"
+     },
+     {
+      "name": "weight_basis",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "state",
+     "fiscal_year"
+    ]
+   }
+  },
+  {
+   "name": "sped_formula_parameters_provenance",
+   "path": "data/sped_formula_parameters_provenance.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "state_fips",
+      "type": "string"
+     },
+     {
+      "name": "fiscal_year",
+      "type": "integer"
+     },
+     {
+      "name": "formula_type__provenance",
+      "type": "string"
+     },
+     {
+      "name": "allocation_mechanism__provenance",
+      "type": "string"
+     },
+     {
+      "name": "primary_weight_value__provenance",
+      "type": "string"
+     },
+     {
+      "name": "min_weight_value__provenance",
+      "type": "string"
+     },
+     {
+      "name": "max_weight_value__provenance",
+      "type": "string"
+     },
+     {
+      "name": "n_weight_categories__provenance",
+      "type": "string"
+     },
+     {
+      "name": "base_perpupil_amount__provenance",
+      "type": "string"
+     },
+     {
+      "name": "sped_perpupil_amount__provenance",
+      "type": "string"
+     },
+     {
+      "name": "reimbursement_rate_pct__provenance",
+      "type": "string"
+     },
+     {
+      "name": "census_pct__provenance",
+      "type": "string"
+     },
+     {
+      "name": "enrollment_cap_pct__provenance",
+      "type": "string"
+     },
+     {
+      "name": "high_cost_threshold__provenance",
+      "type": "string"
+     },
+     {
+      "name": "high_cost_rate_pct__provenance",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "state",
+     "fiscal_year"
+    ]
+   }
+  },
+  {
+   "name": "sped_master_clean",
+   "path": "data/sped_master_clean.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "state_fips",
+      "type": "string"
+     },
+     {
+      "name": "year",
+      "type": "integer"
+     },
+     {
+      "name": "formula_type",
+      "type": "string"
+     },
+     {
+      "name": "allocation_mechanism",
+      "type": "string"
+     },
+     {
+      "name": "primary_weight_value",
+      "type": "number"
+     },
+     {
+      "name": "min_weight_value",
+      "type": "number"
+     },
+     {
+      "name": "max_weight_value",
+      "type": "number"
+     },
+     {
+      "name": "n_weight_categories",
+      "type": "number"
+     },
+     {
+      "name": "base_perpupil_amount",
+      "type": "number"
+     },
+     {
+      "name": "sped_perpupil_amount",
+      "type": "number"
+     },
+     {
+      "name": "base_perpupil_na_reason",
+      "type": "string"
+     },
+     {
+      "name": "reimbursement_rate_pct",
+      "type": "number"
+     },
+     {
+      "name": "census_pct",
+      "type": "number"
+     },
+     {
+      "name": "enrollment_cap_pct",
+      "type": "number"
+     },
+     {
+      "name": "high_cost_threshold",
+      "type": "number"
+     },
+     {
+      "name": "high_cost_rate_pct",
+      "type": "number"
+     },
+     {
+      "name": "reform_event",
+      "type": "integer"
+     },
+     {
+      "name": "reform_id",
+      "type": "string"
+     },
+     {
+      "name": "total_enrollment",
+      "type": "number"
+     },
+     {
+      "name": "sped_count_6_21",
+      "type": "number"
+     },
+     {
+      "name": "sped_count_3_5",
+      "type": "number"
+     },
+     {
+      "name": "sped_count_3_21",
+      "type": "number"
+     },
+     {
+      "name": "sec611_allocation",
+      "type": "number"
+     },
+     {
+      "name": "total_revenue",
+      "type": "number"
+     },
+     {
+      "name": "total_fed_revenue",
+      "type": "number"
+     },
+     {
+      "name": "total_state_revenue",
+      "type": "number"
+     },
+     {
+      "name": "total_local_revenue",
+      "type": "number"
+     },
+     {
+      "name": "total_expenditure",
+      "type": "number"
+     },
+     {
+      "name": "fed_idea_revenue",
+      "type": "number"
+     },
+     {
+      "name": "state_sped_revenue",
+      "type": "number"
+     },
+     {
+      "name": "sped_teacher_salaries",
+      "type": "number"
+     },
+     {
+      "name": "osep_determination",
+      "type": "string"
+     },
+     {
+      "name": "total_6_21",
+      "type": "number"
+     },
+     {
+      "name": "pct_regular_80plus",
+      "type": "number"
+     },
+     {
+      "name": "pct_regular_40_79",
+      "type": "number"
+     },
+     {
+      "name": "pct_regular_lt40",
+      "type": "number"
+     },
+     {
+      "name": "sped_rate",
+      "type": "number"
+     },
+     {
+      "name": "sped_rate_SLD",
+      "type": "number"
+     },
+     {
+      "name": "sped_rate_SLI",
+      "type": "number"
+     },
+     {
+      "name": "sped_rate_OHI",
+      "type": "number"
+     },
+     {
+      "name": "sped_rate_AUT",
+      "type": "number"
+     },
+     {
+      "name": "sped_rate_ID",
+      "type": "number"
+     },
+     {
+      "name": "sped_rate_ED",
+      "type": "number"
+     },
+     {
+      "name": "sped_rate_DD",
+      "type": "number"
+     },
+     {
+      "name": "count_SLD",
+      "type": "number"
+     },
+     {
+      "name": "count_SLI",
+      "type": "number"
+     },
+     {
+      "name": "count_OHI",
+      "type": "number"
+     },
+     {
+      "name": "count_AUT",
+      "type": "number"
+     },
+     {
+      "name": "count_ID",
+      "type": "number"
+     },
+     {
+      "name": "count_ED",
+      "type": "number"
+     },
+     {
+      "name": "count_DD",
+      "type": "number"
+     },
+     {
+      "name": "n_schools_reporting",
+      "type": "number"
+     },
+     {
+      "name": "restraint_mech_idea",
+      "type": "number"
+     },
+     {
+      "name": "restraint_phys_idea",
+      "type": "number"
+     },
+     {
+      "name": "seclusion_idea",
+      "type": "number"
+     },
+     {
+      "name": "restraint_total_idea",
+      "type": "number"
+     },
+     {
+      "name": "iss_idea",
+      "type": "number"
+     },
+     {
+      "name": "oss_idea",
+      "type": "number"
+     },
+     {
+      "name": "state_sped_perpupil",
+      "type": "number"
+     },
+     {
+      "name": "fed_idea_perpupil",
+      "type": "number"
+     },
+     {
+      "name": "combined_sped_perpupil",
+      "type": "number"
+     },
+     {
+      "name": "teacher_sal_perpupil",
+      "type": "number"
+     },
+     {
+      "name": "sped_teachers_total",
+      "type": "number"
+     },
+     {
+      "name": "sped_teachers_fully_certified",
+      "type": "number"
+     },
+     {
+      "name": "paraprofessionals",
+      "type": "number"
+     },
+     {
+      "name": "related_services_total",
+      "type": "number"
+     },
+     {
+      "name": "math_iep_prof_rate",
+      "type": "number"
+     },
+     {
+      "name": "read_iep_prof_rate",
+      "type": "number"
+     },
+     {
+      "name": "total_idea_allocation_611_619",
+      "type": "number"
+     },
+     {
+      "name": "ceis_required",
+      "type": "number"
+     },
+     {
+      "name": "ceis_voluntary",
+      "type": "number"
+     },
+     {
+      "name": "sped_grad_rate",
+      "type": "number"
+     },
+     {
+      "name": "sped_dropout_rate",
+      "type": "number"
+     },
+     {
+      "name": "sped_transfer_rate",
+      "type": "number"
+     },
+     {
+      "name": "discipline_total_removals",
+      "type": "number"
+     },
+     {
+      "name": "discipline_oss_gt10",
+      "type": "number"
+     },
+     {
+      "name": "due_process_filed",
+      "type": "number"
+     },
+     {
+      "name": "due_process_adjudicated",
+      "type": "number"
+     },
+     {
+      "name": "complaints_filed",
+      "type": "number"
+     },
+     {
+      "name": "mediation_requests",
+      "type": "number"
+     },
+     {
+      "name": "partc_count_birth_to_2",
+      "type": "number"
+     },
+     {
+      "name": "annual_mean_wage_sped",
+      "type": "number"
+     },
+     {
+      "name": "answer_status",
+      "type": "string"
+     },
+     {
+      "name": "cost_threshold_multiplier",
+      "type": "number"
+     },
+     {
+      "name": "emp_sped_teachers",
+      "type": "number"
+     },
+     {
+      "name": "litigation_active_orders",
+      "type": "number"
+     },
+     {
+      "name": "litigation_any",
+      "type": "number"
+     },
+     {
+      "name": "litigation_cumulative_orders",
+      "type": "number"
+     },
+     {
+      "name": "moe_state_sped_appropriation",
+      "type": "number"
+     },
+     {
+      "name": "moe_state_sped_pct_change_yoy",
+      "type": "number"
+     },
+     {
+      "name": "param_confidence",
+      "type": "string"
+     },
+     {
+      "name": "param_interpolation_evidence",
+      "type": "string"
+     },
+     {
+      "name": "param_source_type",
+      "type": "string"
+     },
+     {
+      "name": "param_source_year",
+      "type": "number"
+     },
+     {
+      "name": "qcew_k12_avg_annual_pay",
+      "type": "number"
+     },
+     {
+      "name": "qcew_k12_employment",
+      "type": "number"
+     },
+     {
+      "name": "qcew_k12_estabs",
+      "type": "number"
+     },
+     {
+      "name": "qcew_k12_total_wages",
+      "type": "number"
+     },
+     {
+      "name": "realized_rate_pct",
+      "type": "number"
+     },
+     {
+      "name": "secondary_rate_pct",
+      "type": "number"
+     },
+     {
+      "name": "support_unit_divisor",
+      "type": "number"
+     },
+     {
+      "name": "total_expenditure_npefs",
+      "type": "number"
+     },
+     {
+      "name": "total_fed_revenue_npefs",
+      "type": "number"
+     },
+     {
+      "name": "total_local_revenue_npefs",
+      "type": "number"
+     },
+     {
+      "name": "total_revenue_npefs",
+      "type": "number"
+     },
+     {
+      "name": "total_state_revenue_npefs",
+      "type": "number"
+     },
+     {
+      "name": "voucher_any_sped_eligible",
+      "type": "number"
+     },
+     {
+      "name": "voucher_max_amount",
+      "type": "number"
+     },
+     {
+      "name": "voucher_n_programs",
+      "type": "number"
+     },
+     {
+      "name": "weight_basis",
+      "type": "string"
+     },
+     {
+      "name": "weight_unit",
+      "type": "string"
+     },
+     {
+      "name": "exit_outcomes_school_year",
+      "type": "string"
+     },
+     {
+      "name": "discipline_outcomes_school_year",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "state",
+     "year"
+    ]
+   }
+  },
+  {
+   "name": "sped_master_gold",
+   "path": "data/sped_master_gold.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "state_fips",
+      "type": "string"
+     },
+     {
+      "name": "year",
+      "type": "integer"
+     },
+     {
+      "name": "formula_type",
+      "type": "string"
+     },
+     {
+      "name": "allocation_mechanism",
+      "type": "string"
+     },
+     {
+      "name": "primary_weight_value",
+      "type": "number"
+     },
+     {
+      "name": "min_weight_value",
+      "type": "number"
+     },
+     {
+      "name": "max_weight_value",
+      "type": "number"
+     },
+     {
+      "name": "n_weight_categories",
+      "type": "number"
+     },
+     {
+      "name": "base_perpupil_amount",
+      "type": "number"
+     },
+     {
+      "name": "sped_perpupil_amount",
+      "type": "number"
+     },
+     {
+      "name": "base_perpupil_na_reason",
+      "type": "string"
+     },
+     {
+      "name": "reimbursement_rate_pct",
+      "type": "number"
+     },
+     {
+      "name": "census_pct",
+      "type": "number"
+     },
+     {
+      "name": "enrollment_cap_pct",
+      "type": "number"
+     },
+     {
+      "name": "high_cost_threshold",
+      "type": "number"
+     },
+     {
+      "name": "high_cost_rate_pct",
+      "type": "number"
+     },
+     {
+      "name": "reform_event",
+      "type": "integer"
+     },
+     {
+      "name": "reform_id",
+      "type": "string"
+     },
+     {
+      "name": "total_enrollment",
+      "type": "number"
+     },
+     {
+      "name": "sped_count_6_21",
+      "type": "number"
+     },
+     {
+      "name": "sped_count_3_5",
+      "type": "number"
+     },
+     {
+      "name": "sped_count_3_21",
+      "type": "number"
+     },
+     {
+      "name": "sec611_allocation",
+      "type": "number"
+     },
+     {
+      "name": "total_revenue",
+      "type": "number"
+     },
+     {
+      "name": "total_fed_revenue",
+      "type": "number"
+     },
+     {
+      "name": "total_state_revenue",
+      "type": "number"
+     },
+     {
+      "name": "total_local_revenue",
+      "type": "number"
+     },
+     {
+      "name": "total_expenditure",
+      "type": "number"
+     },
+     {
+      "name": "fed_idea_revenue",
+      "type": "number"
+     },
+     {
+      "name": "state_sped_revenue",
+      "type": "number"
+     },
+     {
+      "name": "sped_teacher_salaries",
+      "type": "number"
+     },
+     {
+      "name": "osep_determination",
+      "type": "string"
+     },
+     {
+      "name": "total_6_21",
+      "type": "number"
+     },
+     {
+      "name": "pct_regular_80plus",
+      "type": "number"
+     },
+     {
+      "name": "pct_regular_40_79",
+      "type": "number"
+     },
+     {
+      "name": "pct_regular_lt40",
+      "type": "number"
+     },
+     {
+      "name": "sped_rate",
+      "type": "number"
+     },
+     {
+      "name": "sped_rate_SLD",
+      "type": "number"
+     },
+     {
+      "name": "sped_rate_SLI",
+      "type": "number"
+     },
+     {
+      "name": "sped_rate_OHI",
+      "type": "number"
+     },
+     {
+      "name": "sped_rate_AUT",
+      "type": "number"
+     },
+     {
+      "name": "sped_rate_ID",
+      "type": "number"
+     },
+     {
+      "name": "sped_rate_ED",
+      "type": "number"
+     },
+     {
+      "name": "sped_rate_DD",
+      "type": "number"
+     },
+     {
+      "name": "count_SLD",
+      "type": "number"
+     },
+     {
+      "name": "count_SLI",
+      "type": "number"
+     },
+     {
+      "name": "count_OHI",
+      "type": "number"
+     },
+     {
+      "name": "count_AUT",
+      "type": "number"
+     },
+     {
+      "name": "count_ID",
+      "type": "number"
+     },
+     {
+      "name": "count_ED",
+      "type": "number"
+     },
+     {
+      "name": "count_DD",
+      "type": "number"
+     },
+     {
+      "name": "n_schools_reporting",
+      "type": "number"
+     },
+     {
+      "name": "restraint_mech_idea",
+      "type": "number"
+     },
+     {
+      "name": "restraint_phys_idea",
+      "type": "number"
+     },
+     {
+      "name": "seclusion_idea",
+      "type": "number"
+     },
+     {
+      "name": "restraint_total_idea",
+      "type": "number"
+     },
+     {
+      "name": "iss_idea",
+      "type": "number"
+     },
+     {
+      "name": "oss_idea",
+      "type": "number"
+     },
+     {
+      "name": "state_sped_perpupil",
+      "type": "number"
+     },
+     {
+      "name": "fed_idea_perpupil",
+      "type": "number"
+     },
+     {
+      "name": "combined_sped_perpupil",
+      "type": "number"
+     },
+     {
+      "name": "teacher_sal_perpupil",
+      "type": "number"
+     },
+     {
+      "name": "sped_teachers_total",
+      "type": "number"
+     },
+     {
+      "name": "sped_teachers_fully_certified",
+      "type": "number"
+     },
+     {
+      "name": "paraprofessionals",
+      "type": "number"
+     },
+     {
+      "name": "related_services_total",
+      "type": "number"
+     },
+     {
+      "name": "math_iep_prof_rate",
+      "type": "number"
+     },
+     {
+      "name": "read_iep_prof_rate",
+      "type": "number"
+     },
+     {
+      "name": "total_idea_allocation_611_619",
+      "type": "number"
+     },
+     {
+      "name": "ceis_required",
+      "type": "number"
+     },
+     {
+      "name": "ceis_voluntary",
+      "type": "number"
+     },
+     {
+      "name": "sped_grad_rate",
+      "type": "number"
+     },
+     {
+      "name": "sped_dropout_rate",
+      "type": "number"
+     },
+     {
+      "name": "sped_transfer_rate",
+      "type": "number"
+     },
+     {
+      "name": "discipline_total_removals",
+      "type": "number"
+     },
+     {
+      "name": "discipline_oss_gt10",
+      "type": "number"
+     },
+     {
+      "name": "due_process_filed",
+      "type": "number"
+     },
+     {
+      "name": "due_process_adjudicated",
+      "type": "number"
+     },
+     {
+      "name": "complaints_filed",
+      "type": "number"
+     },
+     {
+      "name": "mediation_requests",
+      "type": "number"
+     },
+     {
+      "name": "partc_count_birth_to_2",
+      "type": "number"
+     },
+     {
+      "name": "annual_mean_wage_sped",
+      "type": "number"
+     },
+     {
+      "name": "answer_status",
+      "type": "string"
+     },
+     {
+      "name": "cost_threshold_multiplier",
+      "type": "number"
+     },
+     {
+      "name": "emp_sped_teachers",
+      "type": "number"
+     },
+     {
+      "name": "litigation_active_orders",
+      "type": "number"
+     },
+     {
+      "name": "litigation_any",
+      "type": "number"
+     },
+     {
+      "name": "litigation_cumulative_orders",
+      "type": "number"
+     },
+     {
+      "name": "moe_state_sped_appropriation",
+      "type": "number"
+     },
+     {
+      "name": "moe_state_sped_pct_change_yoy",
+      "type": "number"
+     },
+     {
+      "name": "param_confidence",
+      "type": "string"
+     },
+     {
+      "name": "param_interpolation_evidence",
+      "type": "string"
+     },
+     {
+      "name": "param_source_type",
+      "type": "string"
+     },
+     {
+      "name": "param_source_year",
+      "type": "number"
+     },
+     {
+      "name": "qcew_k12_avg_annual_pay",
+      "type": "number"
+     },
+     {
+      "name": "qcew_k12_employment",
+      "type": "number"
+     },
+     {
+      "name": "qcew_k12_estabs",
+      "type": "number"
+     },
+     {
+      "name": "qcew_k12_total_wages",
+      "type": "number"
+     },
+     {
+      "name": "realized_rate_pct",
+      "type": "number"
+     },
+     {
+      "name": "secondary_rate_pct",
+      "type": "number"
+     },
+     {
+      "name": "support_unit_divisor",
+      "type": "number"
+     },
+     {
+      "name": "total_expenditure_npefs",
+      "type": "number"
+     },
+     {
+      "name": "total_fed_revenue_npefs",
+      "type": "number"
+     },
+     {
+      "name": "total_local_revenue_npefs",
+      "type": "number"
+     },
+     {
+      "name": "total_revenue_npefs",
+      "type": "number"
+     },
+     {
+      "name": "total_state_revenue_npefs",
+      "type": "number"
+     },
+     {
+      "name": "voucher_any_sped_eligible",
+      "type": "number"
+     },
+     {
+      "name": "voucher_max_amount",
+      "type": "number"
+     },
+     {
+      "name": "voucher_n_programs",
+      "type": "number"
+     },
+     {
+      "name": "weight_basis",
+      "type": "string"
+     },
+     {
+      "name": "weight_unit",
+      "type": "string"
+     },
+     {
+      "name": "exit_outcomes_school_year",
+      "type": "string"
+     },
+     {
+      "name": "discipline_outcomes_school_year",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "state",
+     "year"
+    ]
+   }
+  },
+  {
+   "name": "sped_master_panel",
+   "path": "data/sped_master_panel.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "state_fips",
+      "type": "string"
+     },
+     {
+      "name": "year",
+      "type": "integer"
+     },
+     {
+      "name": "formula_type",
+      "type": "string"
+     },
+     {
+      "name": "allocation_mechanism",
+      "type": "string"
+     },
+     {
+      "name": "primary_weight_value",
+      "type": "number"
+     },
+     {
+      "name": "min_weight_value",
+      "type": "number"
+     },
+     {
+      "name": "max_weight_value",
+      "type": "number"
+     },
+     {
+      "name": "n_weight_categories",
+      "type": "number"
+     },
+     {
+      "name": "base_perpupil_amount",
+      "type": "number"
+     },
+     {
+      "name": "sped_perpupil_amount",
+      "type": "number"
+     },
+     {
+      "name": "base_perpupil_na_reason",
+      "type": "string"
+     },
+     {
+      "name": "reimbursement_rate_pct",
+      "type": "number"
+     },
+     {
+      "name": "census_pct",
+      "type": "number"
+     },
+     {
+      "name": "enrollment_cap_pct",
+      "type": "number"
+     },
+     {
+      "name": "high_cost_threshold",
+      "type": "number"
+     },
+     {
+      "name": "high_cost_rate_pct",
+      "type": "number"
+     },
+     {
+      "name": "reform_event",
+      "type": "integer"
+     },
+     {
+      "name": "reform_id",
+      "type": "string"
+     },
+     {
+      "name": "total_enrollment",
+      "type": "number"
+     },
+     {
+      "name": "sped_count_6_21",
+      "type": "number"
+     },
+     {
+      "name": "sped_count_3_5",
+      "type": "number"
+     },
+     {
+      "name": "sped_count_3_21",
+      "type": "number"
+     },
+     {
+      "name": "sec611_allocation",
+      "type": "number"
+     },
+     {
+      "name": "total_revenue",
+      "type": "number"
+     },
+     {
+      "name": "total_fed_revenue",
+      "type": "number"
+     },
+     {
+      "name": "total_state_revenue",
+      "type": "number"
+     },
+     {
+      "name": "total_local_revenue",
+      "type": "number"
+     },
+     {
+      "name": "total_expenditure",
+      "type": "number"
+     },
+     {
+      "name": "fed_idea_revenue",
+      "type": "number"
+     },
+     {
+      "name": "state_sped_revenue",
+      "type": "number"
+     },
+     {
+      "name": "sped_teacher_salaries",
+      "type": "number"
+     },
+     {
+      "name": "osep_determination",
+      "type": "string"
+     },
+     {
+      "name": "total_6_21",
+      "type": "number"
+     },
+     {
+      "name": "pct_regular_80plus",
+      "type": "number"
+     },
+     {
+      "name": "pct_regular_40_79",
+      "type": "number"
+     },
+     {
+      "name": "pct_regular_lt40",
+      "type": "number"
+     },
+     {
+      "name": "sped_rate",
+      "type": "number"
+     },
+     {
+      "name": "sped_rate_SLD",
+      "type": "number"
+     },
+     {
+      "name": "sped_rate_SLI",
+      "type": "number"
+     },
+     {
+      "name": "sped_rate_OHI",
+      "type": "number"
+     },
+     {
+      "name": "sped_rate_AUT",
+      "type": "number"
+     },
+     {
+      "name": "sped_rate_ID",
+      "type": "number"
+     },
+     {
+      "name": "sped_rate_ED",
+      "type": "number"
+     },
+     {
+      "name": "sped_rate_DD",
+      "type": "number"
+     },
+     {
+      "name": "count_SLD",
+      "type": "number"
+     },
+     {
+      "name": "count_SLI",
+      "type": "number"
+     },
+     {
+      "name": "count_OHI",
+      "type": "number"
+     },
+     {
+      "name": "count_AUT",
+      "type": "number"
+     },
+     {
+      "name": "count_ID",
+      "type": "number"
+     },
+     {
+      "name": "count_ED",
+      "type": "number"
+     },
+     {
+      "name": "count_DD",
+      "type": "number"
+     },
+     {
+      "name": "n_schools_reporting",
+      "type": "number"
+     },
+     {
+      "name": "restraint_mech_idea",
+      "type": "number"
+     },
+     {
+      "name": "restraint_phys_idea",
+      "type": "number"
+     },
+     {
+      "name": "seclusion_idea",
+      "type": "number"
+     },
+     {
+      "name": "restraint_total_idea",
+      "type": "number"
+     },
+     {
+      "name": "iss_idea",
+      "type": "number"
+     },
+     {
+      "name": "oss_idea",
+      "type": "number"
+     },
+     {
+      "name": "state_sped_perpupil",
+      "type": "number"
+     },
+     {
+      "name": "fed_idea_perpupil",
+      "type": "number"
+     },
+     {
+      "name": "combined_sped_perpupil",
+      "type": "number"
+     },
+     {
+      "name": "teacher_sal_perpupil",
+      "type": "number"
+     },
+     {
+      "name": "sped_teachers_total",
+      "type": "number"
+     },
+     {
+      "name": "sped_teachers_fully_certified",
+      "type": "number"
+     },
+     {
+      "name": "paraprofessionals",
+      "type": "number"
+     },
+     {
+      "name": "related_services_total",
+      "type": "number"
+     },
+     {
+      "name": "math_iep_prof_rate",
+      "type": "number"
+     },
+     {
+      "name": "read_iep_prof_rate",
+      "type": "number"
+     },
+     {
+      "name": "total_idea_allocation_611_619",
+      "type": "number"
+     },
+     {
+      "name": "ceis_required",
+      "type": "number"
+     },
+     {
+      "name": "ceis_voluntary",
+      "type": "number"
+     },
+     {
+      "name": "sped_grad_rate",
+      "type": "number"
+     },
+     {
+      "name": "sped_dropout_rate",
+      "type": "number"
+     },
+     {
+      "name": "sped_transfer_rate",
+      "type": "number"
+     },
+     {
+      "name": "discipline_total_removals",
+      "type": "number"
+     },
+     {
+      "name": "discipline_oss_gt10",
+      "type": "number"
+     },
+     {
+      "name": "due_process_filed",
+      "type": "number"
+     },
+     {
+      "name": "due_process_adjudicated",
+      "type": "number"
+     },
+     {
+      "name": "complaints_filed",
+      "type": "number"
+     },
+     {
+      "name": "mediation_requests",
+      "type": "number"
+     },
+     {
+      "name": "partc_count_birth_to_2",
+      "type": "number"
+     },
+     {
+      "name": "annual_mean_wage_sped",
+      "type": "number"
+     },
+     {
+      "name": "answer_status",
+      "type": "string"
+     },
+     {
+      "name": "cost_threshold_multiplier",
+      "type": "number"
+     },
+     {
+      "name": "emp_sped_teachers",
+      "type": "number"
+     },
+     {
+      "name": "litigation_active_orders",
+      "type": "number"
+     },
+     {
+      "name": "litigation_any",
+      "type": "number"
+     },
+     {
+      "name": "litigation_cumulative_orders",
+      "type": "number"
+     },
+     {
+      "name": "moe_state_sped_appropriation",
+      "type": "number"
+     },
+     {
+      "name": "moe_state_sped_pct_change_yoy",
+      "type": "number"
+     },
+     {
+      "name": "param_confidence",
+      "type": "string"
+     },
+     {
+      "name": "param_interpolation_evidence",
+      "type": "string"
+     },
+     {
+      "name": "param_source_type",
+      "type": "string"
+     },
+     {
+      "name": "param_source_year",
+      "type": "number"
+     },
+     {
+      "name": "qcew_k12_avg_annual_pay",
+      "type": "number"
+     },
+     {
+      "name": "qcew_k12_employment",
+      "type": "number"
+     },
+     {
+      "name": "qcew_k12_estabs",
+      "type": "number"
+     },
+     {
+      "name": "qcew_k12_total_wages",
+      "type": "number"
+     },
+     {
+      "name": "realized_rate_pct",
+      "type": "number"
+     },
+     {
+      "name": "secondary_rate_pct",
+      "type": "number"
+     },
+     {
+      "name": "support_unit_divisor",
+      "type": "number"
+     },
+     {
+      "name": "total_expenditure_npefs",
+      "type": "number"
+     },
+     {
+      "name": "total_fed_revenue_npefs",
+      "type": "number"
+     },
+     {
+      "name": "total_local_revenue_npefs",
+      "type": "number"
+     },
+     {
+      "name": "total_revenue_npefs",
+      "type": "number"
+     },
+     {
+      "name": "total_state_revenue_npefs",
+      "type": "number"
+     },
+     {
+      "name": "voucher_any_sped_eligible",
+      "type": "number"
+     },
+     {
+      "name": "voucher_max_amount",
+      "type": "number"
+     },
+     {
+      "name": "voucher_n_programs",
+      "type": "number"
+     },
+     {
+      "name": "weight_basis",
+      "type": "string"
+     },
+     {
+      "name": "weight_unit",
+      "type": "string"
+     },
+     {
+      "name": "exit_outcomes_school_year",
+      "type": "string"
+     },
+     {
+      "name": "discipline_outcomes_school_year",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "state",
+     "year"
+    ]
+   }
+  },
+  {
+   "name": "sped_policy_panels_long",
+   "path": "data/sped_policy_panels_long.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "state_fips",
+      "type": "string"
+     },
+     {
+      "name": "year",
+      "type": "integer"
+     },
+     {
+      "name": "litigation_cumulative_orders",
+      "type": "number"
+     },
+     {
+      "name": "litigation_active_orders",
+      "type": "number"
+     },
+     {
+      "name": "litigation_any",
+      "type": "number"
+     },
+     {
+      "name": "moe_state_sped_appropriation",
+      "type": "number"
+     },
+     {
+      "name": "moe_state_sped_pct_change_yoy",
+      "type": "number"
+     },
+     {
+      "name": "voucher_n_programs",
+      "type": "number"
+     },
+     {
+      "name": "voucher_any_sped_eligible",
+      "type": "number"
+     },
+     {
+      "name": "voucher_max_amount",
+      "type": "number"
+     }
+    ],
+    "primaryKey": [
+     "state",
+     "year"
+    ]
+   }
+  },
+  {
+   "name": "sped_reforms_long",
+   "path": "data/sped_reforms_long.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "reform_id",
+      "type": "string"
+     },
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "state_fips",
+      "type": "string"
+     },
+     {
+      "name": "year_enacted",
+      "type": "string"
+     },
+     {
+      "name": "year_effective",
+      "type": "integer"
+     },
+     {
+      "name": "reform_type",
+      "type": "string"
+     },
+     {
+      "name": "old_mechanism",
+      "type": "string"
+     },
+     {
+      "name": "new_mechanism",
+      "type": "string"
+     },
+     {
+      "name": "legislation",
+      "type": "string"
+     },
+     {
+      "name": "source",
+      "type": "string"
+     },
+     {
+      "name": "post_formula_type",
+      "type": "string"
+     },
+     {
+      "name": "post_allocation_mechanism",
+      "type": "string"
+     },
+     {
+      "name": "post_primary_weight_value",
+      "type": "number"
+     },
+     {
+      "name": "post_weight_unit",
+      "type": "string"
+     },
+     {
+      "name": "post_reimbursement_rate_pct",
+      "type": "number"
+     }
+    ],
+    "primaryKey": [
+     "reform_id"
+    ]
+   }
+  },
+  {
+   "name": "sped_state_finance_reconciled",
+   "path": "data/sped_state_finance_reconciled.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "state_fips",
+      "type": "string"
+     },
+     {
+      "name": "year",
+      "type": "integer"
+     },
+     {
+      "name": "total_revenue",
+      "type": "number"
+     },
+     {
+      "name": "total_revenue_npefs",
+      "type": "number"
+     },
+     {
+      "name": "total_expenditure",
+      "type": "number"
+     },
+     {
+      "name": "total_expenditure_npefs",
+      "type": "number"
+     },
+     {
+      "name": "total_fed_revenue",
+      "type": "number"
+     },
+     {
+      "name": "total_fed_revenue_npefs",
+      "type": "number"
+     },
+     {
+      "name": "total_state_revenue",
+      "type": "number"
+     },
+     {
+      "name": "total_state_revenue_npefs",
+      "type": "number"
+     },
+     {
+      "name": "total_local_revenue",
+      "type": "number"
+     },
+     {
+      "name": "total_local_revenue_npefs",
+      "type": "number"
+     },
+     {
+      "name": "total_revenue_preferred",
+      "type": "number"
+     },
+     {
+      "name": "total_revenue_source",
+      "type": "string"
+     },
+     {
+      "name": "total_expenditure_preferred",
+      "type": "number"
+     },
+     {
+      "name": "total_expenditure_source",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "state",
+     "year"
+    ]
+   }
+  },
+  {
+   "name": "statute_quotes_panel",
+   "path": "data/statute_quotes_panel.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "state_fips",
+      "type": "string"
+     },
+     {
+      "name": "fiscal_year",
+      "type": "integer"
+     },
+     {
+      "name": "parameter_name",
+      "type": "string"
+     },
+     {
+      "name": "statute_quote",
+      "type": "string"
+     },
+     {
+      "name": "statute_locator",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_date",
+      "type": "string"
+     },
+     {
+      "name": "quote_type",
+      "type": "string"
+     },
+     {
+      "name": "source_ids",
+      "type": "string"
+     },
+     {
+      "name": "source_locations",
+      "type": "string"
+     },
+     {
+      "name": "quote_row_id",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "quote_row_id"
+    ]
+   }
+  },
+  {
+   "name": "treatment_statutory",
+   "path": "data/treatment_statutory.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "state_fips",
+      "type": "string"
+     },
+     {
+      "name": "fy_start",
+      "type": "integer"
+     },
+     {
+      "name": "fy_end",
+      "type": "integer"
+     },
+     {
+      "name": "count_funded",
+      "type": "integer"
+     },
+     {
+      "name": "verification",
+      "type": "string"
+     },
+     {
+      "name": "confidence",
+      "type": "string"
+     },
+     {
+      "name": "unverified_years",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "state",
+     "fy_start"
+    ]
+   }
+  },
+  {
+   "name": "sources",
+   "path": "sources/SOURCES.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "source_id",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "sha256",
+      "type": "string"
+     },
+     {
+      "name": "bytes",
+      "type": "string"
+     },
+     {
+      "name": "hash_describes",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "source_id"
+    ]
+   }
+  }
+ ]
+}
