@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite the release you used. LICENSE_DATA.md states the license."
+type: dataset
+title: "State Special-Education Funding Policy Database, Fiscal Years 1995-2025"
+version: "1.0.0"
+date-released: "2026-12-09"
+license: CC-BY-4.0
+repository-code: "https://github.com/Special-Ed-Funding-Policy-Database/state-policy"
+authors:
+  - family-names: Khaksar
+    given-names: Jafar
+    affiliation: "Department of Economics, Auburn University"
+  - family-names: Seals
+    given-names: R. Alan
+    affiliation: "Department of Economics, Auburn University"
+abstract: >-
+  State-by-fiscal-year record of special-education funding formulas for 51 jurisdictions, the 50 states and the District of Columbia, fiscal years 1995 to 2025. Some tables cover fewer jurisdictions or a different range of years. The tables record policy values, evidence classes, and gaps. Five tables cite source records by identifier from a registry of 2,538 entries.

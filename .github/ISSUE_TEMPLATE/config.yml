@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question about how to use the data
+    url: https://github.com/Special-Ed-Funding-Policy-Database/state-policy/discussions
+    about: Ask how a column is defined, how to join tables, or how to cite a release.

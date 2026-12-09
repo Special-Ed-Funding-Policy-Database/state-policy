@@ -1,0 +1,38 @@
+name: Supply a missing source
+description: Point to a record for a cell the database marks as having no record, or for a year marked unknown.
+title: "[Source] STATE FY"
+labels: ["source", "needs-source-check"]
+body:
+  - type: input
+    id: release
+    attributes: {label: Release you are reading}
+    validations: {required: true}
+  - type: input
+    id: state
+    attributes: {label: State}
+    validations: {required: true}
+  - type: input
+    id: fiscal_year
+    attributes: {label: Fiscal year or years}
+    validations: {required: true}
+  - type: input
+    id: gap
+    attributes:
+      label: Gap or cell
+      description: The table, its full row key (datapackage.json lists the key fields of each table) and the column that is blank.
+    validations: {required: true}
+  - type: textarea
+    id: source
+    attributes: {label: Source, description: Citation and stable URL. Say if it is behind a paywall or held only in print.}
+    validations: {required: true}
+  - type: textarea
+    id: quote
+    attributes: {label: Exact quotation and page, render: text}
+    validations: {required: false}
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Release of your contribution
+      options:
+        - label: I agree that my report may be used in the database and its documentation under the repository's data license, and that I will be credited by GitHub login in the release notes unless I ask otherwise.
+          required: true

@@ -1,0 +1,5 @@
+# Every path needs approval from a maintainer. The owner and collaborator are listed below.
+# With two maintainers and "Require review from Code Owners", a pull request by one maintainer needs the other's approval.
+*            @alanseals @jafarkhaksar
+/data/       @alanseals @jafarkhaksar
+/changes/    @alanseals @jafarkhaksar

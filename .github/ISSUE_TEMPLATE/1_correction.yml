@@ -1,0 +1,69 @@
+name: Correct a value
+description: Report a value that a law, budget act, rule or agency record shows to be different.
+title: "[Correction] STATE FY COLUMN"
+labels: ["correction", "needs-source-check"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The maintainers check every report against the source you give. An accepted report is corrected
+        in the next release, and the issue closes with the release tag that carries the change. Please give one cell per
+        report, or one rule that applies to several cells.
+  - type: input
+    id: release
+    attributes:
+      label: Release you are reading
+      description: The tag or the version line of CITATION.cff, for example v1.0.0.
+    validations: {required: true}
+  - type: input
+    id: state
+    attributes: {label: State, description: Full name or postal code.}
+    validations: {required: true}
+  - type: input
+    id: fiscal_year
+    attributes:
+      label: Fiscal year
+      description: The fiscal year as the database uses it (FY2019 is the year that ends in June 2019 in most states).
+    validations: {required: true}
+  - type: input
+    id: table
+    attributes: {label: Table, description: "For example sped_formula_parameters_panel"}
+    validations: {required: true}
+  - type: input
+    id: column
+    attributes: {label: Column}
+    validations: {required: true}
+  - type: input
+    id: current
+    attributes: {label: Value in the database, description: "Write (blank) for an empty cell."}
+    validations: {required: true}
+  - type: input
+    id: proposed
+    attributes: {label: Value you propose, description: "Write (blank) if the cell should be empty."}
+    validations: {required: true}
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: Full citation (act number and section, budget line, rule number, agency report title and date) and a stable URL if one exists.
+    validations: {required: true}
+  - type: textarea
+    id: quote
+    attributes:
+      label: Exact quotation
+      description: Copy the operative words exactly, with the page or section. Do not paraphrase.
+      render: text
+    validations: {required: true}
+  - type: textarea
+    id: applies
+    attributes:
+      label: Why the source governs this fiscal year
+      description: Effective date, enactment date, or the year the agency computed or paid the aid.
+    validations: {required: true}
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Release of your contribution
+      options:
+        - label: I agree that my report may be used in the database and its documentation under the repository's data license, and that I will be credited by GitHub login in the release notes unless I ask otherwise.
+          required: true
