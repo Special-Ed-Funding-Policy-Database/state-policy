@@ -2838,6 +2838,174 @@
      "source_id"
     ]
    }
+  },
+  {
+   "name": "law_text",
+   "path": "data/law_text.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "text_id",
+      "type": "string"
+     },
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "fiscal_years",
+      "type": "string"
+     },
+     {
+      "name": "first_fiscal_year",
+      "type": "integer"
+     },
+     {
+      "name": "last_fiscal_year",
+      "type": "integer"
+     },
+     {
+      "name": "n_fiscal_years",
+      "type": "integer"
+     },
+     {
+      "name": "legal_reference",
+      "type": "string"
+     },
+     {
+      "name": "document_type",
+      "type": "string"
+     },
+     {
+      "name": "text",
+      "type": "string"
+     },
+     {
+      "name": "table_title",
+      "type": "string"
+     },
+     {
+      "name": "table_headings",
+      "type": "string"
+     },
+     {
+      "name": "text_type",
+      "type": "string"
+     },
+     {
+      "name": "items",
+      "type": "string"
+     },
+     {
+      "name": "values",
+      "type": "string"
+     },
+     {
+      "name": "funding_programs",
+      "type": "string"
+     },
+     {
+      "name": "payment_schedules",
+      "type": "string"
+     },
+     {
+      "name": "years_established_by",
+      "type": "string"
+     },
+     {
+      "name": "about_special_education",
+      "type": "string"
+     },
+     {
+      "name": "check",
+      "type": "string"
+     },
+     {
+      "name": "source_ids",
+      "type": "string"
+     },
+     {
+      "name": "source_locations",
+      "type": "string"
+     },
+     {
+      "name": "links",
+      "type": "string"
+     },
+     {
+      "name": "other_source_ids",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "text_id"
+    ]
+   }
+  },
+  {
+   "name": "law_text_index",
+   "path": "data/law_text_index.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "link_id",
+      "type": "string"
+     },
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "fiscal_year",
+      "type": "integer"
+     },
+     {
+      "name": "column",
+      "type": "string"
+     },
+     {
+      "name": "item",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "evidence_class",
+      "type": "string"
+     },
+     {
+      "name": "text_id",
+      "type": "string"
+     },
+     {
+      "name": "table",
+      "type": "string"
+     },
+     {
+      "name": "table_key",
+      "type": "string"
+     },
+     {
+      "name": "link",
+      "type": "string"
+     },
+     {
+      "name": "note",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "link_id"
+    ]
+   }
   }
  ]
 }

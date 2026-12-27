@@ -1,6 +1,6 @@
 # State special-education funding policy database
 
-Version v1.0.0. The tables cover 51 jurisdictions, the 50 states and the District of Columbia, from FY1995 to FY2025. Some tables cover fewer jurisdictions or a different range of years (see the coverage note below the table list). The tables record policy values, evidence classes, and gaps. Five tables cite source records by identifier (`source_id` or `source_ids`). Each identifier is an entry of the source registry. The identifier is blank in 817 of their 80,533 rows. The known limits of the release are in [`reference/KNOWN_LIMITS.md`](reference/KNOWN_LIMITS.md).
+Version v1.0.0. The tables cover 51 jurisdictions, the 50 states and the District of Columbia, from FY1995 to FY2025. Some tables cover fewer jurisdictions or a different range of years (see the coverage note below the table list). The tables record policy values, evidence classes, and gaps. Five tables cite source records by identifier (`source_id` or `source_ids`). Each identifier is an entry of the source registry. The identifier is blank in 817 of their 80,533 rows. `law_text` prints the passages of law and cites the same registry. The known limits of the release, with the errors found so far, are in [`reference/KNOWN_LIMITS.md`](reference/KNOWN_LIMITS.md).
 
 ## Tables
 
@@ -11,6 +11,8 @@ Version v1.0.0. The tables cover 51 jurisdictions, the 50 states and the Distric
 | `bls_qcew_k12_state_year` | 490 | 8 |
 | `cell_verification` | 30,039 | 8 |
 | `funded_channels` | 7,653 | 18 |
+| `law_text` | 6,723 | 23 |
+| `law_text_index` | 39,209 | 13 |
 | `npefs_state_finance_panel` | 1,173 | 9 |
 | `reforms_statutory` | 14 | 8 |
 | `schedule_entries` | 10,281 | 23 |
@@ -29,6 +31,20 @@ Version v1.0.0. The tables cover 51 jurisdictions, the 50 states and the Distric
 Coverage differs by table. `sped_master_gold` has 49 jurisdictions (no New York or Vermont). `schedule_entries` has 45 (no Connecticut, Kansas, Montana, Nebraska, Rhode Island or Vermont). `sped_reforms_long` has 49 (no Oklahoma or Virginia). `bls_qcew_k12_state_year` has 49 (no District of Columbia or Hawaii) and covers 2014 to 2023. `reforms_statutory` has 7 states and reaches FY2026 for Washington. `sped_policy_panels_long` has rows from 1995 for 37 jurisdictions and from 2014 for the other 14. `sped_district_with_policy` covers FY2000 to FY2022. `npefs_state_finance_panel` and `bls_oes_sped_teachers_state_year` cover 2001 to 2023. `treatment_statutory` covers FY2000 to FY2025.
 
 `sped_formula_parameters_panel` holds the formula parameters, one row per state and fiscal year. `sped_master_panel` adds enrollment, child counts, finance and outcome series to the same rows. `sped_master_clean` contains the 1,544 rows of `sped_master_panel` with `param_confidence` high or medium. `sped_master_gold` contains the 920 of those rows with `param_source_type` statute. The selection uses only these two columns. Every column is defined in [`reference/CODEBOOK.md`](reference/CODEBOOK.md). The 2,538 source registry entries (2,415 distinct files) are in [`sources/SOURCES.csv`](sources/SOURCES.csv) (see [`sources/README.md`](sources/README.md)).
+
+`law_text` prints the text of the law behind the policy values, once for each passage, with its legal reference and the fiscal years it covers. `law_text_index` links each passage to the state, the year and the entry that rests on it. See [`reference/LAW_TEXT.md`](reference/LAW_TEXT.md).
+
+## How the data were checked
+
+AI models found and read the laws and checked the work of other models, programs computed the values that follow from printed numbers, and we audited the data extensively by hand. The 19 columns of `sped_formula_parameters_panel` that record the law hold 30,039 entries. Each has an evidence class in `cell_verification` that says whether a document prints the value, a rule produces it or no document was found.
+
+- [`reference/DATA_QUALITY.md`](reference/DATA_QUALITY.md) says what we checked, what failed and what we did not check.
+- [`reference/quality_checks.csv`](reference/quality_checks.csv) lists each check with its numbers.
+- [`reference/coding_rules.csv`](reference/coding_rules.csv) prints the 288 coding rules, with the reason and, for all but ten, the reading we rejected.
+- [`reference/state_histories/`](reference/state_histories/) tells for each state how the values changed, which were wrong and what settled them. [`reference/correction_rounds.csv`](reference/correction_rounds.csv) shows how the database converged on the release.
+- [`AGENTS.md`](AGENTS.md) is a guide for an AI tool that reads this repository for you.
+
+To see how one value was settled and to read the law behind it, run `python tools/trace_value.py Ohio 2010 primary_weight_value`.
 
 ## Files
 

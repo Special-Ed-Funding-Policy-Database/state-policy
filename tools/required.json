@@ -5,6 +5,8 @@
   "release_assets/bls_qcew_k12_state_year.parquet",
   "release_assets/cell_verification.parquet",
   "release_assets/funded_channels.parquet",
+  "release_assets/law_text.parquet",
+  "release_assets/law_text_index.parquet",
   "release_assets/npefs_state_finance_panel.parquet",
   "release_assets/reforms_statutory.parquet",
   "release_assets/schedule_entries.parquet",
@@ -182,6 +184,20 @@
    "path": "sources/SOURCES.csv",
    "primaryKey": [
     "source_id"
+   ]
+  },
+  {
+   "name": "law_text",
+   "path": "data/law_text.csv",
+   "primaryKey": [
+    "text_id"
+   ]
+  },
+  {
+   "name": "law_text_index",
+   "path": "data/law_text_index.csv",
+   "primaryKey": [
+    "link_id"
    ]
   }
  ]
