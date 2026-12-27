@@ -30,7 +30,7 @@ The search for such payments did not cover every state-year. It did not cover De
 
 ## Errors found after the release
 
-For `law_text`, AI models compared each printed passage with the saved document, and with the page image where the text copy was damaged or words could be struck out. We traced how each doubtful entry had been decided before we called it an error. [`known_errors.csv`](known_errors.csv) lists the same entries by state, year and table. The entries below are wrong in v1.0.0 and are not yet changed. Four concern a column of `sped_formula_parameters_panel`. They are the formula classes of Alabama 2024 and New Jersey 2012 and the lowest weight and the number of weights of Oklahoma in 2023 to 2025. No rate and no `primary_weight_value` is among them. One base amount is open (Kentucky, fiscal 2001, below).
+For `law_text`, AI models compared each printed passage with the saved document, and with the page image where the text copy was damaged or words could be struck out. We traced how each doubtful entry had been decided before we called it an error. [`known_errors.csv`](known_errors.csv) lists the same entries by state, year and table. The entries below are wrong in v1.0.0 and are not yet changed. Three concern a column of `sped_formula_parameters_panel`. They are the formula class of Alabama 2024 and the lowest weight and the number of weights of Oklahoma in 2023 to 2025. No rate and no `primary_weight_value` is among them. One base amount is open (Kentucky, fiscal 2001, below).
 
 | State | Entry | Fiscal years | In the release | In the law |
 |---|---|---|---|---|
@@ -44,7 +44,6 @@ For `law_text`, AI models compared each printed passage with the saved document,
 | Delaware | `funded_channels` DE-C4, Program for Children with Disabilities | 2011 | listed, with `funded` = unclear | replaced by 77 Del. Laws ch. 363, approved July 12, 2010 |
 | Massachusetts | `funded_channels` MA-C17, count that drives the preschool enrollment | 2015-2019 | identified pupils | pupils enrolled in preschool programs. Fiscal 2020 and 2021 rest on the same reading and are not settled |
 | Michigan | `funded_channels` MI-C33, autism center | 2004 | funded | section repealed by 2003 PA 158, effective October 1, 2003 |
-| New Jersey | `formula_type`, and the programs NJ-C6 and NJ-C8 | 2012 | Census-based | the appropriations act sets each district's amount from its amount of the year before. Under our coding rules the class would be Stipulated |
 | New Mexico | `funded_channels` NM-C10 | 2008-2009 | funded | item vetoed |
 | New Mexico | `funded_channels` NM-C11 | 2014 | funded | item vetoed |
 | Ohio | `funded_channels` OH-O2, one-eighth payment for related services | 2000-2001 | funded as a separate payment | paid in fiscal 1999 only. Am. Sub. H.B. 282 of 1999 drops the payment from section 3317.024 and makes one-eighth part of a rule on what a district must spend |
@@ -55,7 +54,7 @@ For `law_text`, AI models compared each printed passage with the saved document,
 
 Some blanks can be filled from the page image. They are the general grade weights of the District of Columbia (DC-G1) for fiscal 2015 and 2016, its general add-on weights (DC-S1) for fiscal 2012, three general program weights of Georgia (GA-S1) for fiscal 2006 and two transportation percentages of Michigan (MI-S1) for fiscal 1995.
 
-For New Jersey in fiscal 2012 `census_pct` stores 14.69, the percentage of the 2008 formula. The amounts of that year were not computed with it.
+New Jersey in fiscal 2012 is open and its class stays Census-based. The budget act set the aid of most districts at the amount of 2011 plus part of the cut made that year. The former Abbott districts had to be funded under the 2007 school funding law, which pays on total enrollment (Office of Legislative Services, analysis of the fiscal 2013 budget of the Department of Education, pages 16 and 17). No coding rule covers a year in which one program pays districts in two ways. The rows of 2012 for the programs NJ-C6 and NJ-C8 cite the 2007 law and not the records of 2012. This page first listed the class and the two rows as errors and said that the class would be Stipulated. That was wrong because it left out the former Abbott districts. `census_pct` stores 14.69, the percentage of the 2007 law. The amounts of most districts were not computed with it that year.
 
 Three notes are inexact and their entries stand. The payer named for Connecticut CT-C11 in fiscal 2013 to 2015 changed on July 1, 2012. The attorney-fee clause named for Minnesota MN-C17 is absent from the editions of the statute after 1998. The North Dakota label "185125" in fiscal 2014 and 2015 should read 125.
 
