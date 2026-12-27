@@ -28,6 +28,43 @@ Arizona AZ-EXTRA FY2002-03 is stored as a main channel. The act makes it a grant
 
 The search for such payments did not cover every state-year. It did not cover Delaware, Idaho, Indiana, Kentucky, Louisiana, Nebraska, Ohio, Oklahoma and Rhode Island.
 
+## Errors found after the release
+
+For `law_text`, AI models compared each printed passage with the saved document, and with the page image where the text copy was damaged or words could be struck out. We traced how each doubtful entry had been decided before we called it an error. [`known_errors.csv`](known_errors.csv) lists the same entries by state, year and table. The entries below are wrong in v1.0.0 and are not yet changed. Four concern a column of `sped_formula_parameters_panel`. They are the formula classes of Alabama 2024 and New Jersey 2012 and the lowest weight and the number of weights of Oklahoma in 2023 to 2025. No rate and no `primary_weight_value` is among them. One base amount is open (Kentucky, fiscal 2001, below).
+
+| State | Entry | Fiscal years | In the release | In the law |
+|---|---|---|---|---|
+| Alabama | `schedule_entries` AL-S1, pupils per teacher unit in grades 9 to 12 | 2009 | 38 | 18 |
+| Alabama | `formula_type`, the class of the year | 2024 | Census-based, without the stipend for special-education teachers | Act 2023-379 pays the stipend. With it the class would be Hybrid, as in fiscal 2025 |
+| Arizona | `schedule_entries` AZ-INSTITUTION-RATES | 1996 | damaged digits | 9,924.71, 8,493.84, 8,832.27 and 12,788.94 |
+| Arizona | `schedule_entries` AZ-INSTITUTION-RATES | 1997 | damaged digits | 9,979.46, 9,374.76, 11,425.26 and 13,776.86 |
+| Arizona | `schedule_entries` AZ-INSTITUTION-RATES | 1998 | damaged digits | 13,222.99, 10,404.24, 11,341.36 and 14,718.45 |
+| Arizona | `schedule_entries` AZ-RESIDENTIAL-RATES | 1995 | damaged digits | 5,215.69, 6,929.24 and 7,199.67 |
+| Arizona | `schedule_entries` AZ-S1, kindergarten weight 1.352 | 2011 | in force | struck out in the act |
+| Delaware | `funded_channels` DE-C4, Program for Children with Disabilities | 2011 | listed, with `funded` = unclear | replaced by 77 Del. Laws ch. 363, approved July 12, 2010 |
+| Massachusetts | `funded_channels` MA-C17, count that drives the preschool enrollment | 2015-2019 | identified pupils | pupils enrolled in preschool programs. Fiscal 2020 and 2021 rest on the same reading and are not settled |
+| Michigan | `funded_channels` MI-C33, autism center | 2004 | funded | section repealed by 2003 PA 158, effective October 1, 2003 |
+| New Jersey | `formula_type`, and the programs NJ-C6 and NJ-C8 | 2012 | Census-based | the appropriations act sets each district's amount from its amount of the year before. Under our coding rules the class would be Stipulated |
+| New Mexico | `funded_channels` NM-C10 | 2008-2009 | funded | item vetoed |
+| New Mexico | `funded_channels` NM-C11 | 2014 | funded | item vetoed |
+| Ohio | `funded_channels` OH-O2, one-eighth payment for related services | 2000-2001 | funded as a separate payment | paid in fiscal 1999 only. Am. Sub. H.B. 282 of 1999 drops the payment from section 3317.024 and makes one-eighth part of a rule on what a district must spend |
+| Oklahoma | `min_weight_value` | 2023-2025 | 0 | 0.05. Under the department's guidance a pupil with developmental delay receives the weight of the suspected disability, so the 0.000 printed beside a count of 0 pupils is not a weight |
+| Oklahoma | `n_weight_categories` | 2023-2025 | 13 | 12, without the line for developmental delay |
+| Tennessee | `schedule_entries` TN-MATERIALS, label of the entry 11.25 | 2011 | Academic exit exam | Technical exit exam |
+| Tennessee | `schedule_entries` TN-S1, label of the entry 350 | 2011 | Elementary guidance | Secondary guidance |
+
+Some blanks can be filled from the page image. They are the general grade weights of the District of Columbia (DC-G1) for fiscal 2015 and 2016, its general add-on weights (DC-S1) for fiscal 2012, three general program weights of Georgia (GA-S1) for fiscal 2006 and two transportation percentages of Michigan (MI-S1) for fiscal 1995.
+
+For New Jersey in fiscal 2012 `census_pct` stores 14.69, the percentage of the 2008 formula. The amounts of that year were not computed with it.
+
+Three notes are inexact and their entries stand. The payer named for Connecticut CT-C11 in fiscal 2013 to 2015 changed on July 1, 2012. The attorney-fee clause named for Minnesota MN-C17 is absent from the editions of the statute after 1998. The North Dakota label "185125" in fiscal 2014 and 2015 should read 125.
+
+The count of Oklahoma's weights rests on two sources. `n_weight_categories` is 10 in fiscal 2011 and 2017, when it follows the ten special-education weights of the statute. It is 11 in the years before and after, when it follows the worksheet of the State Department of Education. The worksheet adds autism and traumatic brain injury at 2.4 and joins two of the statute's categories at 1.3. The printed weights are the same in both.
+
+Arkansas's `high_cost_threshold` and `high_cost_rate_pct` are blank with the class `NO_RECORD` in fiscal 2000 to 2004, although a document exists. The rule of those years (ADE 108) makes a case eligible when a student's cost reaches $30,000. It then pays 60 percent of the first $20,000, 40 percent of the cost up to $60,000 and 30 percent above that, to a limit of $30,000. The rule states no single threshold and share in the form the columns hold and we have not settled what they should store.
+
+Kentucky's `base_perpupil_amount` for fiscal 2001 is 3,046. A later legislative table built from the department's final calculations prints it. The 2000 budget act (Kentucky Acts 2000, chapter 549) prints 2,994 for that year. Rule US-R10 stores the enacted amount and not the amount paid, so the value probably has to change to 2,994. When we stored 3,046 the figure of the act had not been quoted.
+
 ## Policy values
 
 - South Dakota: the minimum weight value rises from 8,111.33 in FY2019 to 13,074.98 in FY2020 because Level 6 is flagged as not school-age from FY2020. Earlier years flag it as unclear.

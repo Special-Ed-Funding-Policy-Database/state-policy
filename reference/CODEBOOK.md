@@ -61,23 +61,29 @@ Rows: 5,802. One row is one quote record for one state, one fiscal year and one 
 ### treatment_statutory
 Rows: 116. One row is one state over a span of fiscal years, from fy_start to fy_end. The spans cover 978 distinct state-years.
 
+### law_text
+Rows: 6,723. One row is one passage of law or of an agency document in one state. The text is printed once, with the fiscal years the database uses it for. See `reference/LAW_TEXT.md`.
+
+### law_text_index
+Rows: 39,209. One row is one link between a database entry (a state, a fiscal year and a value, program, rule or schedule) and a passage of law_text. See `reference/LAW_TEXT.md`.
+
 ## Columns
 
 ### `state`
-- **Tables:** annual_applicability, bls_oes_sped_teachers_state_year, cell_verification, funded_channels, npefs_state_finance_panel, reforms_statutory, schedule_entries, sped_formula_parameters_panel, sped_formula_parameters_provenance, sped_master_clean, sped_master_gold, sped_master_panel, sped_policy_panels_long, sped_reforms_long, sped_state_finance_reconciled, statute_quotes_panel, treatment_statutory
+- **Tables:** annual_applicability, bls_oes_sped_teachers_state_year, cell_verification, funded_channels, npefs_state_finance_panel, reforms_statutory, schedule_entries, sped_formula_parameters_panel, sped_formula_parameters_provenance, sped_master_clean, sped_master_gold, sped_master_panel, sped_policy_panels_long, sped_reforms_long, sped_state_finance_reconciled, statute_quotes_panel, treatment_statutory, law_text, law_text_index
 - **Type:** text
 - **Meaning:** Full name of the state or jurisdiction, for example "Alabama" or "District of Columbia". There are 51 jurisdictions.
 - **Blank:** Never blank.
 
 ### `fiscal_year`
-- **Tables:** annual_applicability, cell_verification, sped_district_with_policy, sped_formula_parameters_panel, sped_formula_parameters_provenance, statute_quotes_panel
+- **Tables:** annual_applicability, cell_verification, sped_district_with_policy, sped_formula_parameters_panel, sped_formula_parameters_provenance, statute_quotes_panel, law_text_index
 - **Type:** number
 - **Meaning:** Fiscal year. Fiscal year N is the school year from N-1 to N. It is the end year of the school year.
 - **Unit:** year
 - **Blank:** Never blank.
 
 ### `column`
-- **Tables:** annual_applicability, cell_verification
+- **Tables:** annual_applicability, cell_verification, law_text_index
 - **Type:** text
 - **Meaning:** The name of the policy value column the row is about, for the state and fiscal year in the same row. The names are column names of sped_formula_parameters_panel, such as base_perpupil_amount or census_pct.
 - **Blank:** Never blank.
@@ -90,14 +96,14 @@ Rows: 116. One row is one state over a span of fiscal years, from fy_start to fy
 - **Blank:** Applicability is unknown. `blank_reason` gives the reason. It is `class_not_printed`, or `applicability_not_established` in three New York cells.
 
 ### `source_ids`
-- **Tables:** annual_applicability, cell_verification, statute_quotes_panel
+- **Tables:** annual_applicability, cell_verification, statute_quotes_panel, law_text
 - **Type:** text
 - **Meaning:** The documents that support this row, as source_id values from sources/SOURCES.csv, separated by semicolons.
 - **Note:** Each source_id is a 16-character code. Every source_id in these tables appears in sources/SOURCES.csv, which holds 2,538 source registry entries (2,415 distinct files).
 - **Blank:** Never blank in annual_applicability. In cell_verification, 750 cells cite no document. In statute_quotes_panel, the value is blank exactly in the 62 rows with quote_type not_located.
 
 ### `source_locations`
-- **Tables:** annual_applicability, cell_verification, statute_quotes_panel
+- **Tables:** annual_applicability, cell_verification, statute_quotes_panel, law_text
 - **Type:** text
 - **Meaning:** Where in each document the support is, in the same order as source_ids and separated by semicolons. A location is a line or a line range of a saved text copy of the document (for example 40 or 29-34), or a worksheet and cell of a workbook (for example Detailed SFPR!D2). A few locations list several line ranges separated by commas (for example 13-24,124-171,224-234). Five positions give a printed page instead. They hold one of two strings, " page 2, row School Year 06" (New Hampshire, fiscal year 2007, in all three tables) and " printed page 220 (image 237), sections 16 and 23" (South Dakota, fiscal year 1996, in annual_applicability and cell_verification). Both begin with a space in the data.
 - **Note:** The lists have matching positions. An empty position means no location is available for that source.
@@ -183,7 +189,7 @@ Rows: 116. One row is one state over a span of fiscal years, from fy_start to fy
 - **Allowed values:** `N`
 
 ### `status`
-- **Tables:** cell_verification
+- **Tables:** cell_verification, law_text_index
 - **Type:** text
 - **Meaning:** The verification status of one policy value cell: the state, fiscal year and column in the same row.
   - audit_verified: the cell is filled, its evidence class is VERIFIED_PRIMARY or DERIVED, and its value was not changed when the cell was checked against the column definitions of this release.
@@ -197,13 +203,13 @@ Rows: 116. One row is one state over a span of fiscal years, from fy_start to fy
 - **Allowed values:** `audit_verified`, `blank_by_rule`, `blank_gap_listed`, `convention_applied`, `corrected_by_rule`
 
 ### `note`
-- **Tables:** cell_verification, funded_channels
+- **Tables:** cell_verification, funded_channels, law_text_index
 - **Type:** text
 - **Meaning:** A known limit of the row. In funded_channels it is filled for Arizona AZ-EXTRA in fiscal years 2002 and 2003. In cell_verification it is filled for Alabama formula_type in fiscal year 2024, and for Alaska base_perpupil_amount in fiscal years 1995-1998, where it holds `instructional_unit_value`.
 - **Blank:** No note is recorded. A blank does not show that the row has no limit. `reference/KNOWN_LIMITS.md` lists the known limits.
 
 ### `evidence_class`
-- **Tables:** cell_verification
+- **Tables:** cell_verification, law_text_index
 - **Type:** text
 - **Meaning:** The evidence class of one policy value cell.
   - VERIFIED_PRIMARY: the value is printed in a saved record that ties it directly to the fiscal year. The record names the year, is a later official table keyed to the year, or is an effective-date clause for the first year it governs.
@@ -463,7 +469,7 @@ Rows: 116. One row is one state over a span of fiscal years, from fy_start to fy
 - **Blank:** Blank in 4 rows, all entries of District of Columbia schedule DC-G1 for fiscal year 2016 with sped_trigger no. No label is recorded for these entries.
 
 ### `value`
-- **Tables:** schedule_entries
+- **Tables:** schedule_entries, law_text_index
 - **Type:** text
 - **Meaning:** The schedule entry's value, exactly as printed in the record (stored as text). Its unit is given in `unit`.
 - **Blank:** The entry does not count toward the pupil schedule. Or the entry was in force, but no record found prints that year's amount.
@@ -1228,6 +1234,7 @@ Rows: 116. One row is one state over a span of fiscal years, from fy_start to fy
 - **Unit:** entries
 - **Note:** Iowa FY1995-97 store three categories by convention. The schedule has no entries before FY1998.
 - **Blank:** The state has no pupil schedule that year. The column is never 0. A staffing, reimbursement, census or fixed-appropriation channel with no pupil schedule has a blank count.
+- **Note:** One dollar amount paid for each identified pupil counts as a schedule with one entry.
 
 ### `base_perpupil_amount`
 - **Tables:** sped_formula_parameters_panel, sped_master_clean, sped_master_gold, sped_master_panel
@@ -2186,3 +2193,128 @@ Rows: 116. One row is one state over a span of fiscal years, from fy_start to fy
 - **Meaning:** Fiscal years inside the row's declared interval for which annual evidence is missing (for example, "2019-2021"). A semicolon separates the items of a list (for example, "2012-2014;2016;2019"). Listing these years does not establish any fact about them by continuity.
 - **Blank:** Blank when no year inside the interval is listed as unverified. 113 of 116 rows are blank.
 - **Allowed values:** `2007-2015`, `2012-2014;2016;2019`, `2019-2021`
+
+### `text_id`
+- **Tables:** law_text, law_text_index
+- **Type:** text
+- **Meaning:** Identifier of the passage: state postal code and a number. The passage in `law_text`.
+
+### `fiscal_years`
+- **Tables:** law_text
+- **Type:** text
+- **Meaning:** Fiscal years the database uses the passage for.
+
+### `first_fiscal_year`
+- **Tables:** law_text
+- **Type:** number
+- **Meaning:** First year, last year and number of years in `fiscal_years`. The years between the first and the last are not always all covered.
+
+### `last_fiscal_year`
+- **Tables:** law_text
+- **Type:** number
+- **Meaning:** First year, last year and number of years in `fiscal_years`. The years between the first and the last are not always all covered.
+
+### `n_fiscal_years`
+- **Tables:** law_text
+- **Type:** number
+- **Meaning:** First year, last year and number of years in `fiscal_years`. The years between the first and the last are not always all covered.
+
+### `legal_reference`
+- **Tables:** law_text
+- **Type:** text
+- **Meaning:** The law or document and the section, table or page that contains the passage. When several documents print it, each reference is followed by its fiscal years in brackets and references are separated by a vertical bar.
+
+### `document_type`
+- **Tables:** law_text
+- **Type:** text
+- **Meaning:** statute, session law, budget act, bill, regulation, agency document, legislative report, court decision or other. A passage printed in documents of two or three kinds names them all, separated by semicolons.
+
+### `text`
+- **Tables:** law_text
+- **Type:** text
+- **Meaning:** The passage. [...] marks a break in the copied lines. In most cases words are left out there. In some only a page heading or a line number stood between the lines. A vertical bar separates lines, or pieces that stand apart in the document. A section of law can go on after the passage ends. Spelling errors in old documents come from the scanned copies.
+
+### `table_title`
+- **Tables:** law_text
+- **Type:** text
+- **Meaning:** For text copied from a printed table: the title of the table, and what each number is. `no heading printed` marks a number that has no heading in the document.
+
+### `table_headings`
+- **Tables:** law_text
+- **Type:** text
+- **Meaning:** For text copied from a printed table: the title of the table, and what each number is. `no heading printed` marks a number that has no heading in the document.
+
+### `text_type`
+- **Tables:** law_text
+- **Type:** text
+- **Meaning:** `copied word for word`; `copied in order from a table or a page with columns`, where other words of the page stand between the copied ones; `lines of a printed schedule`; `read from a spreadsheet or an image` or `read from a spreadsheet`; or `as recorded in the database`, where we hold no copy of the document. Words after a comma say what was repaired: `words left out marked [...]`, `digits read from the page image`, `letters damaged in the scan restored from the page image`, `decimal points lost in the scan restored`, `letters damaged in the scan restored`, `damaged characters of the text copy restored`, `order of the printed columns restored`, `words added from the document`, `formula set on one line from the page image` or `spaces inside numbers closed`. `OH-0178` carries a longer note.
+
+### `items`
+- **Tables:** law_text
+- **Type:** text
+- **Meaning:** Columns of `sped_formula_parameters_panel` and rules of `statute_quotes_panel` for which the database quotes the passage, with the years.
+
+### `values`
+- **Tables:** law_text
+- **Type:** text
+- **Meaning:** The values the database records for those columns, with the years. A value can be computed from the passage or follow a coding rule and is not always printed in it.
+
+### `funding_programs`
+- **Tables:** law_text
+- **Type:** text
+- **Meaning:** Programs in `funded_channels` that the passage describes, with the `channel_id` and the years.
+
+### `payment_schedules`
+- **Tables:** law_text
+- **Type:** text
+- **Meaning:** Schedules in `schedule_entries` that the passage prints, with the years.
+
+### `years_established_by`
+- **Tables:** law_text
+- **Type:** text
+- **Meaning:** How the document is tied to the year, for passages from `funded_channels` and `schedule_entries`. See below.
+
+### `about_special_education`
+- **Tables:** law_text
+- **Type:** text
+- **Meaning:** `no` for a general school funding rule that the database uses, such as the base amount per pupil.
+
+### `check`
+- **Tables:** law_text
+- **Type:** text
+- **Meaning:** `confirmed`, or a limit on the row with the fiscal years it concerns. See below.
+
+### `links`
+- **Tables:** law_text
+- **Type:** text
+- **Meaning:** Web addresses of those documents, separated by spaces. Blank when we have no public address for the document.
+
+### `other_source_ids`
+- **Tables:** law_text
+- **Type:** text
+- **Meaning:** Documents the database also cites for these years in which the passage itself was not found.
+
+### `link_id`
+- **Tables:** law_text_index
+- **Type:** text
+- **Meaning:** Identifier of the row.
+
+### `item`
+- **Tables:** law_text_index
+- **Type:** text
+- **Meaning:** `funding program:`, `payment schedule:` or `rule:` and its name. Blank for columns of the panel.
+
+### `table`
+- **Tables:** law_text_index
+- **Type:** text
+- **Meaning:** The table that holds the entry, and its key there: `quote_row_id`, `channel_id` or `schedule_id`. `table_key` is blank when `table` is `cell_verification`, because `state`, `fiscal_year` and `column` find the row there. Both are blank for a state-year without any text.
+
+### `table_key`
+- **Tables:** law_text_index
+- **Type:** text
+- **Meaning:** The table that holds the entry, and its key there: `quote_row_id`, `channel_id` or `schedule_id`. `table_key` is blank when `table` is `cell_verification`, because `state`, `fiscal_year` and `column` find the row there. Both are blank for a state-year without any text.
+
+### `link`
+- **Tables:** law_text_index
+- **Type:** text
+- **Meaning:** `quoted`: the database quotes the passage for this entry. `cited lines`: the database quotes no passage for this value, and the passage stands at the lines that `cell_verification` cites for it, or within three lines of them. `same program`: as `cited lines`, but the passage stands at other lines of the documents. It describes a funding program or schedule from which the database builds the value. `found later`: the passage the database quotes covers another year or only part of the rule, and this passage was found when we traced the entry. `read with`: a passage that a reader needs beside the first one, such as the list of disabilities in each funding category or the sentence that creates the grant.

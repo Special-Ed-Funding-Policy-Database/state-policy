@@ -1,0 +1,22 @@
+state,first_fiscal_year,last_fiscal_year,table,table_key,column,entry,in_the_release,in_the_law
+Alabama,2009,2009,schedule_entries,AL-S1,,"AL-S1, pupils per teacher unit in grades 9 to 12",38,18
+Alabama,2024,2024,sped_formula_parameters_panel,,formula_type,formula_type,"Census-based, without the stipend for special-education teachers","Act 2023-379 pays the stipend. With it the class would be Hybrid, as in fiscal 2025"
+Arizona,1995,1995,schedule_entries,AZ-RESIDENTIAL-RATES,,AZ-RESIDENTIAL-RATES,damaged digits,"5,215.69, 6,929.24 and 7,199.67"
+Arizona,1996,1996,schedule_entries,AZ-INSTITUTION-RATES,,AZ-INSTITUTION-RATES,damaged digits,"9,924.71, 8,493.84, 8,832.27 and 12,788.94"
+Arizona,1997,1997,schedule_entries,AZ-INSTITUTION-RATES,,AZ-INSTITUTION-RATES,damaged digits,"9,979.46, 9,374.76, 11,425.26 and 13,776.86"
+Arizona,1998,1998,schedule_entries,AZ-INSTITUTION-RATES,,AZ-INSTITUTION-RATES,damaged digits,"13,222.99, 10,404.24, 11,341.36 and 14,718.45"
+Arizona,2011,2011,schedule_entries,AZ-S1,,"AZ-S1, kindergarten weight 1.352",in force,struck out in the act
+Delaware,2011,2011,funded_channels,DE-C4,,"DE-C4, Program for Children with Disabilities","listed, with funded = unclear","replaced by 77 Del. Laws ch. 363, approved July 12, 2010"
+Kentucky,2001,2001,sped_formula_parameters_panel,,base_perpupil_amount,guaranteed base per pupil,3046,"open. The 2000 budget act prints 2,994. A later legislative table, built from final calculations, prints 3,046. Rule US-R10 stores the enacted amount"
+Massachusetts,2015,2019,funded_channels,MA-C17,,"MA-C17, count that drives the preschool enrollment",identified pupils,pupils enrolled in preschool programs. Fiscal 2020 and 2021 rest on the same reading and are not settled
+Michigan,2004,2004,funded_channels,MI-C33,,"MI-C33, autism center",funded,"section repealed by 2003 PA 158, effective October 1, 2003"
+New Jersey,2012,2012,sped_formula_parameters_panel,,formula_type,formula_type,Census-based,the appropriations act sets each district's amount from its amount of the year before. Under our coding rules the class would be Stipulated
+New Jersey,2012,2012,funded_channels,NJ-C6,,"NJ-C6, special education categorical aid",formula on total enrollment,the appropriations act sets each district's amount from its amount of the year before
+New Jersey,2012,2012,funded_channels,NJ-C8,,"NJ-C8, transportation aid",dollar schedule on identified pupils,the appropriations act sets each district's amount from its amount of the year before
+New Mexico,2008,2009,funded_channels,NM-C10,,"NM-C10, special education services",funded,item vetoed
+New Mexico,2014,2014,funded_channels,NM-C11,,"NM-C11, supplemental maintenance of effort distribution",funded,item vetoed
+Ohio,2000,2001,funded_channels,OH-O2,,"OH-O2, one-eighth payment for related services",funded as a separate payment,paid in fiscal 1999 only. Am. Sub. H.B. 282 of 1999 drops the payment and makes one-eighth part of a rule on what a district must spend
+Oklahoma,2023,2025,sped_formula_parameters_panel,,min_weight_value,lowest special-education weight,0,"0.05. The department's guidance says a pupil with developmental delay receives the weight of the suspected disability, so the 0.000 printed beside a count of 0 pupils is not a weight"
+Oklahoma,2023,2025,sped_formula_parameters_panel,,n_weight_categories,number of special-education weights,13,"12, without the line for developmental delay"
+Tennessee,2011,2011,schedule_entries,TN-MATERIALS,,"TN-MATERIALS, label of the entry 11.25",Academic exit exam,Technical exit exam
+Tennessee,2011,2011,schedule_entries,TN-S1,,"TN-S1, label of the entry 350",Elementary guidance,Secondary guidance

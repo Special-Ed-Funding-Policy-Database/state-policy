@@ -1,0 +1,30 @@
+round,dates,what_was_done,numbers_filled,numbers_changed,numbers_taken_out,words_changed,numbers_already_as_in_release,percent_of_release,other_numbers_stored
+R01,2026-03-07,First version. It combined published surveys with values that AI models had reported.,0,0,0,0,1549,26.8,4401
+R02,2026-03-07 to 2026-05-02,Cleaning before the first formal version. Values without support were taken out.,296,187,816,18,1654,28.6,3776
+R03,2026-05-02 to 2026-05-03,First formal versions. A column for the unit of the weights was added.,85,3,3,1581,1701,29.4,3811
+R04,2026-05-12 to 2026-05-13,Models of a second company audited the first versions. The fiscal 2025 values were checked against laws and agency documents.,19,69,82,27,1732,29.9,3717
+R05,2026-05-13 to 2026-05-23,Corrections from the second and third audit by the second company's models.,4,10,1,2,1739,30.1,3713
+R06,2026-05-23,The weights and counts of New Mexico were corrected from our own checks.,0,37,0,0,1720,29.7,3732
+R07,2026-06-08,318 base amounts in 13 states were taken out because they could not be dollars per pupil.,0,0,318,0,1720,29.7,3414
+R08,2026-06-08 to 2026-07-08,"A full audit found the same kind of error, weights and percentages in dollar columns, in other columns.",0,10,97,0,1729,29.9,3308
+R09,2026-07-16,High-cost thresholds and weights for severe disabilities had been stored as the weight of an ordinary case in 7 states. They were moved or replaced from the statutes.,104,171,81,61,1870,32.3,3190
+R10,2026-08-24,Arizona and Pennsylvania weights were corrected from our own checks.,6,36,0,25,1907,33.0,3159
+R11,2026-08-25 to 2026-08-26,The base amounts of Arizona and the enrollment caps of North Carolina were written year by year from the law.,10,34,3,0,1948,33.7,3125
+R12,2026-08-26,The formula history of New Mexico was corrected.,0,36,4,6,1983,34.3,3086
+R13,2026-08-26 to 2026-08-27,The formula history of New Jersey was corrected year by year.,12,12,15,8,1998,34.5,3068
+R14,2026-09-19,Corrections from an audit of single entries against the documents. The cap column was limited to true caps on the pupils a state funds.,37,112,167,40,2068,35.7,2868
+R15,2026-09-19,Corrections of records in the same audit.,21,72,47,9,2114,36.5,2796
+R16,2026-09-22,"Corrections in Missouri, Minnesota and Oklahoma.",12,13,27,43,2139,37.0,2756
+R17,2026-09-22,Corrections in New York and Oklahoma.,32,33,25,21,2188,37.8,2714
+R18,2026-09-23 to 2026-09-26,Corrections from tracing the evidence of values to its document.,1,11,25,4,2195,37.9,2683
+R19,2026-09-28 to 2026-09-30,Labels of the formula class and of the weight unit were set again from the law by two separate readers. No number changed.,0,0,0,1279,2195,37.9,2683
+R20,2026-10-06 to 2026-10-08,"One written definition for each column. Values without a document were taken out until a document was read, and the values we could settle were set.",308,1189,1105,2037,3284,56.8,797
+R21,2026-10-09,Every state was read again under the written definitions. Values that had been taken out returned when a document supported them.,1517,406,385,2004,5170,89.4,43
+R22,2026-10-09 to 2026-10-10,"Blank entries were filled from documents found in a new search, and an audit by the second company's models was applied.",32,0,0,0,5202,89.9,43
+R23,2026-10-11,"State by state, blank entries that needed a ruling were settled.",244,0,2,128,5444,94.1,43
+R24,2026-10-11,"State by state, a second search for documents was applied.",135,2,5,65,5569,96.2,48
+R25,2026-10-11,"State by state, the last search and corrections were applied.",170,16,5,121,5755,99.5,27
+R26,2026-10-19,"Five entries in Kansas, Connecticut and Ohio were changed after our own reading.",2,0,1,2,5757,99.5,26
+R27,2026-11-04,21 base amounts in Tennessee and Ohio were taken out because the law sets the amount by district.,0,0,21,0,5757,99.5,5
+R28,2026-11-30,41 entries were settled in the last reading before publication.,28,1,0,12,5786,100.0,4
+R29,2026-12-01,4 entries were taken out. The result was published as v1.0.0.,0,0,4,0,5786,100.0,0
