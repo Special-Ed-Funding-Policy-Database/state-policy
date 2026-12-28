@@ -187,9 +187,8 @@ In these years a value was replaced and a later round stored it again.
 
 - No dollar value of a unit is computed for any year.
 - The entry count and the divisors of 1995 to 1997 and 1999 to 2002 are continued from the 1997-98 table and later acts.
-- The 2011 program list still shows one program for children with disabilities with unclear funding. A 2010 law had replaced it.
 - No single statewide base amount exists and the base column is blank by rule.
 
 ## Errors and open questions listed after the release
 
-- `funded_channels`, DE-C4, Program for Children with Disabilities, fiscal 2011. In the release: listed, with funded = unclear. In the law: replaced by 77 Del. Laws ch. 363, approved July 12, 2010.
+Open. The July 2010 act replaced the section. The October 2010 code copy still prints it. The seven models disagreed. The earlier row carried the program from the older code. Its funding flag stays unclear for fiscal 2011.

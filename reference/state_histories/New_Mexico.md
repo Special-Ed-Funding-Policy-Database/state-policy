@@ -110,13 +110,12 @@ In these years a value was replaced and a later round stored it again.
 
 ## Still open
 
-- Known error. A special education services program is shown as funded in 2008 and 2009 although the item was vetoed.
-- Known error. A supplemental maintenance of effort distribution is shown as funded in 2014 although the item was vetoed.
 - Release 1.2.10 also lists two program rows, for 2018 and 2025, flagged unclear or not funded although a saved line prints an amount.
 - Whether ancillary staff units belong in the count of entries was once disputed between two readings.
 - The 1995 to 1997 readings rest on a compilation of the older statute and on a convention for the year.
 
 ## Errors and open questions listed after the release
 
-- `funded_channels`, NM-C10, special education services, fiscal 2008-2009. In the release: funded. In the law: item vetoed.
-- `funded_channels`, NM-C11, supplemental maintenance of effort distribution, fiscal 2014. In the release: funded. In the law: item vetoed.
+Open. The page shows the item struck out. Some of the seven models could not decide whether the item was funded in both years. The earlier fiscal 2008 and 2009 rows relied on a two-year spending window. The funding flag stays yes.
+
+Open. The fiscal 2014 row cited the later payment order. The governor vetoed the 2014 order to pay without conditions. The 2013 act still authorized $10 million for fiscal 2014 if the department certified the need and obtained Board of Finance approval. We do not know whether the money was paid. The funding flag stays yes.

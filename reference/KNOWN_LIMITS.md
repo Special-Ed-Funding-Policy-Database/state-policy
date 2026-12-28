@@ -4,23 +4,22 @@
 
 The channel table records the state payments for special education that the project found and tied to a fiscal year in a saved record. It is not a complete census of small state appropriations: named schools for deaf or blind pupils, preschool and early-intervention programs, capital projects, training grants and similar items are stored for some states and years and not for others, and their absence from a year does not show that the state paid nothing. `formula_type`, `allocation_mechanism` and the other label columns are computed from the channels the table holds.
 
-Of the rows of `funded_channels`, 324 are marked unclear and 57 are marked no in `funded`. In 58 of 1,581 state-years no named funded main channel is stored. In 48 of these 58 state-years `formula_type` is filled. In 14 of them no main channel is stored. They are New Hampshire 2005 and Rhode Island 2013-2025, all stored as `High-cost reimbursement`. In 16 the main channel is marked no in `funded`. They are Connecticut 2003-2005, stored as `High-cost reimbursement`, and Rhode Island 1999-2006 and 2008-2012, stored as `No separate SPED allocation`. In 18 the main channel is marked unclear. They are Connecticut 2008-2025, stored as `High-cost reimbursement`. In the other 10 state-years `formula_type` is blank.
+Of the rows of `funded_channels`, 324 are marked unclear and 58 are marked no in `funded`. In 58 of 1,581 state-years no named funded main channel is stored. In 48 of these 58 state-years `formula_type` is filled. In 14 of them no main channel is stored. They are New Hampshire 2005 and Rhode Island 2013-2025, all stored as `High-cost reimbursement`. In 16 the main channel is marked no in `funded`. They are Connecticut 2003-2005, stored as `High-cost reimbursement`, and Rhode Island 1999-2006 and 2008-2012, stored as `No separate SPED allocation`. In 18 the main channel is marked unclear. They are Connecticut 2008-2025, stored as `High-cost reimbursement`. In the other 10 state-years `formula_type` is blank.
 
 ## Payments printed in saved records and not stored
 
 These payments are printed in saved records and not stored, or stored for fewer years than the records print. None is a main formula except where stated.
 
 1. Alabama: Institute for Deaf and Blind children and youth programs FY1996-98 and FY2003, preschool special education FY2009-15 and FY2017, Southwest School of Deaf and Blind FY2005-23 and FY2025, special-education professional development FY2019-23 and FY2025.
-2. Alabama FY2024, main: the special-education teacher stipend ($4,641,710, $1,000 for each state-funded special-education teacher, Act 2023-379). `formula_type` for FY2024 is stored as Census-based without it. FY2025 stores the stipend and is Hybrid.
-3. California state special schools FY2014-20. Connecticut American School for the Deaf FY2005, FY2018-20 and FY2025, and aid for blind children FY2018-20.
-4. Florida School for the Deaf and the Blind FY2001-25. It is stored for FY1997 only. The acts of FY1996 and FY1998-2000 also print it.
-5. Georgia: three state schools FY1995-2004, special education at state institutions FY2001-05, residential treatment facilities FY2014.
-6. Hawaii capital items for special-education classrooms and barriers FY1996, FY2000-01, FY2006-07 and FY2012-13.
-7. Illinois Early Intervention FY1997. Massachusetts collaborative transportation grants FY2006. Michigan MiBLSI FY2020. Maryland non-public placements FY1995-96.
-8. New Jersey FY2003-08: nonpublic handicapped transportation aid and the Katzenbach School. Distance learning grants FY2003.
-9. New York FY1995-97: declassification support services aid, save-harmless aid, the summer component of twelve-month programs and aid for agency placements (stored from FY1998). In 3 cells of `annual_applicability` the reason is `applicability_not_established` for this cause.
-10. North Dakota family transportation FY2015-17 and FY2021. South Carolina BabyNet autism therapy FY2015 and FY2024-25. Texas dyslexia coordinators FY2019-20 and the dyslexia allotment of FY2020. Virginia jails FY2001-02.
-11. Washington School for the Blind FY1996-2002 and FY2004-17 and School for the Deaf FY1996-2017. Wisconsin open-enrollment transfer FY2017.
+2. California state special schools FY2014-20. Connecticut American School for the Deaf FY2005, FY2018-20 and FY2025, and aid for blind children FY2018-20.
+3. Florida School for the Deaf and the Blind FY2001-25. It is stored for FY1997 only. The acts of FY1996 and FY1998-2000 also print it.
+4. Georgia: three state schools FY1995-2004, special education at state institutions FY2001-05, residential treatment facilities FY2014.
+5. Hawaii capital items for special-education classrooms and barriers FY1996, FY2000-01, FY2006-07 and FY2012-13.
+6. Illinois Early Intervention FY1997. Massachusetts collaborative transportation grants FY2006. Michigan MiBLSI FY2020. Maryland non-public placements FY1995-96.
+7. New Jersey FY2003-08: nonpublic handicapped transportation aid and the Katzenbach School. Distance learning grants FY2003.
+8. New York FY1995-97: declassification support services aid, save-harmless aid, the summer component of twelve-month programs and aid for agency placements (stored from FY1998). In 3 cells of `annual_applicability` the reason is `applicability_not_established` for this cause.
+9. North Dakota family transportation FY2015-17 and FY2021. South Carolina BabyNet autism therapy FY2015 and FY2024-25. Texas dyslexia coordinators FY2019-20 and the dyslexia allotment of FY2020. Virginia jails FY2001-02.
+10. Washington School for the Blind FY1996-2002 and FY2004-17 and School for the Deaf FY1996-2017. Wisconsin open-enrollment transfer FY2017.
 
 Stored rows whose `funded` flag is unclear or no although a saved line prints an amount: Utah UT-C10 and UT-C11 FY2019 (the line is in a budget table marked DRAFT), MD-RETURNEES FY1995, NM-C13 FY2018, NM-C18 FY2025, VT-UNUSUAL FY2025, WV-C6 FY2025, WV-C7 FY2022-23, OR-P FY2004-17, WA-OMBUD FY2015, CO-PRESCHOOL FY2025.
 
@@ -30,40 +29,41 @@ The search for such payments did not cover every state-year. It did not cover De
 
 ## Errors found after the release
 
-For `law_text`, AI models compared each printed passage with the saved document, and with the page image where the text copy was damaged or words could be struck out. We traced how each doubtful entry had been decided before we called it an error. [`known_errors.csv`](known_errors.csv) lists the same entries by state, year and table. The entries below are wrong in v1.0.0 and are not yet changed. Four concern a column of `sped_formula_parameters_panel`. They are the formula classes of Alabama 2024 and New Jersey 2012 and the lowest weight and the number of weights of Oklahoma in 2023 to 2025. No rate and no `primary_weight_value` is among them. One base amount is open (Kentucky, fiscal 2001, below).
+For `law_text`, AI models compared each printed passage with the saved document, and with the page image where the text copy was damaged or words could be struck out. We traced how each doubtful entry had been decided before we called it an error.
 
-| State | Entry | Fiscal years | In the release | In the law |
-|---|---|---|---|---|
-| Alabama | `schedule_entries` AL-S1, pupils per teacher unit in grades 9 to 12 | 2009 | 38 | 18 |
-| Alabama | `formula_type`, the class of the year | 2024 | Census-based, without the stipend for special-education teachers | Act 2023-379 pays the stipend. With it the class would be Hybrid, as in fiscal 2025 |
-| Arizona | `schedule_entries` AZ-INSTITUTION-RATES | 1996 | damaged digits | 9,924.71, 8,493.84, 8,832.27 and 12,788.94 |
-| Arizona | `schedule_entries` AZ-INSTITUTION-RATES | 1997 | damaged digits | 9,979.46, 9,374.76, 11,425.26 and 13,776.86 |
-| Arizona | `schedule_entries` AZ-INSTITUTION-RATES | 1998 | damaged digits | 13,222.99, 10,404.24, 11,341.36 and 14,718.45 |
-| Arizona | `schedule_entries` AZ-RESIDENTIAL-RATES | 1995 | damaged digits | 5,215.69, 6,929.24 and 7,199.67 |
-| Arizona | `schedule_entries` AZ-S1, kindergarten weight 1.352 | 2011 | in force | struck out in the act |
-| Delaware | `funded_channels` DE-C4, Program for Children with Disabilities | 2011 | listed, with `funded` = unclear | replaced by 77 Del. Laws ch. 363, approved July 12, 2010 |
-| Massachusetts | `funded_channels` MA-C17, count that drives the preschool enrollment | 2015-2019 | identified pupils | pupils enrolled in preschool programs. Fiscal 2020 and 2021 rest on the same reading and are not settled |
-| Michigan | `funded_channels` MI-C33, autism center | 2004 | funded | section repealed by 2003 PA 158, effective October 1, 2003 |
-| New Jersey | `formula_type`, and the programs NJ-C6 and NJ-C8 | 2012 | Census-based | the appropriations act sets each district's amount from its amount of the year before. Under our coding rules the class would be Stipulated |
-| New Mexico | `funded_channels` NM-C10 | 2008-2009 | funded | item vetoed |
-| New Mexico | `funded_channels` NM-C11 | 2014 | funded | item vetoed |
-| Ohio | `funded_channels` OH-O2, one-eighth payment for related services | 2000-2001 | funded as a separate payment | paid in fiscal 1999 only. Am. Sub. H.B. 282 of 1999 drops the payment from section 3317.024 and makes one-eighth part of a rule on what a district must spend |
-| Oklahoma | `min_weight_value` | 2023-2025 | 0 | 0.05. Under the department's guidance a pupil with developmental delay receives the weight of the suspected disability, so the 0.000 printed beside a count of 0 pupils is not a weight |
-| Oklahoma | `n_weight_categories` | 2023-2025 | 13 | 12, without the line for developmental delay |
-| Tennessee | `schedule_entries` TN-MATERIALS, label of the entry 11.25 | 2011 | Academic exit exam | Technical exit exam |
-| Tennessee | `schedule_entries` TN-S1, label of the entry 350 | 2011 | Elementary guidance | Secondary guidance |
+### Corrected since v1.0.0
+
+- Alabama. In `schedule_entries` AL-S1, Act 2008-552 prints 18 for the fiscal 2009 grades 9 to 12 divisor. Act 2023-379 pays the fiscal 2024 teacher stipend in `funded_channels` AL-C11. The added channel makes `formula_type` Hybrid in `sped_formula_parameters_panel` for fiscal 2024. For the teacher stipend, `schedule_entries` records only the fiscal 2025 rate of $1,200. The fiscal 2024 rate of $1,000 appears in `funded_channels`.
+- Arizona. Page images give three corrected fiscal 1995 residential rates in `schedule_entries` AZ-RESIDENTIAL-RATES and nine corrected institution rates for fiscal 1996 to 1998 in `schedule_entries` AZ-INSTITUTION-RATES. The fiscal 2011 `schedule_entries` AZ-S1 schedule omits a kindergarten weight that the act strikes out.
+- Massachusetts. In `funded_channels` MA-C17, the preschool driver is total enrollment for fiscal 2015 to 2019 and fiscal 2021.
+- Ohio. In `funded_channels` OH-O2, the separate related-services payment applies in fiscal 1999. House Bill 282 combined the payments and made one-eighth part of a spending floor in fiscal 2000 and 2001.
+- Oklahoma. In `sped_formula_parameters_panel`, the speech weight of 0.05 is `min_weight_value` in fiscal 2023 to 2025. The report prints zero pupils on the developmental delay line. Those pupils get the weight of the suspected disability. The count of 13 follows the rule to count each printed entry.
+- Tennessee. In `schedule_entries` TN-MATERIALS and TN-S1, the two fiscal 2011 labels now read Technical exit exam and SECONDARY GUIDANCE.
+
+[See the cell and row changes.](../changes/v1.1.0.csv)
+
+### Open entries
+
+- Delaware fiscal 2011. The July 2010 act replaced the section. The October 2010 code copy still prints it. The funding flag for DE-C4 stays unclear.
+- Kentucky fiscal 2001. The enacted budget and the later legislative table give different base amounts. The stored value stays 3,046.
+- Massachusetts fiscal 2020 and 2022 to 2025. The preschool driver stays open. The seven models disagreed about fiscal 2020. For fiscal 2022 to 2025 the evidence points to total enrollment. The vote for these years does not count, because two of the models missed a check question with a known answer. The differences from fiscal 2021 do not show a change of law.
+- Michigan fiscal 2004 (MI-C33). The act of 2003 repeals the section effective October 1, 2003, the first day of fiscal 2004. Six of the seven models read the program as not funded and one could not decide. We change a value only when all seven agree, so the flag stays.
+- New Mexico fiscal 2008 and 2009. The page shows the NM-C10 item struck out. The funding flag stays open.
+- New Mexico fiscal 2014. The governor vetoed the 2014 order to pay without conditions. The 2013 act still authorized $10 million for fiscal 2014 if the department certified the need and obtained Board of Finance approval. We do not know whether the money was paid.
+
+[See the open entries by table and year.](known_errors.csv)
 
 Some blanks can be filled from the page image. They are the general grade weights of the District of Columbia (DC-G1) for fiscal 2015 and 2016, its general add-on weights (DC-S1) for fiscal 2012, three general program weights of Georgia (GA-S1) for fiscal 2006 and two transportation percentages of Michigan (MI-S1) for fiscal 1995.
 
-For New Jersey in fiscal 2012 `census_pct` stores 14.69, the percentage of the 2008 formula. The amounts of that year were not computed with it.
+New Jersey in fiscal 2012 is open and its class stays Census-based. The budget act set the aid of most districts at the amount of 2011 plus part of the cut made that year. The former Abbott districts had to be funded under the 2007 school funding law, which pays on total enrollment (Office of Legislative Services, analysis of the fiscal 2013 budget of the Department of Education, pages 16 and 17). No coding rule covers a year in which one program pays districts in two ways. The rows of 2012 for the programs NJ-C6 and NJ-C8 cite the 2007 law and not the records of 2012. This page first listed the class and the two rows as errors and said that the class would be Stipulated. That was wrong because it left out the former Abbott districts. `census_pct` stores 14.69, the percentage of the 2007 law. The amounts of most districts were not computed with it that year.
 
 Three notes are inexact and their entries stand. The payer named for Connecticut CT-C11 in fiscal 2013 to 2015 changed on July 1, 2012. The attorney-fee clause named for Minnesota MN-C17 is absent from the editions of the statute after 1998. The North Dakota label "185125" in fiscal 2014 and 2015 should read 125.
 
-The count of Oklahoma's weights rests on two sources. `n_weight_categories` is 10 in fiscal 2011 and 2017, when it follows the ten special-education weights of the statute. It is 11 in the years before and after, when it follows the worksheet of the State Department of Education. The worksheet adds autism and traumatic brain injury at 2.4 and joins two of the statute's categories at 1.3. The printed weights are the same in both.
+Oklahoma's `n_weight_categories` is 10 in fiscal 1995 to 2006, 2011 and 2017. In those years it follows the ten special-education weights of the statute. It is 11 in fiscal 2007 to 2010 and 2012 to 2016. For these years the State Department of Education worksheets add autism and traumatic brain injury at 2.4 and join two of the statute's categories at 1.3. Both sources print the same weights for the categories they share. The count is 12 in fiscal 2018 to 2022. The schedules for these years add Other Health Impairment at 1.2. The count is 13 in fiscal 2023 to 2025. The department's statewide reports add a separate developmental delay line that counts under OK-R03.
 
 Arkansas's `high_cost_threshold` and `high_cost_rate_pct` are blank with the class `NO_RECORD` in fiscal 2000 to 2004, although a document exists. The rule of those years (ADE 108) makes a case eligible when a student's cost reaches $30,000. It then pays 60 percent of the first $20,000, 40 percent of the cost up to $60,000 and 30 percent above that, to a limit of $30,000. The rule states no single threshold and share in the form the columns hold and we have not settled what they should store.
 
-Kentucky's `base_perpupil_amount` for fiscal 2001 is 3,046. A later legislative table built from the department's final calculations prints it. The 2000 budget act (Kentucky Acts 2000, chapter 549) prints 2,994 for that year. Rule US-R10 stores the enacted amount and not the amount paid, so the value probably has to change to 2,994. When we stored 3,046 the figure of the act had not been quoted.
+The 2000 Kentucky budget act prints 2,994 for fiscal 2001. A later legislative table gives 3,046.33 from the department's final calculations. Rule US-R10 uses the enacted amount. An earlier review kept 3,046 after reading both records. The seven models disagreed. The stored amount stays open.
 
 ## Policy values
 

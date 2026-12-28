@@ -2,8 +2,8 @@
 
 The policy database records what each state's special-education funding law says as numbers and categories. These two tables print the law itself, with a legal reference for each passage, and link every passage to the database entries that rest on it. They cover the 50 states and the District of Columbia from fiscal 1995 through fiscal 2025, including the states and years for which no single statewide payment can be calculated. Fiscal 1995 is the 1994-95 school year.
 
-- `law_text.csv` has one row for each distinct passage in a state. The text is printed once. `fiscal_years` lists every fiscal year the database uses that passage for, for example `1998-2003; 2005`.
-- `law_text_index.csv` has one row for each link between a database entry (a state, a fiscal year and a value, program or schedule) and a passage.
+- `law_text.csv` has 6,731 rows. Each row is one distinct passage in a state. The text is printed once. `fiscal_years` lists every fiscal year the database uses that passage for, for example `1998-2003; 2005`.
+- `law_text_index.csv` has 39,214 rows. Each row lists a passage for a value, program or schedule or records why no passage is shown.
 
 ## Where the tables stand in the database
 
@@ -56,7 +56,7 @@ index[index.text_id == rows.text_id.iloc[0]][["fiscal_year", "column", "item", "
 | `about_special_education` | `no` for a general school funding rule that the database uses, such as the base amount per pupil. |
 | `check` | `confirmed`, or a limit on the row with the fiscal years it concerns. See below. |
 | `source_ids` | Entries of `sources/SOURCES.csv` that contain the passage, separated by semicolons. |
-| `source_locations` | Lines of our saved text copies that hold the passage, in the order of `source_ids`. A semicolon separates documents. A comma separates the places where the passage stands within one document, for example `214-218,231`. Where a document prints only part of the passage, the lines are those of that part. |
+| `source_locations` | Lines of our saved text copies that hold the passage, in the order of `source_ids`. A semicolon separates documents. A comma separates the places where the passage stands within one document, for example `214-218,231`. Where a document prints only part of the passage, the lines are those of that part. For the Alabama act for fiscal 2024 (AL-0079) the numbers are the line numbers printed in the act. |
 | `links` | Web addresses of those documents, separated by spaces. Blank when we have no public address for the document. |
 | `other_source_ids` | Documents the database also cites for these years in which the passage itself was not found. |
 
@@ -89,7 +89,6 @@ The `cited lines` and `same program` links were made by program and not read one
 | `year not covered` | None of the documents listed in the row is from the years given. |
 | `changed later in the year` | A later act of the same year changed the passage. The note names the act, and the database keeps the first act under a coding rule. |
 | `misread number` | The scanned copy misprints a number. The note gives the number on the page. |
-| `database stores a misread number` | The passage prints the number on the page. The release stores the number as the damaged scan reads it. See `known_errors.csv`. |
 | `not in force` | The passage was repealed or replaced before the years given. |
 | `text not checked` | We hold no copy of the document. |
 
@@ -104,13 +103,13 @@ The `cited lines` and `same program` links were made by program and not read one
 | `continuity` | law in force that year and later acts checked for changes |
 | `bracketed` | year lies between two documents that print the same value |
 
-`statute_quotes_panel` and `funded_channels` keep the quotations as they were first copied. Where the check against the document found a quotation cut short, struck out in the act or miscopied, `law_text` prints the corrected passage and the first quotation stays unchanged in the other table.
+`statute_quotes_panel` and `funded_channels` keep the quotations as they were first copied. Where the check against the document found a quotation cut short, struck out in the act or miscopied, `law_text` prints the corrected passage and the first quotation stays unchanged in the other table. The correction of December 2026 replaced the quotation of three Oklahoma rows, because the new value rests on another line.
 
 ## Limits
 
 - Seven state-years have no text, because we found no document that states the funding rule. They are the District of Columbia, Louisiana and Mississippi in fiscal 1995 and 1996 and Virginia in fiscal 1995. Each has a row in the index with a note and no `text_id`.
 - In the index, 133 other entries have no passage. The note of each says why.
-- 527 passages have a `check` other than `confirmed`. 501 values with the class `VERIFIED_PRIMARY` rest on one of them. Read the note before you use such a value.
+- 526 passages have a `check` other than `confirmed`. 502 values with the class `VERIFIED_PRIMARY` rest on one of them. Read the note before you use such a value.
 - We hold no copy of the document for 13 passages. They are printed as recorded in the database.
 - 516 passages have no web address. Eight of them also have no entry in `sources/SOURCES.csv`, because we found their documents after that table was closed. The reference names the document.
 - A saved text copy can lose words that an act strikes out, vetoes and digits. We compared passages with the page image where the copy looked damaged, and for the acts whose saved PDF or web page marks struck words. An act without such a file could still hold a struck word that we print as law.

@@ -308,10 +308,9 @@ In these years a value was replaced and a later round stored it again.
 - No weight or category count is stored for 1998 because no document was found.
 - The unit formula for 1996-1997 rests on documents for the years around them.
 - The choice of the catastrophic cost program as the second reimbursement program is an inference.
-- The release lists one known error. It shows the one-eighth payment for related services as a separate payment in 2000-2001, although it was paid only in 1999.
 - Several high-cost thresholds are continued from an earlier act.
 - A later search for faults in the database did not cover Ohio.
 
-## Errors and open questions listed after the release
+## First correction after v1.0.0
 
-- `funded_channels`, OH-O2, one-eighth payment for related services, fiscal 2000-2001. In the release: funded as a separate payment. In the law: paid in fiscal 1999 only. Am. Sub. H.B. 282 of 1999 drops the payment and makes one-eighth part of a rule on what a district must spend.
+The earlier row carried a separate related-services payment from fiscal 1999. An October review found that the later act did not repeat the payment. The November round left this row outside its scope. House Bill 282 combined the payments in one weighted amount. One-eighth became part of the spending floor for related services. We marked the row as unfunded for fiscal 2000 and 2001.

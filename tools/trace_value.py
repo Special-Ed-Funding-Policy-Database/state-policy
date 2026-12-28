@@ -65,19 +65,21 @@ def show_errors(state, year, column=None):
         if r.in_the_law.startswith("open. "): print(f"  OPEN QUESTION about this value. In the release: {r.in_the_release}. {r.in_the_law[6:]}.")
         else: print(f"  KNOWN ERROR in this value. In the release: {r.in_the_release}. In the law: {r.in_the_law}.")
     rest = e[e.column != column] if column else e
-    if len(rest): print("  Known errors in other entries of this state and year:" if column else "\nKnown errors in this state and year:")
-    for r in rest.itertuples(): print(f"    {r.table} {r.entry}. In the release: {r.in_the_release}. In the law: {r.in_the_law}.")
+    if len(rest): print("  Open or known errors in other entries of this state and year:" if column else "\nOpen or known errors in this state and year:")
+    for r in rest.itertuples():
+        detail = f"Open question. {r.in_the_law[6:]}" if r.in_the_law.startswith("open. ") else f"In the law: {r.in_the_law}"
+        print(f"    {r.table} {r.entry}. In the release: {r.in_the_release}. {detail}.")
 
 
 def show_history(state, year, column):
-    """how the stored value changed before the release (reference/value_history.csv)"""
+    """how the stored value changed (reference/value_history.csv)"""
     path = DATA.parent / "reference/value_history.csv"
     if not path.exists(): return
     h = pd.read_csv(path, dtype=str, keep_default_na=False); h = h[(h.state == state) & (h.column == column)]
     covers = lambda t: any(int(a) <= int(year) <= int(b or a) for a, b in re.findall(r"(\d{4})(?:-(\d{4}))?", t))
     h = h[[covers(t) for t in h.fiscal_years]]
     if h.empty: print("  History: the value has not changed since the first version of March 2026.")
-    else: print("  History of the stored value before the release:")
+    else: print("  History of the stored value:")
     for r in h.itertuples(): print(f"    {r.round} ({r.dates}): {short(r.before, False, 90) or 'blank'} -> {short(r.after, False, 90) or 'blank'}" + (f"  [{r.cause}]" if r.cause else ""))
     if len(h): print(f"    Causes: reference/state_histories/{state.replace(' ', '_')}.md. Rounds: reference/correction_rounds.csv.")
 

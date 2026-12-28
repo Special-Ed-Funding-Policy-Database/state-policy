@@ -17,7 +17,7 @@ Rows: 490. One row is one state, identified by state_fips, in one year, with BLS
 Rows: 30,039. One row is one policy value cell: one state, one fiscal year and one of the 19 policy value columns of sped_formula_parameters_panel.
 
 ### funded_channels
-Rows: 7,653. One row is one funding channel of one state over a span of fiscal years, keyed by state, channel_id and fy_start. The table records the state payments for special education that were found and tied to a fiscal year in a saved record. It also holds 324 rows marked unclear and 57 rows marked no in `funded`. Five rows with component none_found name no payment and no source. They are Alaska AK-C3, District of Columbia DC-NR, Louisiana LA-C0, Mississippi MS-NR and Virginia VA-NONE. LA-C0 is marked yes in `funded`. In 58 of 1,581 state-years no row is marked main, is marked yes in `funded` and names a payment. These are Connecticut 2003-2005 and 2008-2025, District of Columbia 1995-1996, Hawaii 1995-1996, Indiana 1995, Louisiana 1995-1996, Mississippi 1995-1996, New Hampshire 2005, Rhode Island 1999-2006 and 2008-2025, and Virginia 1995. Some payments are known to be missing. One of them is the Alabama special-education teacher stipend, which is stored for fiscal year 2025 and not for 2024, so `formula_type` is Census-based for 2024 and Hybrid for 2025. The table is not a complete census of small state appropriations. Named schools for deaf or blind pupils, preschool and early-intervention programs, capital projects, training grants and similar items are stored for some states and years and not for others. Their absence from a year does not show that the state paid nothing. `formula_type` is computed from the rows of this table that are marked yes in `funded` and name a payment. A qualifying main row sets the class. Where none exists, a funded high-cost overlay sets High-cost reimbursement. In the 58 state-years listed above, `formula_type` is High-cost reimbursement in 35 (each has a funded high-cost overlay), No separate SPED allocation in 13 and blank in 10.
+Rows: 7,659. One row is one funding channel of one state over a span of fiscal years, keyed by state, channel_id and fy_start. The table records the state payments for special education that were found and tied to a fiscal year in a saved record. It also holds 324 rows marked unclear and 58 rows marked no in `funded`. Five rows with component none_found name no payment and no source. They are Alaska AK-C3, District of Columbia DC-NR, Louisiana LA-C0, Mississippi MS-NR and Virginia VA-NONE. LA-C0 is marked yes in `funded`. In 58 of 1,581 state-years no row is marked main, is marked yes in `funded` and names a payment. These are Connecticut 2003-2005 and 2008-2025, District of Columbia 1995-1996, Hawaii 1995-1996, Indiana 1995, Louisiana 1995-1996, Mississippi 1995-1996, New Hampshire 2005, Rhode Island 1999-2006 and 2008-2025, and Virginia 1995. Some payments are known to be missing. See [KNOWN_LIMITS.md](KNOWN_LIMITS.md#payments-printed-in-saved-records-and-not-stored). The Alabama special-education teacher stipend is stored for fiscal 2024 and 2025. It is a second main channel so both years are Hybrid. The table is not a complete census of small state appropriations. Named schools for deaf or blind pupils, preschool and early-intervention programs, capital projects, training grants and similar items are stored for some states and years and not for others. Their absence from a year does not show that the state paid nothing. `formula_type` is computed from the rows of this table that are marked yes in `funded` and name a payment. A qualifying main row sets the class. Where none exists, a funded high-cost overlay sets High-cost reimbursement. In the 58 state-years listed above, `formula_type` is High-cost reimbursement in 35 (each has a funded high-cost overlay), No separate SPED allocation in 13 and blank in 10.
 
 ### npefs_state_finance_panel
 Rows: 1,173. One row is one state in one year, with state school finance totals from the NCES NPEFS state files.
@@ -26,7 +26,7 @@ Rows: 1,173. One row is one state in one year, with state school finance totals 
 Rows: 14. One row is one statutory reform record for one state.
 
 ### schedule_entries
-Rows: 10,281. One row is one entry in a state funding schedule over a span of fiscal years, keyed by state, schedule_id, entry_id and fy_start.
+Rows: 10,280. One row is one entry in a state funding schedule over a span of fiscal years, keyed by state, schedule_id, entry_id and fy_start.
 
 ### sped_district_with_policy
 Rows: 408,745. One row is one school district in one fiscal year, with district finance and enrollment data and its state's funding policy values. Join on `state_fips` and `fiscal_year`. In the master, the year field is `year`. Use `district_row_id` for row identity. It is unique in every row. `leaid` needs validation before a link to another file. In 432 rows `leaid_valid_nces` is False. They form two groups. In 115 rows, 74 in fiscal year 2003 and 41 in fiscal year 2004, `leaid` is the placeholder 000000N and `district_row_id` begins with CENSUS. These are the only rows that share a leaid and fiscal_year with another row, and the only rows whose district_row_id does not contain leaid. In the other 317 rows, all with `district_row_id` beginning with F33, `leaid` has a letter D in the third position (for example 06D0001). The `state_policy_*` columns of this table repeat state values of sped_formula_parameters_panel or sped_master_panel for the state and year. They equal their source columns as numbers, but the text can differ, for example 8.0 in place of 8.
@@ -56,16 +56,16 @@ Rows: 145. One row is one state funding reform, identified by reform_id.
 Rows: 1,581. One row is one state in one year, with F-33 and NPEFS finance totals side by side and a preferred total.
 
 ### statute_quotes_panel
-Rows: 5,802. One row is one quote record for one state, one fiscal year and one formula parameter.
+Rows: 5,804. One row is one quote record for one state, one fiscal year and one formula parameter.
 
 ### treatment_statutory
 Rows: 116. One row is one state over a span of fiscal years, from fy_start to fy_end. The spans cover 978 distinct state-years.
 
 ### law_text
-Rows: 6,723. One row is one passage of law or of an agency document in one state. The text is printed once, with the fiscal years the database uses it for. See `reference/LAW_TEXT.md`.
+Rows: 6,731. One row is one passage of law or of an agency document in one state. The text is printed once, with the fiscal years the database uses it for. See `reference/LAW_TEXT.md`.
 
 ### law_text_index
-Rows: 39,209. One row is one link between a database entry (a state, a fiscal year and a value, program, rule or schedule) and a passage of law_text. See `reference/LAW_TEXT.md`.
+Rows: 39,214. One row is one link between a database entry (a state, a fiscal year and a value, program, rule or schedule) and a passage of law_text. See `reference/LAW_TEXT.md`.
 
 ## Columns
 
@@ -99,13 +99,13 @@ Rows: 39,209. One row is one link between a database entry (a state, a fiscal ye
 - **Tables:** annual_applicability, cell_verification, statute_quotes_panel, law_text
 - **Type:** text
 - **Meaning:** The documents that support this row, as source_id values from sources/SOURCES.csv, separated by semicolons.
-- **Note:** Each source_id is a 16-character code. Every source_id in these tables appears in sources/SOURCES.csv, which holds 2,538 source registry entries (2,415 distinct files).
+- **Note:** Each source_id is a 16-character code. Every source_id in these tables appears in sources/SOURCES.csv, which holds 2,539 source registry entries (2,416 distinct files).
 - **Blank:** Never blank in annual_applicability. In cell_verification, 750 cells cite no document. In statute_quotes_panel, the value is blank exactly in the 62 rows with quote_type not_located.
 
 ### `source_locations`
 - **Tables:** annual_applicability, cell_verification, statute_quotes_panel, law_text
 - **Type:** text
-- **Meaning:** Where in each document the support is, in the same order as source_ids and separated by semicolons. A location is a line or a line range of a saved text copy of the document (for example 40 or 29-34), or a worksheet and cell of a workbook (for example Detailed SFPR!D2). A few locations list several line ranges separated by commas (for example 13-24,124-171,224-234). Five positions give a printed page instead. They hold one of two strings, " page 2, row School Year 06" (New Hampshire, fiscal year 2007, in all three tables) and " printed page 220 (image 237), sections 16 and 23" (South Dakota, fiscal year 1996, in annual_applicability and cell_verification). Both begin with a space in the data.
+- **Meaning:** Where in each document the support is, in the same order as source_ids and separated by semicolons. A location is a line or a line range of a saved text copy of the document (for example 40 or 29-34), or a worksheet and cell of a workbook (for example Detailed SFPR!D2). A few locations list several line ranges separated by commas (for example 13-24,124-171,224-234). Five positions give a printed page instead. They hold one of two strings, " page 2, row School Year 06" (New Hampshire, fiscal year 2007, in all three tables) and " printed page 220 (image 237), sections 16 and 23" (South Dakota, fiscal year 1996, in annual_applicability and cell_verification). Both begin with a space in the data. Citations of the Alabama teacher stipend for fiscal 2024 use the line numbers printed in the act.
 - **Note:** The lists have matching positions. An empty position means no location is available for that source.
 - **Blank:** Blank exactly where source_ids is blank.
 
@@ -205,7 +205,7 @@ Rows: 39,209. One row is one link between a database entry (a state, a fiscal ye
 ### `note`
 - **Tables:** cell_verification, funded_channels, law_text_index
 - **Type:** text
-- **Meaning:** A known limit of the row. In funded_channels it is filled for Arizona AZ-EXTRA in fiscal years 2002 and 2003. In cell_verification it is filled for Alabama formula_type in fiscal year 2024, and for Alaska base_perpupil_amount in fiscal years 1995-1998, where it holds `instructional_unit_value`.
+- **Meaning:** A known limit of the row. In funded_channels a note can give a source limit, a reason for the funding flag or an open question. In cell_verification the Alaska base_perpupil_amount notes for fiscal 1995 to 1998 contain `instructional_unit_value`.
 - **Blank:** No note is recorded. A blank does not show that the row has no limit. `reference/KNOWN_LIMITS.md` lists the known limits.
 
 ### `evidence_class`
@@ -311,7 +311,7 @@ Rows: 39,209. One row is one link between a database entry (a state, a fiscal ye
 ### `source_id`
 - **Tables:** funded_channels, schedule_entries
 - **Type:** text
-- **Meaning:** The document that sets out this channel or schedule entry, as a source_id from sources/SOURCES.csv. line_start and line_end give the lines of a saved text copy of that document.
+- **Meaning:** The document that sets out this channel or schedule entry, as a source_id from sources/SOURCES.csv. line_start and line_end give the lines of a saved text copy of that document. For the Alabama teacher stipend in fiscal 2024 they give the line numbers printed in the act.
 - **Blank:** Never blank in schedule_entries. In funded_channels, blank only in the 5 rows with component none_found. A none_found row means no saved record was found for those years.
 
 ### `line_start`
@@ -330,7 +330,7 @@ Rows: 39,209. One row is one link between a database entry (a state, a fiscal ye
 - **Tables:** funded_channels, schedule_entries
 - **Type:** text
 - **Meaning:** The literal text of the cited lines in the source record. When a quote is matched to its source, runs of whitespace count as one space. Any omission is marked "[...]".
-- **Note:** The text is copied from a saved text copy of the source, with the line breaks, runs of spaces and errors of that copy. In funded_channels, 147 quotes contain at least one of these characters: the replacement character “�”, a numeric HTML character code such as `&#8194;`, a soft hyphen, or a control character other than tab, line feed and carriage return (for example a page break, or a character in the range U+0080 to U+009F). In schedule_entries, 54 quotes do.
+- **Note:** The text is copied from a saved text copy of the source, with the line breaks, runs of spaces and errors of that copy. In funded_channels, 147 quotes contain at least one of these characters: the replacement character “�”, a numeric HTML character code such as `&#8194;`, a soft hyphen, or a control character other than tab, line feed and carriage return (for example a page break, or a character in the range U+0080 to U+009F). In schedule_entries, 54 quotes do. In 13 rows of `schedule_entries` (Alabama fiscal 2009 and Arizona fiscal 1995 to 1998) the text copy is damaged. `value` holds the number on the page image and `quote` keeps the damaged line.
 - **Blank:** Never blank in schedule_entries. In funded_channels, blank only in the 5 rows with component none_found. A none_found row means no saved record was found for those years.
 
 ### `year_words`
@@ -471,7 +471,7 @@ Rows: 39,209. One row is one link between a database entry (a state, a fiscal ye
 ### `value`
 - **Tables:** schedule_entries, law_text_index
 - **Type:** text
-- **Meaning:** The schedule entry's value, exactly as printed in the record (stored as text). Its unit is given in `unit`.
+- **Meaning:** The schedule entry's value, exactly as printed in the record (stored as text). Its unit is given in `unit`. In 13 rows of `schedule_entries` (Alabama fiscal 2009 and Arizona fiscal 1995 to 1998) the text copy is damaged. `value` holds the number on the page image and `quote` keeps the damaged line.
 - **Blank:** The entry does not count toward the pupil schedule. Or the entry was in force, but no record found prints that year's amount.
 
 ### `unit`
@@ -506,13 +506,13 @@ Rows: 39,209. One row is one link between a database entry (a state, a fiscal ye
 - **Tables:** schedule_entries
 - **Type:** text
 - **Meaning:** The placement or service level the schedule entry applies to (for example, "resource services"), copied word for word from the record.
-- **Blank:** No placement or service level is recorded for the entry. 6,867 of 10,281 rows are blank.
+- **Blank:** No placement or service level is recorded for the entry. 6,866 of 10,280 rows are blank.
 
 ### `categories`
 - **Tables:** schedule_entries
 - **Type:** text
 - **Meaning:** The disability categories named by the printed schedule entry, copied word for word from the record (for example, "Visual Impairments").
-- **Blank:** No disability category is recorded for the entry. 8,299 of 10,281 rows are blank.
+- **Blank:** No disability category is recorded for the entry. 8,298 of 10,280 rows are blank.
 
 ### `schedule_role`
 - **Tables:** schedule_entries
@@ -540,7 +540,7 @@ Rows: 39,209. One row is one link between a database entry (a state, a fiscal ye
   - least_intensive_tier: the schedule defines tiers by placement or intensity, and the entry is the least intensive funded tier.
   - grade_band_standard: that tier has grade-band entries, and the entry is the grade band the record treats as standard.
   - least_intensive_fallback: no specific learning disability, tier or speech-language entry settles the reference, and the entry is the least intensive school-age entry.
-- **Blank:** Every row with reference_entry yes has a value. 15 rows with reference_entry no also carry one, all in schedules whose role is program_schedule or other. The other 9,654 rows are blank.
+- **Blank:** Every row with reference_entry yes has a value. 15 rows with reference_entry no also carry one, all in schedules whose role is program_schedule or other. The other 9,653 rows are blank.
 - **Allowed values:** `grade_band_standard`, `least_intensive_fallback`, `least_intensive_tier`, `sld_named`
 
 ### `leaid`
@@ -1215,7 +1215,7 @@ Rows: 39,209. One row is one link between a database entry (a state, a fiscal ye
 ### `min_weight_value`
 - **Tables:** sped_formula_parameters_panel, sped_master_clean, sped_master_gold, sped_master_panel
 - **Type:** number
-- **Meaning:** The lowest weight in the state's schedule. When weight_unit is multiplier, it lies from 0 to 13. It is 0 only in Oklahoma FY2023-2025. When weight_unit is dollar_tier, it is a per-tier dollar amount.
+- **Meaning:** The lowest weight in the state's schedule. When weight_unit is multiplier it lies from 0.003 to 13. For Oklahoma fiscal 2023 to 2025 the speech weight sets the minimum. See OK-R03. When weight_unit is dollar_tier, it is a per-tier dollar amount.
 - **Unit:** set by weight_unit
 - **Note:** South Dakota: The minimum rises in FY2020 because Level 6 is flagged as not school-age from that year. Earlier years flag it as unclear.
 - **Blank:** The state has no pupil weight schedule that year.
@@ -1234,7 +1234,7 @@ Rows: 39,209. One row is one link between a database entry (a state, a fiscal ye
 - **Unit:** entries
 - **Note:** Iowa FY1995-97 store three categories by convention. The schedule has no entries before FY1998.
 - **Blank:** The state has no pupil schedule that year. The column is never 0. A staffing, reimbursement, census or fixed-appropriation channel with no pupil schedule has a blank count.
-- **Note:** One dollar amount paid for each identified pupil counts as a schedule with one entry.
+- **Note:** One dollar amount paid for each identified pupil counts as a schedule with one entry. Oklahoma counts the printed developmental delay line in fiscal 2023 to 2025 under OK-R03.
 
 ### `base_perpupil_amount`
 - **Tables:** sped_formula_parameters_panel, sped_master_clean, sped_master_gold, sped_master_panel
@@ -1254,8 +1254,8 @@ Rows: 39,209. One row is one link between a database entry (a state, a fiscal ye
 - **Tables:** sped_formula_parameters_panel, sped_master_clean, sped_master_gold, sped_master_panel
 - **Type:** text
 - **Meaning:** The reason base_perpupil_amount is blank for the state-year. The counts are rows of sped_formula_parameters_panel.
-  - census_based_no_perpupil_base: the main funding is census-based and has no per-pupil base. All 194 rows have formula_type Census-based.
-  - combination_no_perpupil_base: two or more funded main channels of different kinds, none with a per-pupil base. All 190 rows have formula_type Hybrid.
+  - census_based_no_perpupil_base: the main funding is census-based and has no per-pupil base. All 193 rows have formula_type Census-based.
+  - combination_no_perpupil_base: two or more funded main channels of different kinds, none with a per-pupil base. All 191 rows have formula_type Hybrid.
   - district_varying_base: the formula uses a base, but the law sets its dollar amount by district, by unit or by teacher, so no single statewide amount exists (205 rows).
   - dollar_schedule_no_base: the main funding is a schedule of dollars per identified pupil, with no base. All 101 rows have formula_type Categorical.
   - frozen_prior_year_allocation: the year's aid is a stipulated amount or an amount frozen at an earlier level. All 29 rows have formula_type Stipulated.
@@ -2140,19 +2140,19 @@ Rows: 39,209. One row is one link between a database entry (a state, a fiscal ye
 - **Tables:** statute_quotes_panel
 - **Type:** text
 - **Meaning:** A precise pointer into the source, such as a section number, page or table label. It is not the URL. Line numbers ("lines", "text lines", "LF") refer to lines of a saved text copy of the document, the same numbering as source_locations. The text copies are not part of this release.
-- **Blank:** Blank in 5,198 of 5,802 rows, 5,163 of them verbatim rows. Every blank row identifies its document and lines through source_ids and source_locations.
+- **Blank:** Blank in 5,200 of 5,804 rows, 5,165 of them verbatim rows. Every blank row identifies its document and lines through source_ids and source_locations.
 
 ### `source_url`
 - **Tables:** statute_quotes_panel
 - **Type:** text
 - **Meaning:** A URL given for the source document. A supplied URL is a citation lead. For `not_located` rows, the URL and locator have not been verified against source text.
-- **Blank:** Blank in 5,171 of 5,802 rows. These rows identify their document through source_ids.
+- **Blank:** Blank in 5,171 of 5,804 rows. These rows identify their document through source_ids.
 
 ### `retrieved_date`
 - **Tables:** statute_quotes_panel
 - **Type:** text
 - **Meaning:** The date the source text was retrieved, written as YYYY-MM-DD.
-- **Blank:** Blank in 5,091 of 5,802 rows. The filled dates fall between 2026-05-12 and 2026-10-17.
+- **Blank:** Blank in 5,091 of 5,804 rows. The filled dates fall between 2026-05-12 and 2026-10-17.
 
 ### `quote_type`
 - **Tables:** statute_quotes_panel
