@@ -1,4 +1,4 @@
-# State Special-Education Funding Policy Database Codebook v1.0.0
+# State Special-Education Funding Policy Database Codebook v1.1.0
 
 This codebook covers the tables and columns of the state special-education funding policy database, published in the GitHub repository Special-Ed-Funding-Policy-Database/state-policy. The data cover 51 jurisdictions: the 50 states and the District of Columbia. Four tables have one row for each jurisdiction and fiscal year from 1995 to 2025, 1,581 rows each: sped_formula_parameters_panel, sped_formula_parameters_provenance, sped_master_panel and sped_state_finance_reconciled. The other tables cover fewer state-years or use another row unit. The known limits of the release are in `reference/KNOWN_LIMITS.md`. Fiscal year N is the school year that runs from N-1 to N. For example, fiscal year 2020 is the 2019-20 school year. The CSV files store every value as text. The Type line of each column says whether its values are read as text or as numbers. Allowed values are listed only for columns that have a fixed set of values. Confidence labels and source-type labels do not prove a policy fact on their own.
 
@@ -38,7 +38,7 @@ Rows: 1,581. One row is one state in one fiscal year (51 jurisdictions × 31 yea
 Rows: 1,581. One row is one state in one fiscal year, with a provenance label for each of 13 formula parameters. The labels do not track the final value of every cell. Across the 13 parameters, 1,419 filled cells carry the label na and 397 blank cells carry another label. `cell_verification` gives the evidence class of each final value.
 
 ### sped_master_clean
-Rows: 1,544. In v1.0.0, clean contains the 1,544 rows of sped_master_panel with `param_confidence` high or medium. Gold contains the 920 of those rows with `param_source_type` statute. The selection uses only these two columns, which describe the formula parameters. It does not check the enrollment, finance or outcome columns. Rows keep the order and columns of sped_master_panel. Values equal those of sped_master_panel, except that in sped_grad_rate, sped_dropout_rate and sped_transfer_rate some stored values differ in the last digits, by less than 2e-16.
+Rows: 1,544. In v1.1.0, clean contains the 1,544 rows of sped_master_panel with `param_confidence` high or medium. Gold contains the 920 of those rows with `param_source_type` statute. The selection uses only these two columns, which describe the formula parameters. It does not check the enrollment, finance or outcome columns. Rows keep the order and columns of sped_master_panel. Values equal those of sped_master_panel, except that in sped_grad_rate, sped_dropout_rate and sped_transfer_rate some stored values differ in the last digits, by less than 2e-16.
 
 ### sped_master_gold
 Rows: 920. The rows of sped_master_clean with `param_source_type` statute. Row order, columns and values are as described for sped_master_clean.

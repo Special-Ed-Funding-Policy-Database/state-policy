@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use these data, please cite the release you used. LICENSE_DATA.md states the license."
 type: dataset
 title: "State Special-Education Funding Policy Database, Fiscal Years 1995-2025"
-version: "1.0.0"
-date-released: "2026-12-09"
+version: "1.1.0"
+date-released: "2026-12-28"
 license: CC-BY-4.0
 repository-code: "https://github.com/Special-Ed-Funding-Policy-Database/state-policy"
 authors:
