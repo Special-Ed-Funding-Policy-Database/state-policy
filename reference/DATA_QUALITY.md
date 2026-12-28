@@ -1,13 +1,13 @@
 # How we checked these data
 
-This file is for researchers who want to decide how far to trust a value, and for the AI tools they use. It says what we did, what we found and what we did not check. [`quality_checks.csv`](quality_checks.csv) lists each check with its numbers. [`coding_rules.csv`](coding_rules.csv) prints the 288 coding rules, with the reason and, for all but ten, the reading we rejected. Where a rule says "[an earlier rule]", it refers to a working rule that is not among the rules in force.
+This file is for researchers who want to decide how far to trust a value, and for the AI tools they use. It says what we did, what we found and what we did not check. [`quality_checks.csv`](quality_checks.csv) lists each check with its numbers. [`coding_rules.csv`](coding_rules.csv) prints the 289 coding rules, with the reason and, for all but ten, the reading we rejected. Where a rule says "[an earlier rule]", it refers to a working rule that is not among the rules in force.
 
 ## In short
 
 - AI models from Anthropic (Claude) and OpenAI (GPT) found the laws, searched more than 300,000 saved pages and recorded the terms of each formula. Models from Google (Gemini) gave a further reading in two checks. Programs computed the values that follow from printed numbers. We audited the data extensively by hand, above all in the earlier versions. The rows of `quality_checks.csv` that name the authors list that work. We did not read the source document for every entry ourselves.
 - The policy table has 19 columns that record the law, which makes 30,039 entries. Every one has an evidence class. The other columns name the state and year, count reforms or describe the source. Of the 4,932 numeric entries with a value, 2,828 are printed in a document for that fiscal year, 149 are computed from numbers printed in such documents, and 1,955 follow a written coding rule or come from a document that we tie to the year indirectly.
 - We do not have an error rate for this release. The one random audit of this kind read 200 entries before the final reading of the database and found a clear error of fact in about 3.5 percent of them.
-- We know of errors that are still in this release. They are listed in [`KNOWN_LIMITS.md`](KNOWN_LIMITS.md#errors-found-after-the-release). In the policy table they are the formula class of Alabama in fiscal 2024 and, for Oklahoma in 2023 to 2025, the lowest weight and the number of weights. None is a rate or a `primary_weight_value`. One base amount, Kentucky in fiscal 2001, is open because two official documents print different figures.
+- The first correction changed the Alabama formula class for fiscal 2024 and the Oklahoma minimum weight for fiscal 2023 to 2025. No rate and no `primary_weight_value` was among the errors in the main policy table. Kentucky's fiscal 2001 base amount is still open because two official documents give different figures. [See the corrected and open entries.](KNOWN_LIMITS.md#errors-found-after-the-release)
 
 ## How a value got here
 
@@ -27,7 +27,7 @@ python tools/trace_value.py Ohio 2010 primary_weight_value
 
 ## What we did, in order
 
-**1. A first version and our own checks (May to October 2026).** The first version combined published surveys with values that AI models had reported. We compared child counts, enrollment and federal grants with the federal tables, read state statutes and agency documents, and corrected the records where they were wrong. The federal grants for fiscal 2022 were about 15 percent too high. Seven reform codes had no enacted law behind them. We removed 318 base amounts in 13 states that could not be dollars per pupil. In Maine the models had reported a weight between 1.20 and 1.40, and the statute says 1.5. From then on a model had to copy the passage that supports a value (48 of the 5,802 passages in `statute_quotes_panel` are a paraphrase and are marked), record where it stands, prefer laws and agency documents to surveys, and record what it could not find.
+**1. A first version and our own checks (May to October 2026).** The first version combined published surveys with values that AI models had reported. We compared child counts, enrollment and federal grants with the federal tables, read state statutes and agency documents, and corrected the records where they were wrong. The federal grants for fiscal 2022 were about 15 percent too high. Seven reform codes had no enacted law behind them. We removed 318 base amounts in 13 states that could not be dollars per pupil. In Maine the models had reported a weight between 1.20 and 1.40, and the statute says 1.5. From then on a model had to copy the passage that supports a value (48 of the 5,804 passages in `statute_quotes_panel` are a paraphrase and are marked), record where it stands, prefer laws and agency documents to surveys, and record what it could not find.
 
 **2. Audits by a second company's models (May to September 2026).** Models from OpenAI audited the work of models from Anthropic, and the reverse. The early samples were poor. In one of them 6 of 72 entries were wrong. Later corrections were audited before they entered the database, and several were rejected more than once.
 
@@ -41,9 +41,11 @@ python tools/trace_value.py Ohio 2010 primary_weight_value
 
 These tests show that the law printed here, read with the written rules, leads back to the stored values. They do not show that the documents are complete. They also show why the rules matter. A reader who does not use [`coding_rules.csv`](coding_rules.csv) will reach other values for some entries.
 
+**7. First correction after release (December 27, 2026).** Seven AI models from three companies read the same records without seeing the stored value. One AI model traced the decision history of each entry. We held a second and a third vote on fuller records and page images. We changed a value only if all seven gave the same new value and the decision history held no unanswered reason for the old value. Entries without agreement stayed. [See the change table.](../changes/v1.1.0.csv)
+
 ## How the values converged
 
-The first version was a poor guide to the law. Of the 5,786 numbers in the release (15 columns, because the count of weights is included here and is not among the 4,932 above), 27 percent already stood in the version of March 2026. The table follows them to the release.
+The first version was a poor guide to the law. Of the 5,786 numbers in the release (15 columns, because the count of weights is included here and is not among the 4,932 above), 27 percent already stood in the version of March 2026. The table follows them to v1.0.0.
 
 | Round | Dates | What we did | Numbers already as in the release | Other numbers stored |
 |---|---|---|---:|---:|
@@ -60,9 +62,9 @@ The first version was a poor guide to the law. Of the 5,786 numbers in the relea
 
 The share moved little until October, although we corrected hundreds of entries. We were correcting entries one at a time while the columns had no written definitions, so one column could hold a base amount in one state and a payment per pupil in another. The large step came when we wrote one definition for each column and read every state again under it. An earlier number that differs from the release was therefore not always wrong. After October 11, 99.5 percent of the numbers did not change again.
 
-- [`correction_rounds.csv`](correction_rounds.csv) describes all 29 rounds.
-- [`value_history.csv`](value_history.csv) lists every change of a stored value, with the value before and after. `change_log_holds` says whether the change log gives a reason for the change (`reason`), a standard note on how the value was checked (`check note`), a reference to a working file (`reference`) or nothing (`nothing`).
-- [`state_histories/`](state_histories/) holds one account for each state. It says how the state paid in each period, which values were wrong, how we found it and which law, document or rule settled it. The accounts explain 3,504 of the 4,554 changes. The others are listed without a cause.
+- [`correction_rounds.csv`](correction_rounds.csv) describes all 30 rounds.
+- [`value_history.csv`](value_history.csv) covers the main policy table (`sped_formula_parameters_panel`). It gives the value before and after each recorded change. [`changes/`](../changes/) lists the changes of every table since v1.0.0. `change_log_holds` says whether the change log gives a reason for the change (`reason`), a standard note on how the value was checked (`check note`), a reference to a working file (`reference`) or nothing (`nothing`).
+- [`state_histories/`](state_histories/) holds one account for each state. It says how the state paid in each period, which values were wrong, how we found it and which law, document or rule settled it. The accounts explain 3,507 of the 4,557 changes. The others are listed without a cause.
 
 ### How we checked the state histories
 
@@ -70,7 +72,7 @@ AI models wrote the causes in the state histories, and other models then read al
 
 A new reader then read a random sample of 70 turning points, 40 that had been corrected and 30 that had not. The reader found 2 false and 26 with a small fault. We traced each one. One of the 2 was right, because a verification note that the reader did not have supports it. We corrected the other and 24 of the 26 small faults. The last two needed no change of the text. 11 of the 30 uncorrected turning points had a small fault, so expect one in about a third of the accounts we did not read again.
 
-Most of the small faults give one cause for a group of changes when the change log states it for only some of them. Each turning point therefore shows what the change log holds. In the sample, 1 of 10 accounts had a fault where the log gives a reason for every change, 18 of 33 where it gives a reason for some and 8 of 27 where it gives none. Of the 4,554 changes, 1,618 have a reason in words or a quotation, 1,492 have a standard note on how the value was checked, 685 have a reference to a working file and 759 have nothing. A stated cause is our reading wherever the log gives no reason. The passages of the law and the coding rules are the better evidence there.
+Most of the small faults give one cause for a group of changes when the change log states it for only some of them. Each turning point therefore shows what the change log holds. In the sample, 1 of 10 accounts had a fault where the log gives a reason for every change, 18 of 33 where it gives a reason for some and 8 of 27 where it gives none. Of the 4,557 changes, 1,621 have a reason in words or a quotation, 1,492 have a standard note on how the value was checked, 685 have a reference to a working file and 759 have nothing. A stated cause is our reading wherever the log gives no reason. The passages of the law and the coding rules are the better evidence there.
 
 ## What failed
 
@@ -86,13 +88,13 @@ We keep this list because it shows what the checks can miss.
 ## What we did not check
 
 - 761 of the 11,079 entries with a value have no passage in `law_text`. Almost all of them are the unit of the weights stored as `na`, because the state has no weights. For the others use the documents that `cell_verification` cites for them.
-- 18,216 of the 38,332 links in `law_text_index` were made by a program from the lines or the program that the database cites, and nobody read them one by one.
+- 18,209 of the 38,337 links in `law_text_index` were made by a program from the lines or the program that the database cites, and nobody read them one by one.
 - No person has read the document behind every entry.
 - We planned to read by hand the sources of five states for each of several years, and the law behind the reforms of 15 states. We did not complete those readings.
 - Two models can misread a passage in the same way. A second reading lowers that risk and does not remove it.
 - The search for payments that are missing from `funded_channels` covered 527 of the 1,581 state-years. It did not cover Delaware, Idaho, Indiana, Kentucky, Louisiana, Nebraska, Ohio, Oklahoma and Rhode Island.
 - 1,163 numeric entries are blank because we found no document that gives the value. The class is `NO_RECORD`. It does not mean that the state had no such rule.
-- For 62 of the 5,802 passages in `statute_quotes_panel` we could not locate the text in a source document.
+- For 62 of the 5,804 passages in `statute_quotes_panel` we could not locate the text in a source document.
 - `tools/verify_release.py` tests that the files are complete and agree with each other. It does not test a value against the law.
 
 ## Which entries to trust for what

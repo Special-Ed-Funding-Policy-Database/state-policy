@@ -121,9 +121,8 @@ This account follows the stored values from the first version of March 2026 to t
 - District counts show that many districts fell short of the share in several of those years.
 - The paid share of 1995 to 1997 is not confirmed.
 - The paid rate is not found for any year.
-- The release marks a 2004 autism center program as funded although its section was repealed.
 - A known defect concerns a 2020 support program.
 
 ## Errors and open questions listed after the release
 
-- `funded_channels`, MI-C33, autism center, fiscal 2004. In the release: funded. In the law: section repealed by 2003 PA 158, effective October 1, 2003.
+Open. The act of 2003 repeals the section effective October 1, 2003, the first day of fiscal 2004. Six of the seven models read the program as not funded and one could not decide. We change a value only when all seven agree, so the flag stays. The earlier row used a two-year appropriation for the autism center.

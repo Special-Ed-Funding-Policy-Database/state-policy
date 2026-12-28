@@ -120,9 +120,7 @@ In these years a value was replaced and a later round stored it again.
 - The 2001 base of 3,046 is a paid figure beside budgeted figures in the other years. No written rule chooses between it and 2,994.
 - Only one reader confirmed the bases for 1995 to 1997 when they were entered.
 - The mapping of learning disabilities to the moderate group is carried from the years that document it.
-- The release lists no known errors for this state.
-- For fiscal 2001 the 2000 budget act prints a base of $2,994 and a later legislative table prints $3,046, which the release holds. Our rule stores the enacted amount, so this value needs a new ruling.
 
 ## Errors and open questions listed after the release
 
-- `base_perpupil_amount`, guaranteed base per pupil, fiscal 2001. In the release: 3046. The 2000 budget act prints 2,994. A later legislative table, built from final calculations, prints 3,046. Rule US-R10 stores the enacted amount.
+Open. The enacted budget prints 2,994. A later legislative table gives the final calculation as 3,046.33. An earlier review kept 3,046 after reading both. The seven models disagreed. The stored amount stays 3,046.

@@ -65,6 +65,8 @@ AL-H063,Alabama,weight_unit,2010-2013,R19,2026-09-28 to 2026-09-30,changed,multi
 AL-H064,Alabama,weight_unit,2025,R19,2026-09-28 to 2026-09-30,changed,na,divisor,10,label,check note
 AL-H065,Alabama,weight_unit,1995; 2010-2013; 2022-2025,R20,2026-10-06 to 2026-10-08,changed,divisor,na,10,label,reference
 AL-H066,Alabama,weight_unit,1996-2009; 2014-2021,R20,2026-10-06 to 2026-10-08,changed,multiplier,na,10,label,reference
+AL-H067,Alabama,formula_type,2024,R30,2026-12-27,changed,Census-based,Hybrid,11,missing value,reason
+AL-H068,Alabama,allocation_mechanism,2024,R30,2026-12-27,changed,"Assumed special-education share of total enrollment; overlays: other special-education programs, Aid per approved staff position or program",Assumed special-education share of total enrollment; Aid per approved staff position or program; overlays: other special-education programs,11,missing value,reason
 AK-H001,Alaska,allocation_mechanism,1999,R20,2026-10-06 to 2026-10-08,changed,Single weight,Enrollment block (1.20 on adjusted ADM) plus intensive-services count x5,,,reference
 AK-H002,Alaska,allocation_mechanism,2000-2008,R20,2026-10-06 to 2026-10-08,changed,Single weight,Enrollment block (1.20 on adjusted ADM) plus intensive-services count x5,,,reference
 AK-H003,Alaska,allocation_mechanism,2009,R20,2026-10-06 to 2026-10-08,changed,Single weight,Enrollment block (1.20 on adjusted ADM) plus intensive-services count x9,,,reference
@@ -3350,6 +3352,7 @@ OK-H084,Oklahoma,primary_weight_value,1998-2025,R14,2026-09-19,changed,0.05,0.4,
 OK-H085,Oklahoma,primary_weight_value,1995-1997,R16,2026-09-22,filled,,0.4,3,missing value,check note
 OK-H086,Oklahoma,weight_basis,1995-2025,R20,2026-10-06 to 2026-10-08,filled in a new column,,additional,,,reason
 OK-H087,Oklahoma,weight_unit,1995-2025,R03,2026-05-02 to 2026-05-03,filled in a new column,,multiplier,,,nothing
+OK-H088,Oklahoma,min_weight_value,2023-2025,R30,2026-12-27,changed,0,0.05,10,wrong number,reason
 OR-H001,Oregon,allocation_mechanism,1995,R21,2026-10-09,changed,Single weight,"Fixed district amounts (listing, appropriation or prior-year amount)",,,check note
 OR-H002,Oregon,allocation_mechanism,1996,R21,2026-10-09,changed,Single weight,"enrollment cap; Single weight on identified special-education pupils; overlays: Fixed district amounts (listing, appropriation or prior-year amount), Special-education amount per total enrolled pupil",,,check note
 OR-H003,Oregon,allocation_mechanism,1997,R21,2026-10-09,changed,Single weight,"enrollment cap; Single weight on identified special-education pupils; overlays: Fixed district amounts (listing, appropriation or prior-year amount), Special-education amount per total enrolled pupil",,,check note

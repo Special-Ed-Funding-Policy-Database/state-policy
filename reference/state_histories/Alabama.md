@@ -1,6 +1,6 @@
 # Alabama: how the values were settled
 
-Alabama funded special education inside its foundation program by assuming that 5 percent of enrollment needed it, and added a teacher stipend that our release counts in 2025. Our first reading held weights, a base and a per pupil amount that belong to a law starting in fiscal year 2026. Later rounds removed them, entered the assumed share of 5 percent and relabelled the years as census based. The reading ended with a census share of 5 percent, no weights and a hybrid label in 2025.
+Alabama funded special education inside its foundation program by assuming that 5 percent of enrollment needed it, and added a teacher stipend that our release counts in 2024 and 2025. Our first reading held weights, a base and a per pupil amount that belong to a law starting in fiscal year 2026. Later rounds removed them, entered the assumed share of 5 percent and relabelled the years as census based. The reading ended with a census share of 5 percent, no weights and a Hybrid label in fiscal 2024 and 2025.
 
 This account follows the stored values from the first version of March 2026 to the release. `value_history.csv` lists every change and `correction_rounds.csv` describes the rounds. A program prints the stored values in the tables below from those records. AI models wrote the causes from the change log, the project log, the law and the rules, and other models checked each one against them. Where no record states a cause, the text says that it is not recorded or that it is our reading. The passages (such as `AL-0001`) are rows of `data/law_text.csv` and the rules are rows of `coding_rules.csv`.
 
@@ -9,7 +9,8 @@ This account follows the stored values from the first version of March 2026 to t
 | Fiscal years | How the state paid | Values in the release | Passages | Rules |
 |---|---|---|---|---|
 | 1995 | The state is read as paying through its foundation program or the flat grant before it, but no saved record prints the kind of funding for this year. | `weight_unit` na |  | US-R26 |
-| 1996-2024 | The foundation program assumed that 5 percent of enrollment was in special education with a weight of 2.5 and built that share into the teacher unit divisors. In 2024 the state also paid a stipend for special education teachers, which the release does not store. | `formula_type` Census-based; `census_pct` 5; `weight_unit` na | AL-0005, AL-0009, AL-0014, AL-0018, AL-0020 |  |
+| 1996-2023 | The foundation program assumed that 5 percent of enrollment was in special education with a weight of 2.5 and built that share into the teacher unit divisors. | `formula_type` Census-based; `census_pct` 5; `weight_unit` na | AL-0005, AL-0009, AL-0014, AL-0018, AL-0020 |  |
+| 2024 | The assumed share continued. The state paid a 1,000 dollar stipend for each state-funded special education teacher. | `formula_type` Hybrid; `census_pct` 5; `weight_unit` na | AL-0020, AL-0079 | AL-R01 |
 | 2025 | The assumed share continued and the state paid a 1,200 dollar stipend for each classroom special education teacher. | `formula_type` Hybrid; `census_pct` 5; `weight_unit` na | AL-0043, AL-0046 | AL-R01 |
 
 ## What changed and why
@@ -113,7 +114,8 @@ This account follows the stored values from the first version of March 2026 to t
 
 | Column | Fiscal years | First stored | Later rounds | Last change, as in the release |
 |---|---|---|---|---|
-| `formula_type` | 1996-2017, 2019-2024 | Formula | none | R19 Census-based |
+| `formula_type` | 1996-2017, 2019-2023 | Formula | none | R19 Census-based |
+| `formula_type` | 2024 | Formula | R19 Census-based | R30 Hybrid |
 | `formula_type` | 2025 | Formula | R19 Census-based | R21 Hybrid |
 
 ### 8. Not recorded, `formula_type`, fiscal 2018
@@ -154,6 +156,19 @@ This account follows the stored values from the first version of March 2026 to t
 | `weight_unit` | 1996-2009, 2014-2021 | blank | R03 multiplier | R20 na |
 | `weight_unit` | 2025 | blank | R03 multiplier → R04 na → R19 divisor | R20 na |
 
+### 11. Missing value, `allocation_mechanism`, `formula_type`, fiscal 2024
+
+- **What was wrong or missing.** The fiscal 2024 teacher stipend was missing from the channel table. One earlier reading missed it and the series had yet to be checked.
+- **How we found it.** A December check found the stipend in fiscal 2024 and 2025. The check read the annual education budget act of every year from fiscal 1995 on. For fiscal 1995 to 2014 it covered only the supplemental acts we hold. A new reading confirmed the fiscal 2024 page.
+- **What settled it.** Act 2023-379 pays $1,000 for each state-funded special education teacher in fiscal 2024. The stipend is a second main channel under AL-R01 so the year is Hybrid.
+- **Rounds and evidence.** R30. Passages AL-0020, AL-0079. Rules AL-R01, US-R02. Changes AL-H067, AL-H068.
+- **What the change log holds.** A reason in words or a quotation for 2 changes.
+
+| Column | Fiscal years | First stored | Later rounds | Last change, as in the release |
+|---|---|---|---|---|
+| `formula_type` | 2024 | Formula | R19 Census-based | R30 Hybrid |
+| `allocation_mechanism` | 2024 | Hybrid (census + high-cost) | R21 Assumed special-education share of total enrollment; overlays: other special-education programs, Aid per approved staff position or program | R30 Assumed special-education share of total enrollment; Aid per approved staff position or program; overlays: other special-education programs |
+
 ## Values that were left and stored again
 
 In these years a value was replaced and a later round stored it again.
@@ -164,17 +179,14 @@ In these years a value was replaced and a later round stored it again.
 
 ## Other changes
 
-13 of the 66 changes of this state (runs of years with the same change) have no account above. By column they are `allocation_mechanism` 13. `value_history.csv` lists them.
+13 of the 68 changes of this state (runs of years with the same change) have no account above. By column they are `allocation_mechanism` 13. `value_history.csv` lists them.
 
 ## Still open
 
-- Known error. The 2024 label is Census-based without the teacher stipend that an act of 2023 pays. With it the year would be Hybrid as in 2025.
-- Known error. A teacher unit divisor for grades 9 to 12 in 2009 reads 38 in the release and 18 in the law.
 - No formula value has a record for 1995.
 - The 5 percent share for many years is continued between records, and the 1995 act sets it for fiscal year 1996 and calls for later recommendations.
 - Some smaller programs for deaf and blind pupils, preschool and staff training are missing for some years, as release 1.2.10 lists.
 
-## Errors and open questions listed after the release
+## First correction after v1.0.0
 
-- `schedule_entries`, AL-S1, pupils per teacher unit in grades 9 to 12, fiscal 2009. In the release: 38. In the law: 18.
-- `formula_type`, formula_type, fiscal 2024. In the release: Census-based, without the stipend for special-education teachers. In the law: Act 2023-379 pays the stipend. With it the class would be Hybrid, as in fiscal 2025.
+In fiscal 2009 the schedule copied 38 from a damaged scan. An October note kept the scan reading and flagged the two adjacent years. The page of Act 2008-552 prints 18. The adjacent acts also print 18. We corrected the value.

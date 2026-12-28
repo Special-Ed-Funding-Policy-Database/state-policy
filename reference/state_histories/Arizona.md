@@ -210,12 +210,9 @@ In these years a value was replaced and a later round stored it again.
 - No saved record prints the 1995 weights, base level or formula label.
 - The high cost rate, threshold and paid share of 2022 have no record.
 - A side program of 2002 and 2003 that paid on application is stored as a main program.
-- Some rate entries for institutions and residential care show damaged digits, and a 2011 kindergarten weight struck out in the act is shown as in force.
 
-## Errors and open questions listed after the release
+## First correction after v1.0.0
 
-- `schedule_entries`, AZ-RESIDENTIAL-RATES, fiscal 1995. In the release: damaged digits. In the law: 5,215.69, 6,929.24 and 7,199.67.
-- `schedule_entries`, AZ-INSTITUTION-RATES, fiscal 1996. In the release: damaged digits. In the law: 9,924.71, 8,493.84, 8,832.27 and 12,788.94.
-- `schedule_entries`, AZ-INSTITUTION-RATES, fiscal 1997. In the release: damaged digits. In the law: 9,979.46, 9,374.76, 11,425.26 and 13,776.86.
-- `schedule_entries`, AZ-INSTITUTION-RATES, fiscal 1998. In the release: damaged digits. In the law: 13,222.99, 10,404.24, 11,341.36 and 14,718.45.
-- `schedule_entries`, AZ-S1, kindergarten weight 1.352, fiscal 2011. In the release: in force. In the law: struck out in the act.
+The text copies of the fiscal 1995 residential rates and the fiscal 1996 to 1998 institution rates had damaged digits. We used page images of the appropriations reports of the Joint Legislative Budget Committee to correct 12 amounts. Three of the institution amounts already matched the pages.
+
+The fiscal 2011 schedule kept the kindergarten weight because it appeared in the text copy. The page of the act strikes it out and the budget report says it ended in fiscal 2011. We removed the entry.

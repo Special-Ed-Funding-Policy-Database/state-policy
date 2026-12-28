@@ -311,10 +311,8 @@ In these years a value was replaced and a later round stored it again.
 
 - The schedule for 2006 to 2010, 2012 and 2022 is continued between records and marked as inferred.
 - No formula type is stored for 1995, 1997 and 1998.
-- Two labels of schedule entries for 2011 are known to be wrong. One reads Academic exit exam where the law says Technical exit exam. The other reads Elementary guidance where it says Secondary guidance.
 - Option 9 is printed with 0. It counts among the ten options but not in the minimum.
 
-## Errors and open questions listed after the release
+## First correction after v1.0.0
 
-- `schedule_entries`, TN-MATERIALS, label of the entry 11.25, fiscal 2011. In the release: Academic exit exam. In the law: Technical exit exam.
-- `schedule_entries`, TN-S1, label of the entry 350, fiscal 2011. In the release: Elementary guidance. In the law: Secondary guidance.
+Two fiscal 2011 labels came from adjacent columns. Other years carry the correct labels. We changed Academic exit exam to Technical exit exam and Elementary guidance to Secondary guidance.

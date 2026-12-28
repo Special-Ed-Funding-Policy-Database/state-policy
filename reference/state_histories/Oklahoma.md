@@ -12,7 +12,7 @@ This account follows the stored values from the first version of March 2026 to t
 | 1999-2006 | The same weighted formula continued under the codified weight table. | `formula_type` Formula; `max_weight_value` 3.8; `min_weight_value` 0.05; `n_weight_categories` 10; `primary_weight_value` 0.4; `base_perpupil_amount` 8 values from 1239 to 1463; `weight_unit` multiplier; `weight_basis` additional | OK-0093, OK-0003 | OK-R01 |
 | 2007-2018 | The weighted formula continued. Department worksheets listed autism and traumatic brain injury among the categories. | `formula_type` Formula; `max_weight_value` 3.8; `min_weight_value` 0.05; `n_weight_categories` 3 values from 10 to 12; `primary_weight_value` 0.4; `base_perpupil_amount` 12 values from 1501 to 1667; `weight_unit` multiplier; `weight_basis` additional | OK-0026, OK-0027, OK-0028, OK-0096, OK-0098, OK-0099 | OK-R01, OK-R02 |
 | 2019-2022 | The 2018 law revised the category labels and added categories. | `formula_type` Formula; `max_weight_value` 3.8; `min_weight_value` 0.05; `n_weight_categories` 12; `primary_weight_value` 0.4; `base_perpupil_amount` 4 values from 1718.78 to 1834.81; `weight_unit` multiplier; `weight_basis` additional | OK-0034, OK-0094, OK-0100 | OK-R01 |
-| 2023-2025 | The department's statewide weight report added developmental delay with a printed weight of zero. | `formula_type` Formula; `max_weight_value` 3.8; `min_weight_value` 0; `n_weight_categories` 13; `primary_weight_value` 0.4; `base_perpupil_amount` 3 values from 1972.13 to 2137.56; `weight_unit` multiplier; `weight_basis` additional | OK-0065, OK-0068, OK-0069, OK-0095, OK-0101 | OK-R01 |
+| 2023-2025 | The department's statewide weight report lists developmental delay on its own line with zero pupils. | `formula_type` Formula; `max_weight_value` 3.8; `min_weight_value` 0.05; `n_weight_categories` 13; `primary_weight_value` 0.4; `base_perpupil_amount` 3 values from 1972.13 to 2137.56; `weight_unit` multiplier; `weight_basis` additional | OK-0065, OK-0068, OK-0069, OK-0095, OK-0101 | OK-R01 |
 
 ## What changed and why
 
@@ -27,7 +27,7 @@ This account follows the stored values from the first version of March 2026 to t
 | Column | Fiscal years | First stored | Later rounds | Last change, as in the release |
 |---|---|---|---|---|
 | `max_weight_value` | 2025 | 0.34 | R02 3.39 | R05 3.8 |
-| `min_weight_value` | 2025 | 0.34 | R02 0.003 → R05 0.05 | R21 0 |
+| `min_weight_value` | 2025 | 0.34 | R02 0.003 → R05 0.05 → R21 0 | R30 0.05 |
 | `primary_weight_value` | 2025 | 0.34 | R02 0.05 | R14 0.4 |
 
 ### 2. Wrong column, `max_weight_value`, `primary_weight_value`, fiscal 1995-2025
@@ -117,8 +117,8 @@ This account follows the stored values from the first version of March 2026 to t
 
 | Column | Fiscal years | First stored | Later rounds | Last change, as in the release |
 |---|---|---|---|---|
-| `min_weight_value` | 2023-2024 | 0.05 | none | R21 0 |
-| `min_weight_value` | 2025 | 0.34 | R02 0.003 → R05 0.05 | R21 0 |
+| `min_weight_value` | 2023-2024 | 0.05 | R21 0 | R30 0.05 |
+| `min_weight_value` | 2025 | 0.34 | R02 0.003 → R05 0.05 → R21 0 | R30 0.05 |
 
 ### 8. Missing value, `base_perpupil_amount`, fiscal 1995-2025
 
@@ -146,6 +146,19 @@ This account follows the stored values from the first version of March 2026 to t
 | `formula_type` | 1995-1999 | Formula | R19 Hybrid | R21 Formula |
 | `formula_type` | 2000-2003, 2005-2025 | Formula | R19 Weighted | R20 Formula |
 
+### 10. Wrong number, `min_weight_value`, fiscal 2023-2025
+
+- **What was wrong or missing.** Round R21 used the developmental delay line to set the minimum weight to 0.
+- **How we found it.** The models read the department's statewide report with its guidance on developmental delay.
+- **What settled it.** The report prints 0.000 beside a count of zero pupils. The department gives each such pupil the weight of the suspected disability. The speech or language impairment factor of 0.05 sets the minimum. The developmental delay line counts as one printed entry under OK-R03. The count stays 13.
+- **Rounds and evidence.** R30. Passages OK-0065, OK-0101, OK-0102, OK-0103. Rule OK-R03. Changes OK-H088.
+- **What the change log holds.** A reason in words or a quotation for 1 change.
+
+| Column | Fiscal years | First stored | Later rounds | Last change, as in the release |
+|---|---|---|---|---|
+| `min_weight_value` | 2023-2024 | 0.05 | R21 0 | R30 0.05 |
+| `min_weight_value` | 2025 | 0.34 | R02 0.003 → R05 0.05 → R21 0 | R30 0.05 |
+
 ## Values that were left and stored again
 
 In these years a value was replaced and a later round stored it again.
@@ -161,15 +174,9 @@ In these years a value was replaced and a later round stored it again.
 
 ## Other changes
 
-20 of the 87 changes of this state (runs of years with the same change) have no account above. By column they are `allocation_mechanism` 18, `weight_basis` 1, `weight_unit` 1. `value_history.csv` lists them.
+20 of the 88 changes of this state (runs of years with the same change) have no account above. By column they are `allocation_mechanism` 18, `weight_basis` 1, `weight_unit` 1. `value_history.csv` lists them.
 
 ## Still open
 
 - The category count is 10 in 2011 and 2017 while the years next to them hold 11 or 12.
-- The developmental delay line at zero may not be a real weight because the department's guidance gives such pupils the weight of the suspected disability.
 - The worksheet schedules for 2012 and 2015 are not settled.
-
-## Errors and open questions listed after the release
-
-- `min_weight_value`, lowest special-education weight, fiscal 2023-2025. In the release: 0. In the law: 0.05. The department's guidance says a pupil with developmental delay receives the weight of the suspected disability, so the 0.000 printed beside a count of 0 pupils is not a weight.
-- `n_weight_categories`, number of special-education weights, fiscal 2023-2025. In the release: 13. In the law: 12, without the line for developmental delay.

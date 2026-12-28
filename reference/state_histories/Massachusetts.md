@@ -200,12 +200,13 @@ In these years a value was replaced and a later round stored it again.
 
 ## Still open
 
-- The count that drives one preschool program for 2015 to 2019 is stored as identified pupils. The law counts all pupils in preschool programs. The 2020 and 2021 rows rest on the same reading and are not settled.
 - The department's rate table and its claims file give thresholds for 2019 that differ by one dollar.
 - The paid rate for 2001 and the second reimbursement share for 1995 to 2003 have no document.
 - The second reimbursement share from 2022 is blank because the program chosen for it pays a fixed sum. That choice is an inference.
 - Threshold and rate years follow the year of the services and not the year of payment. This is an exception to the general rule.
 
-## Errors and open questions listed after the release
+## First correction after v1.0.0
 
-- `funded_channels`, MA-C17, count that drives the preschool enrollment, fiscal 2015-2019. In the release: identified pupils. In the law: pupils enrolled in preschool programs. Fiscal 2020 and 2021 rest on the same reading and are not settled.
+The earlier rows followed the 1993 law. That law capped the preschool count at twice the number of pupils with approved plans. The fiscal 2015 and 2016 acts count pupils enrolled in preschool programs. The next three acts carry the fiscal 2016 definition. We changed the count for these five years. Chapter 132 of the Acts of 2019 and the fiscal 2021 department guide support the same count for fiscal 2021.
+
+The seven models disagreed about fiscal 2020. The evidence for fiscal 2022 to 2025 points to total enrollment. The vote for these years does not count, because two of the models missed a check question with a known answer. The preschool count stays open for all five years. The differences from fiscal 2021 do not show a change of law.
