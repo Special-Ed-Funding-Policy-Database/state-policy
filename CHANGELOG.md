@@ -1,15 +1,15 @@
 # Changelog
 
-## Unreleased
+## v1.1.0 (2026-12-28)
 
-### Planned v1.1.0
+### Corrections
 
 - Corrected the Alabama schedule divisor and added the fiscal 2024 teacher stipend and its evidence.
 - Corrected Arizona rates and removed the struck fiscal 2011 kindergarten weight.
 - Corrected the Massachusetts preschool driver, Ohio related-services funding flag, Oklahoma minimum weight and two Tennessee labels.
 - Recorded the decisions and updated the law passages and links. [See the change table.](changes/v1.1.0.csv)
 
-### Earlier additions
+### Additions
 
 - Added `law_text` (6,731 passages) and `law_text_index` (39,214 links), which print the law behind the policy values.
 - Added an account of the checks (`reference/DATA_QUALITY.md`, `reference/quality_checks.csv`), the coding rules (`reference/coding_rules.csv`), a guide for AI tools (`AGENTS.md`) and `tools/trace_value.py`.

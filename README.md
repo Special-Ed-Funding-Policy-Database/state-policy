@@ -1,6 +1,6 @@
 # State special-education funding policy database
 
-Version v1.0.0. The main branch can be ahead of the last release. CHANGELOG.md lists the differences. The tables cover 51 jurisdictions, the 50 states and the District of Columbia, from FY1995 to FY2025. Some tables cover fewer jurisdictions or a different range of years (see the coverage note below the table list). The tables record policy values, evidence classes, and gaps. Five tables cite source records by identifier (`source_id` or `source_ids`). Each identifier is an entry of the source registry. The identifier is blank in 817 of their 80,540 rows. `law_text` prints the passages of law and cites the same registry. The known limits of the release, with the errors found so far, are in [`reference/KNOWN_LIMITS.md`](reference/KNOWN_LIMITS.md).
+Version v1.1.0. The main branch can be ahead of the last release. CHANGELOG.md lists the differences. The tables cover 51 jurisdictions, the 50 states and the District of Columbia, from FY1995 to FY2025. Some tables cover fewer jurisdictions or a different range of years (see the coverage note below the table list). The tables record policy values, evidence classes, and gaps. Five tables cite source records by identifier (`source_id` or `source_ids`). Each identifier is an entry of the source registry. The identifier is blank in 817 of their 80,540 rows. `law_text` prints the passages of law and cites the same registry. The known limits of the release, with the errors found so far, are in [`reference/KNOWN_LIMITS.md`](reference/KNOWN_LIMITS.md).
 
 ## Tables
 
@@ -52,7 +52,7 @@ The tables are in `data/` as CSV (`sped_district_with_policy` as gzip CSV). Each
 
 ## Load the data
 
-Run the commands from the root folder of a checkout of the tag: `git clone --branch v1.0.0 https://github.com/Special-Ed-Funding-Policy-Database/state-policy.git && cd state-policy`. Python needs version 3.10 or later with `pandas` 2.2 or later and `pyarrow` 15 or later (`pip install "pandas>=2.2" "pyarrow>=15"`). R needs `jsonlite`. Stata needs no package.
+Run the commands from the root folder of a checkout of the tag: `git clone --branch v1.1.0 https://github.com/Special-Ed-Funding-Policy-Database/state-policy.git && cd state-policy`. Python needs version 3.10 or later with `pandas` 2.2 or later and `pyarrow` 15 or later (`pip install "pandas>=2.2" "pyarrow>=15"`). R needs `jsonlite`. Stata needs no package.
 
 Every value is stored as text. A blank cell means that no value is recorded. It is never a zero. Two kinds of stored zero are known not to be measured values. They are `moe_state_sped_pct_change_yoy` in 2023-2025 and `annual_mean_wage_sped` for Hawaii 2011. Treat them as missing. The zeros of `iss_idea` and `oss_idea` for Hawaii 2020 are not confirmed (see [`reference/KNOWN_LIMITS.md`](reference/KNOWN_LIMITS.md)).
 
@@ -77,7 +77,7 @@ Only the two maintainers, Jafar Khaksar (`jafarkhaksar`) and R. Alan Seals (`ala
 
 ## Cite
 
-See [`CITATION.cff`](CITATION.cff). Please cite the release you used, for example v1.0.0.
+See [`CITATION.cff`](CITATION.cff). Please cite the release you used, for example v1.1.0.
 
 ## License
 

@@ -1,4 +1,4 @@
-# Known limits of v1.0.0
+# Known limits of v1.1.0
 
 ## Scope of the channel table
 
@@ -27,11 +27,11 @@ Arizona AZ-EXTRA FY2002-03 is stored as a main channel. The act makes it a grant
 
 The search for such payments did not cover every state-year. It did not cover Delaware, Idaho, Indiana, Kentucky, Louisiana, Nebraska, Ohio, Oklahoma and Rhode Island.
 
-## Errors found after the release
+## Errors found after v1.0.0
 
 For `law_text`, AI models compared each printed passage with the saved document, and with the page image where the text copy was damaged or words could be struck out. We traced how each doubtful entry had been decided before we called it an error.
 
-### Corrected since v1.0.0
+### Corrected in v1.1.0
 
 - Alabama. In `schedule_entries` AL-S1, Act 2008-552 prints 18 for the fiscal 2009 grades 9 to 12 divisor. Act 2023-379 pays the fiscal 2024 teacher stipend in `funded_channels` AL-C11. The added channel makes `formula_type` Hybrid in `sped_formula_parameters_panel` for fiscal 2024. For the teacher stipend, `schedule_entries` records only the fiscal 2025 rate of $1,200. The fiscal 2024 rate of $1,000 appears in `funded_channels`.
 - Arizona. Page images give three corrected fiscal 1995 residential rates in `schedule_entries` AZ-RESIDENTIAL-RATES and nine corrected institution rates for fiscal 1996 to 1998 in `schedule_entries` AZ-INSTITUTION-RATES. The fiscal 2011 `schedule_entries` AZ-S1 schedule omits a kindergarten weight that the act strikes out.
